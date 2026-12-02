@@ -6,7 +6,7 @@ import json
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from . import config, espn, odds, page, tracker
+from . import config, espn, export, odds, page, tracker
 from .board import build
 from .model import add_combos, calibrate, snapshot
 
@@ -24,9 +24,10 @@ def main():
     injuries = espn.injuries()
 
     games = espn.scoreboard(today)
+    export.write(games, box, snap, opp_factors, calib, injuries, today.isoformat())
     by_names = {(g["home_name"], g["away_name"]): g for g in games}
     props_by_game, note, raw = [], "", {}
-    if not config.ODDS_API_KEY:
+    if not config.ODDS_API_KEY or config.ODDS_OFF:
         note = "No ODDS_API_KEY set - add it as a repository secret to see lines."
     elif not games:
         note = "No NBA games today."

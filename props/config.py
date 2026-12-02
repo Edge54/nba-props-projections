@@ -13,6 +13,9 @@ SEASON_START = os.getenv("SEASON_START", "2026-10-20")
 # The Odds API key (store it as a GitHub repository secret named ODDS_API_KEY).
 ODDS_API_KEY = os.getenv("ODDS_API_KEY", "")
 
+# Set ODDS_OFF=1 to skip The Odds API entirely (projections.json is still published).
+ODDS_OFF = os.getenv("ODDS_OFF", "") == "1"
+
 # Which prop markets to pull. Each market costs 1 credit per game per region.
 # 5 markets x ~8 games = ~40 credits per run.
 MARKETS = os.getenv(

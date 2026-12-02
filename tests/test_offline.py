@@ -131,6 +131,9 @@ def main():
     assert calib["reb"]["alpha"] < calib["pts"]["alpha"]
     html = (config.DOCS / "index.html").read_text()
     assert "__PLAYS__" not in html
+    pj = json.loads((config.DOCS / "projections.json").read_text())
+    assert "player bos 0" in pj["players"] and "player bos 1" in pj["players"]
+    assert pj["players"]["player bos 0"]["mean"]["pts"] > 0 and len(pj["players"]["player bos 0"]["log"]["pts"]) == 20
     shutil.copy(config.DOCS / "index.html", Path(__file__).parent.parent / "sample_index.html")
     print("OK", TMP)
 
