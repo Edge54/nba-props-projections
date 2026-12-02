@@ -36,7 +36,7 @@ small.d{color:var(--mute)}
 </style></head><body>
 <header>
   <h1>NBA Props Projections</h1>
-  <div class="sub">Updated not yet · for research only, 21+, bet responsibly</div>
+  <div class="sub">Updated Wed Dec 02, 12:07 AM ET · for research only, 21+, bet responsibly</div>
   <div class="tabs"><button id="t1" class="on" onclick="tab(1)">Plays</button><button id="t2" onclick="tab(2)">Results</button><button id="t3" onclick="tab(3)">Model</button></div>
   <div class="filters" id="filters">
     <select id="fStat"><option value="">All stats</option></select>
@@ -51,9 +51,9 @@ small.d{color:var(--mute)}
 <main id="main"></main>
 <script>
 const PLAYS = [];
-const RESULTS = {};
-const CALIB = {};
-const NOTE = "Waiting for the first run. Go to the Actions tab and press Run workflow.";
+const RESULTS = {"summary": {"All tracked": {"bets": 0, "wins": 0, "losses": 0, "units": 0, "roi": null}, "Edge 5-10%": {"bets": 0, "wins": 0, "losses": 0, "units": 0, "roi": null}, "Edge 10%+": {"bets": 0, "wins": 0, "losses": 0, "units": 0, "roi": null}, "Grade A": {"bets": 0, "wins": 0, "losses": 0, "units": 0, "roi": null}}, "recent": []};
+const CALIB = {"pts": {"alpha": 0.1774, "bias": 1.0034, "n": 4251, "mae": 4.611}, "reb": {"alpha": 0.1171, "bias": 1.0096, "n": 4250, "mae": 1.924}, "ast": {"alpha": 0.1112, "bias": 1.011, "n": 4218, "mae": 1.381}, "fg3m": {"alpha": 0.1591, "bias": 1.0225, "n": 4039, "mae": 0.982}, "stl": {"alpha": 0.1417, "bias": 0.9817, "n": 3770, "mae": 0.747}, "blk": {"alpha": 0.2134, "bias": 1.0025, "n": 2614, "mae": 0.651}, "tov": {"alpha": 0.0443, "bias": 0.9613, "n": 4109, "mae": 0.922}, "pra": {"alpha": 0.116, "bias": 1.006, "n": 4251, "mae": 5.987}, "pr": {"alpha": 0.1336, "bias": 1.0051, "n": 4251, "mae": 5.49}, "pa": {"alpha": 0.14, "bias": 1.0048, "n": 4251, "mae": 5.095}, "ra": {"alpha": 0.0947, "bias": 1.0101, "n": 4250, "mae": 2.608}};
+const NOTE = "No ODDS_API_KEY set - add it as a repository secret to see lines.";
 let cur = 1;
 const $ = id => document.getElementById(id);
 const pct = x => x == null ? "–" : (x*100).toFixed(1) + "%";

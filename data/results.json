@@ -1,0 +1,33 @@
+{
+ "summary": {
+  "All tracked": {
+   "bets": 0,
+   "wins": 0,
+   "losses": 0,
+   "units": 0,
+   "roi": null
+  },
+  "Edge 5-10%": {
+   "bets": 0,
+   "wins": 0,
+   "losses": 0,
+   "units": 0,
+   "roi": null
+  },
+  "Edge 10%+": {
+   "bets": 0,
+   "wins": 0,
+   "losses": 0,
+   "units": 0,
+   "roi": null
+  },
+  "Grade A": {
+   "bets": 0,
+   "wins": 0,
+   "losses": 0,
+   "units": 0,
+   "roi": null
+  }
+ },
+ "recent": []
+}
