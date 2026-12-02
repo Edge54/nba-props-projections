@@ -27,6 +27,20 @@
    "losses": 0,
    "units": 0,
    "roi": null
+  },
+  "No warning flags": {
+   "bets": 0,
+   "wins": 0,
+   "losses": 0,
+   "units": 0,
+   "roi": null
+  },
+  "Big gap vs market": {
+   "bets": 0,
+   "wins": 0,
+   "losses": 0,
+   "units": 0,
+   "roi": null
   }
  },
  "recent": []
