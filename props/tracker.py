@@ -21,7 +21,7 @@ def log_picks(plays, today):
     for p in plays:
         if p["edge"] >= config.TRACK_MIN_EDGE:
             keep = {k: p[k] for k in ("player", "team", "opp", "market", "stat", "line", "side",
-                                      "projection", "prob", "book", "price_int", "edge", "grade")}
+                                      "projection", "prob", "book", "price_int", "edge", "grade", "flags")}
             existing[(p["player"], p["market"], p["line"], p["side"])] = keep
     f.write_text(json.dumps(list(existing.values()), indent=1))
 
@@ -63,6 +63,8 @@ def grade_all(box: pd.DataFrame, today):
         "Edge 5-10%": [r for r in graded if 0.05 <= r["edge"] < 0.10],
         "Edge 10%+": [r for r in graded if r["edge"] >= 0.10],
         "Grade A": [r for r in graded if r["grade"] == "A"],
+        "No warning flags": [r for r in graded if not r.get("flags")],
+        "Big gap vs market": [r for r in graded if any("gap" in f for f in r.get("flags", []))],
     }
     for s in sorted({r["stat"] for r in graded}):
         buckets[config.STAT_LABEL.get(s, s)] = [r for r in graded if r["stat"] == s]

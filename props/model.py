@@ -93,12 +93,13 @@ def load_calibration():
     return {}
 
 
-def probs(mu, line, stat, calib):
-    """P(over), P(under), P(push) for a line."""
+def probs(mu, line, stat, calib, raw=False):
+    """P(over), P(under), P(push) for a line. raw=True skips the model's bias fix
+    (used for means implied by the market)."""
     mu = max(mu, 0.05)
     alpha = calib.get(stat, {}).get("alpha", 0.05)
-    scale = calib.get(stat, {}).get("bias", 1.0)
-    mu = mu * scale
+    if not raw:
+        mu = mu * calib.get(stat, {}).get("bias", 1.0)
     if alpha <= 1e-4:
         dist = poisson(mu)
     else:

@@ -25,7 +25,7 @@ def main():
 
     games = espn.scoreboard(today)
     by_names = {(g["home_name"], g["away_name"]): g for g in games}
-    props_by_game, note = [], ""
+    props_by_game, note, raw = [], "", {}
     if not config.ODDS_API_KEY:
         note = "No ODDS_API_KEY set - add it as a repository secret to see lines."
     elif not games:
@@ -33,12 +33,16 @@ def main():
     else:
         for ev, game in odds.todays_events(by_names):
             try:
-                props_by_game.append((game, odds.flatten(odds.event_props(ev["id"]))))
+                ej = odds.event_props(ev["id"])
+                raw[game["id"]] = {"game": game, "odds": ej}
+                props_by_game.append((game, odds.flatten(ej)))
             except Exception as e:  # keep going if one game fails
                 print("odds error", game["id"], e)
         if not props_by_game:
             note = "No upcoming games with prop lines right now (lines usually post by early afternoon ET)."
 
+    if raw:  # saved so the board can be rebuilt without spending credits
+        (config.DATA / "odds_raw.json").write_text(json.dumps(raw))
     plays = build(props_by_game, box, snap, opp_factors, calib, injuries, today.isoformat())
     tracker.log_picks(plays, today.isoformat())
     results = tracker.grade_all(box, today.isoformat())

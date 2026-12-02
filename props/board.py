@@ -1,6 +1,4 @@
 """Turn projections + sportsbook lines into a ranked list of plays."""
-import statistics
-
 import numpy as np
 
 from . import config, pricing
@@ -29,6 +27,52 @@ def grade(edge, games, flags):
     return "D"
 
 
+def market_means(props, calib):
+    """The stat mean implied by the books' two-way prices, per (player, market).
+
+    Each book's Over/Under pair is converted to the mean that would produce that
+    no-vig probability; near-50/50 (main) lines are preferred so alternate lines
+    don't skew the consensus."""
+    from scipy.optimize import brentq
+    pairs = {}
+    for (key, _, market, line), books in props.items():
+        stat = config.MARKET_STAT.get(market)
+        if stat is None:
+            continue
+        for v in books.values():
+            if "Over" in v and "Under" in v:
+                pairs.setdefault((key, market), []).append((line, pricing.no_vig(v["Over"], v["Under"]), stat))
+    out = {}
+    for k, lst in pairs.items():
+        main = [x for x in lst if 0.35 <= x[1] <= 0.65] or lst
+        mus = []
+        for line, p, stat in main:
+            def f(mu):
+                o, u, _ = probs(mu, line, stat, calib, raw=True)
+                return o / max(o + u, 1e-12) - p
+            try:
+                mus.append(brentq(f, 0.05, max(line * 4, 10)))
+            except ValueError:
+                pass
+        if mus:
+            out[k] = float(np.median(mus))
+    return out
+
+
+def main_lines(props):
+    """{(player_key, market, book): line} - each book's main line (the pair closest to
+    50/50). Alternate lines are skipped: books shade them and the tails are hard to price."""
+    best = {}
+    for (key, _, market, line), books in props.items():
+        for book, v in books.items():
+            if "Over" in v and "Under" in v:
+                d = abs(pricing.no_vig(v["Over"], v["Under"]) - 0.5)
+                k = (key, market, book)
+                if k not in best or d < best[k][0]:
+                    best[k] = (d, line)
+    return {k: v[1] for k, v in best.items()}
+
+
 def build(props_by_game, box, snap, opp_factors, calib, injuries, today):
     """props_by_game: list of (espn_game, flattened_props)."""
     plays = []
@@ -46,6 +90,11 @@ def build(props_by_game, box, snap, opp_factors, calib, injuries, today):
                 if injuries.get(r["key"], "").lower() == "out" and r["min"] >= 20:
                     newly_out.setdefault(t, []).append(r["player"])
 
+        mkt_mu = market_means(props, calib)
+        mains = main_lines(props)
+        props = {k: {b: v for b, v in books.items() if mains.get((k[0], k[2], b)) == k[3]}
+                 for k, books in props.items()}
+        props = {k: v for k, v in props.items() if v}
         for (key, name, market, line), books in props.items():
             stat = config.MARKET_STAT.get(market)
             if stat is None or key not in snap.index:
@@ -63,9 +112,10 @@ def build(props_by_game, box, snap, opp_factors, calib, injuries, today):
             p_over, p_under, p_push = probs(mu, line, stat, calib)
             q_model = p_over / max(p_over + p_under, 1e-9)
 
-            two_way = [pricing.no_vig(v["Over"], v["Under"]) for v in books.values()
-                       if "Over" in v and "Under" in v]
-            q_mkt = statistics.median(two_way) if two_way else None
+            q_mkt = None
+            if (key, market) in mkt_mu:
+                mo, mu_, _ = probs(mkt_mu[(key, market)], line, stat, calib, raw=True)
+                q_mkt = mo / max(mo + mu_, 1e-12)
             w = config.MODEL_WEIGHT
             q = q_model if q_mkt is None else w * q_model + (1 - w) * q_mkt
 
@@ -104,6 +154,7 @@ def build(props_by_game, box, snap, opp_factors, calib, injuries, today):
                     "projection": round(float(mu * calib.get(stat, {}).get("bias", 1.0)), 2),
                     "proj_min": round(float(sr["proj_min"]), 1),
                     "model_prob": round(q_model if side == "Over" else 1 - q_model, 3),
+                    "market_proj": None if (key, market) not in mkt_mu else round(mkt_mu[(key, market)], 2),
                     "market_prob": None if q_mkt is None else round(q_mkt if side == "Over" else 1 - q_mkt, 3),
                     "prob": round(q_side, 3),
                     "fair": pricing.fmt(pricing.to_american(q_side)),

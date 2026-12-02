@@ -90,7 +90,7 @@ function card(p, i){
       <table><tr><th>Hit rate</th><th>L5</th><th>L10</th><th>L20</th><th>Season</th></tr>
       <tr><td>${p.side}</td><td>${pct(h.l5)}</td><td>${pct(h.l10)}</td><td>${pct(h.l20)}</td><td>${pct(h.season)}</td></tr></table>
       <p class="meta">Vs ${esc(p.opp)} this season: ${p.h2h.length ? p.h2h.join(", ") : "no games yet"} · Projected minutes ${p.proj_min} · ${p.games} games of data</p>
-      <p class="meta">Model ${pct(p.model_prob)} · Market (no-vig) ${pct(p.market_prob)} · Blended ${pct(p.prob)}. Stop betting if the price drops below ${p.fair}.</p>
+      <p class="meta">Model projects ${p.projection}, books imply ${p.market_proj ?? "–"}. Model ${pct(p.model_prob)} · Market ${pct(p.market_prob)} · Blended ${pct(p.prob)}. Stop betting if the price drops below ${p.fair}.</p>
       <table><tr><th>Book</th><th>Price</th><th>Edge</th></tr>${p.all_books.map(b=>`<tr><td>${esc(b.book)}</td><td>${b.price}</td><td>${(b.edge*100).toFixed(1)}%</td></tr>`).join("")}</table>
     </div></div>`;
 }
