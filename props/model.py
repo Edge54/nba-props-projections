@@ -93,13 +93,23 @@ def load_calibration():
     return {}
 
 
+def alpha_at(mu, c):
+    """Negative-binomial alpha for a given mean. Spread follows var = c * mu^p,
+    fitted from the back-test, so stars and bench players each get the right width."""
+    if "c" in c and "p" in c:
+        var = c["c"] * mu ** c["p"]
+        return max(0.0, (var - mu) / (mu * mu))
+    return c.get("alpha", 0.05)
+
+
 def probs(mu, line, stat, calib, raw=False):
     """P(over), P(under), P(push) for a line. raw=True skips the model's bias fix
     (used for means implied by the market)."""
     mu = max(mu, 0.05)
-    alpha = calib.get(stat, {}).get("alpha", 0.05)
+    c = calib.get(stat, {})
     if not raw:
-        mu = mu * calib.get(stat, {}).get("bias", 1.0)
+        mu = mu * c.get("bias", 1.0)
+    alpha = alpha_at(mu, c)
     if alpha <= 1e-4:
         dist = poisson(mu)
     else:
@@ -148,7 +158,14 @@ def calibrate(box: pd.DataFrame, warmup_days=14):
         bias = float(np.clip(y.sum() / mu.sum(), 0.85, 1.15))
         mu = mu * bias
         alpha = float(np.clip(((y - mu) ** 2 - mu).sum() / (mu ** 2).sum(), 0.0, 2.0))
+        # variance curve var = c * mu^p from 12 equal-count bins (log-log fit)
+        order = np.argsort(mu)
+        xs, vs, ns = [], [], []
+        for chunk in np.array_split(order, 12):
+            xs.append(mu[chunk].mean()); vs.append(((y[chunk] - mu[chunk]) ** 2).mean()); ns.append(len(chunk))
+        pw, lc = np.polyfit(np.log(xs), np.log(np.maximum(vs, 1e-6)), 1, w=np.sqrt(ns))
         mae = float(np.abs(y - mu).mean())
-        out[s] = {"alpha": round(alpha, 4), "bias": round(bias, 4), "n": int(len(mu)), "mae": round(mae, 3)}
+        out[s] = {"alpha": round(alpha, 4), "c": round(float(np.exp(lc)), 4), "p": round(float(pw), 4),
+                  "bias": round(bias, 4), "n": int(len(mu)), "mae": round(mae, 3)}
     CALIB_FILE.write_text(json.dumps(out, indent=2))
     return out

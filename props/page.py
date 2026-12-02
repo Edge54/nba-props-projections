@@ -119,8 +119,8 @@ function renderResults(){
 }
 function renderModel(){
   return `<div class="note">Projection = projected minutes × recent per-minute production × opponent adjustment. Probabilities come from a distribution fitted each day by back-testing every past game using only data available before it. Edge blends the model with the sportsbooks' no-vig consensus (model weight ${__WEIGHT__}).</div>
-  <table><tr><th>Stat</th><th>Back-test games</th><th>Avg miss</th><th>Bias fix</th><th>Spread (α)</th></tr>` +
-  Object.entries(CALIB).map(([k,v]) => `<tr><td>${esc(k)}</td><td>${v.n}</td><td>${v.mae}</td><td>${v.bias}</td><td>${v.alpha}</td></tr>`).join("") + `</table>`;
+  <table><tr><th>Stat</th><th>Back-test games</th><th>Avg miss</th><th>Bias fix</th><th>Spread curve</th></tr>` +
+  Object.entries(CALIB).map(([k,v]) => `<tr><td>${esc(k)}</td><td>${v.n}</td><td>${v.mae}</td><td>${v.bias}</td><td>${v.c}·μ^${v.p}</td></tr>`).join("") + `</table>`;
 }
 function render(){ $("main").innerHTML = cur==1 ? renderPlays() : cur==2 ? renderResults() : renderModel(); }
 render();

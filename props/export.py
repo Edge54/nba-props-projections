@@ -4,7 +4,7 @@ Player Prop Scout reads it). No odds needed, so it costs no API credits.
 Format:
 {
   "updated": ISO time, "date": "YYYY-MM-DD", "model_weight": 0.5,
-  "calib": {stat: {"alpha": a, "bias": b}},      # negative binomial spread per stat
+  "calib": {stat: {"c", "p", "alpha", "bias"}},  # spread: var = c * mean^p (negative binomial)
   "players": {normalized_name: {
       "name", "team", "opp", "game", "start", "proj_min", "games", "injury",
       "teammates_out": [...],
@@ -56,7 +56,7 @@ def write(games, box, snap, opp_factors, calib, injuries, today):
     out = {
         "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "date": today, "model_weight": config.MODEL_WEIGHT,
-        "calib": {s: {"alpha": v["alpha"], "bias": v["bias"]} for s, v in calib.items()},
+        "calib": {s: {k: v[k] for k in ("alpha", "c", "p", "bias") if k in v} for s, v in calib.items()},
         "players": players,
     }
     config.DOCS.mkdir(exist_ok=True)
