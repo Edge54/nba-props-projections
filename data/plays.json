@@ -8,44 +8,44 @@
   "market": "player_assists",
   "stat": "ast",
   "stat_label": "Assists",
-  "line": 5.5,
+  "line": 6.5,
   "side": "Under",
   "projection": 4.15,
   "proj_min": 26.9,
-  "model_prob": 0.743,
-  "market_proj": 6.24,
-  "market_prob": 0.437,
-  "prob": 0.59,
-  "fair": "-144",
-  "book": "DraftKings",
-  "price": "+116",
-  "price_int": 116,
-  "edge": 0.2739,
+  "model_prob": 0.844,
+  "market_proj": 7.03,
+  "market_prob": 0.468,
+  "prob": 0.656,
+  "fair": "-191",
+  "book": "BetRivers",
+  "price": "+105",
+  "price_int": 105,
+  "edge": 0.3447,
   "all_books": [
    {
-    "book": "DraftKings",
-    "price": "+116",
-    "edge": 0.2739
-   },
-   {
-    "book": "Bovada",
-    "price": "+115",
-    "edge": 0.2681
-   },
-   {
     "book": "BetRivers",
-    "price": "+115",
-    "edge": 0.2681
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+110",
-    "edge": 0.2386
+    "price": "+105",
+    "edge": 0.3447
    },
    {
     "book": "BetMGM",
     "price": "+105",
-    "edge": 0.2091
+    "edge": 0.3447
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+101",
+    "edge": 0.3185
+   },
+   {
+    "book": "Bovada",
+    "price": "+100",
+    "edge": 0.3119
+   },
+   {
+    "book": "DraftKings",
+    "price": "-101",
+    "edge": 0.3054
    }
   ],
   "hit": {
@@ -68,7 +68,9 @@
   ],
   "games": 7,
   "injury": "",
-  "teammates_out": [],
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
   "flags": [
    "big gap vs market - check news"
   ],
@@ -83,34 +85,24 @@
   "market": "player_points_rebounds_assists",
   "stat": "pra",
   "stat_label": "Pts+Reb+Ast",
-  "line": 27.5,
+  "line": 29.5,
   "side": "Under",
   "projection": 21.96,
   "proj_min": 26.9,
-  "model_prob": 0.766,
-  "market_proj": 28.71,
+  "model_prob": 0.824,
+  "market_proj": 30.71,
   "market_prob": 0.48,
-  "prob": 0.623,
-  "fair": "-165",
+  "prob": 0.652,
+  "fair": "-187",
   "book": "DraftKings",
-  "price": "-105",
-  "price_int": -105,
-  "edge": 0.2165,
+  "price": "-106",
+  "price_int": -106,
+  "edge": 0.2669,
   "all_books": [
    {
     "book": "DraftKings",
-    "price": "-105",
-    "edge": 0.2165
-   },
-   {
-    "book": "BetRivers",
-    "price": "-112",
-    "edge": 0.1794
-   },
-   {
-    "book": "BetMGM",
-    "price": "-118",
-    "edge": 0.1511
+    "price": "-106",
+    "edge": 0.2669
    }
   ],
   "hit": {
@@ -133,7 +125,581 @@
   ],
   "games": 7,
   "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Ja Morant",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 30.5,
+  "side": "Under",
+  "projection": 21.96,
+  "proj_min": 26.9,
+  "model_prob": 0.849,
+  "market_proj": 30.71,
+  "market_prob": 0.524,
+  "prob": 0.686,
+  "fair": "-219",
+  "book": "BetOnline.ag",
+  "price": "-120",
+  "price_int": -120,
+  "edge": 0.258,
+  "all_books": [
+   {
+    "book": "BetOnline.ag",
+    "price": "-120",
+    "edge": 0.258
+   },
+   {
+    "book": "FanDuel",
+    "price": "-125",
+    "edge": 0.2351
+   },
+   {
+    "book": "Bovada",
+    "price": "-125",
+    "edge": 0.2351
+   },
+   {
+    "book": "BetRivers",
+    "price": "-129",
+    "edge": 0.2181
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.86,
+   "l20": 0.86,
+   "season": 0.86
+  },
+  "h2h": [
+   19.0
+  ],
+  "last10": [
+   27.0,
+   22.0,
+   27.0,
+   19.0,
+   37.0,
+   19.0,
+   19.0
+  ],
+  "games": 7,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Jayson Tatum",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 40.5,
+  "side": "Under",
+  "projection": 35.92,
+  "proj_min": 35.1,
+  "model_prob": 0.703,
+  "market_proj": 40.96,
+  "market_prob": 0.507,
+  "prob": 0.605,
+  "fair": "-153",
+  "book": "BetRivers",
+  "price": "+106",
+  "price_int": 106,
+  "edge": 0.2464,
+  "all_books": [
+   {
+    "book": "BetRivers",
+    "price": "+106",
+    "edge": 0.2464
+   },
+   {
+    "book": "FanDuel",
+    "price": "-106",
+    "edge": 0.1758
+   },
+   {
+    "book": "DraftKings",
+    "price": "-118",
+    "edge": 0.1178
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-118",
+    "edge": 0.1178
+   },
+   {
+    "book": "Bovada",
+    "price": "-120",
+    "edge": 0.1092
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.7,
+   "l20": 0.65,
+   "season": 0.65
+  },
+  "h2h": [
+   28.0
+  ],
+  "last10": [
+   39.0,
+   44.0,
+   40.0,
+   35.0,
+   43.0,
+   55.0,
+   34.0,
+   37.0,
+   39.0,
+   35.0
+  ],
+  "games": 20,
+  "injury": "",
   "teammates_out": [],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Deni Avdija",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 40.5,
+  "side": "Under",
+  "projection": 33.02,
+  "proj_min": 31.7,
+  "model_prob": 0.797,
+  "market_proj": 40.97,
+  "market_prob": 0.507,
+  "prob": 0.652,
+  "fair": "-187",
+  "book": "BetMGM",
+  "price": "-110",
+  "price_int": -110,
+  "edge": 0.2441,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "-110",
+    "edge": 0.2441
+   },
+   {
+    "book": "FanDuel",
+    "price": "-114",
+    "edge": 0.2233
+   },
+   {
+    "book": "BetRivers",
+    "price": "-115",
+    "edge": 0.2183
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-116",
+    "edge": 0.2134
+   },
+   {
+    "book": "DraftKings",
+    "price": "-119",
+    "edge": 0.1993
+   },
+   {
+    "book": "Bovada",
+    "price": "-120",
+    "edge": 0.1947
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.5,
+   "l20": 0.7,
+   "season": 0.7
+  },
+  "h2h": [
+   40.0
+  ],
+  "last10": [
+   37.0,
+   44.0,
+   39.0,
+   34.0,
+   41.0,
+   52.0,
+   40.0,
+   14.0,
+   42.0,
+   45.0
+  ],
+  "games": 20,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Ja Morant",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 7.5,
+  "side": "Under",
+  "projection": 4.15,
+  "proj_min": 26.9,
+  "model_prob": 0.911,
+  "market_proj": 7.03,
+  "market_prob": 0.596,
+  "prob": 0.753,
+  "fair": "-305",
+  "book": "FanDuel",
+  "price": "-154",
+  "price_int": -154,
+  "edge": 0.2421,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "-154",
+    "edge": 0.2421
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.71,
+   "l20": 0.71,
+   "season": 0.71
+  },
+  "h2h": [
+   3.0
+  ],
+  "last10": [
+   8.0,
+   7.0,
+   4.0,
+   3.0,
+   10.0,
+   3.0,
+   4.0
+  ],
+  "games": 7,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Donovan Clingan",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 12.5,
+  "side": "Under",
+  "projection": 10.48,
+  "proj_min": 30.2,
+  "model_prob": 0.735,
+  "market_proj": 12.56,
+  "market_prob": 0.514,
+  "prob": 0.624,
+  "fair": "-166",
+  "book": "BetMGM",
+  "price": "-105",
+  "price_int": -105,
+  "edge": 0.2191,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "-105",
+    "edge": 0.2191
+   },
+   {
+    "book": "BetRivers",
+    "price": "-113",
+    "edge": 0.177
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-120",
+    "edge": 0.1448
+   },
+   {
+    "book": "DraftKings",
+    "price": "-123",
+    "edge": 0.1321
+   },
+   {
+    "book": "Bovada",
+    "price": "-125",
+    "edge": 0.1239
+   },
+   {
+    "book": "FanDuel",
+    "price": "-136",
+    "edge": 0.0835
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.4,
+   "l20": 0.6,
+   "season": 0.64
+  },
+  "h2h": [
+   8.0
+  ],
+  "last10": [
+   10.0,
+   12.0,
+   13.0,
+   13.0,
+   18.0,
+   8.0,
+   12.0,
+   13.0,
+   13.0,
+   14.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Jayson Tatum",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 26.5,
+  "side": "Under",
+  "projection": 22.34,
+  "proj_min": 35.1,
+  "model_prob": 0.722,
+  "market_proj": 26.12,
+  "market_prob": 0.554,
+  "prob": 0.638,
+  "fair": "-176",
+  "book": "BetRivers",
+  "price": "-110",
+  "price_int": -110,
+  "edge": 0.2172,
+  "all_books": [
+   {
+    "book": "BetRivers",
+    "price": "-110",
+    "edge": 0.2172
+   },
+   {
+    "book": "BetMGM",
+    "price": "-155",
+    "edge": 0.0489
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.7,
+   "l20": 0.65,
+   "season": 0.65
+  },
+  "h2h": [
+   13.0
+  ],
+  "last10": [
+   24.0,
+   32.0,
+   24.0,
+   24.0,
+   27.0,
+   41.0,
+   20.0,
+   23.0,
+   22.0,
+   17.0
+  ],
+  "games": 20,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "A"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Ja Morant",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 19.5,
+  "side": "Under",
+  "projection": 14.34,
+  "proj_min": 26.9,
+  "model_prob": 0.794,
+  "market_proj": 20.13,
+  "market_prob": 0.511,
+  "prob": 0.653,
+  "fair": "-188",
+  "book": "DraftKings",
+  "price": "-117",
+  "price_int": -117,
+  "edge": 0.2106,
+  "all_books": [
+   {
+    "book": "DraftKings",
+    "price": "-117",
+    "edge": 0.2106
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-119",
+    "edge": 0.2013
+   },
+   {
+    "book": "Bovada",
+    "price": "-120",
+    "edge": 0.1967
+   },
+   {
+    "book": "BetRivers",
+    "price": "-122",
+    "edge": 0.1878
+   },
+   {
+    "book": "FanDuel",
+    "price": "-125",
+    "edge": 0.1749
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.71,
+   "l20": 0.71,
+   "season": 0.71
+  },
+  "h2h": [
+   14.0
+  ],
+  "last10": [
+   14.0,
+   12.0,
+   23.0,
+   14.0,
+   24.0,
+   12.0,
+   14.0
+  ],
+  "games": 7,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Ja Morant",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 28.5,
+  "side": "Under",
+  "projection": 21.96,
+  "proj_min": 26.9,
+  "model_prob": 0.797,
+  "market_proj": 30.71,
+  "market_prob": 0.435,
+  "prob": 0.616,
+  "fair": "-160",
+  "book": "BetMGM",
+  "price": "-105",
+  "price_int": -105,
+  "edge": 0.2025,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "-105",
+    "edge": 0.2025
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.86,
+   "l20": 0.86,
+   "season": 0.86
+  },
+  "h2h": [
+   19.0
+  ],
+  "last10": [
+   27.0,
+   22.0,
+   27.0,
+   19.0,
+   37.0,
+   19.0,
+   19.0
+  ],
+  "games": 7,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
   "flags": [
    "big gap vs market - check news"
   ],
@@ -153,39 +719,34 @@
   "projection": 5.2,
   "proj_min": 18.8,
   "model_prob": 0.714,
-  "market_proj": 7.09,
-  "market_prob": 0.458,
-  "prob": 0.586,
-  "fair": "-142",
-  "book": "Bovada",
+  "market_proj": 7.1,
+  "market_prob": 0.457,
+  "prob": 0.585,
+  "fair": "-141",
+  "book": "DraftKings",
   "price": "+105",
   "price_int": 105,
-  "edge": 0.2012,
+  "edge": 0.1999,
   "all_books": [
+   {
+    "book": "DraftKings",
+    "price": "+105",
+    "edge": 0.1999
+   },
    {
     "book": "Bovada",
     "price": "+105",
-    "edge": 0.2012
-   },
-   {
-    "book": "BetMGM",
-    "price": "+105",
-    "edge": 0.2012
-   },
-   {
-    "book": "DraftKings",
-    "price": "+104",
-    "edge": 0.1953
-   },
-   {
-    "book": "FanDuel",
-    "price": "-102",
-    "edge": 0.1604
+    "edge": 0.1999
    },
    {
     "book": "BetOnline.ag",
-    "price": "-102",
-    "edge": 0.1604
+    "price": "+100",
+    "edge": 0.1707
+   },
+   {
+    "book": "FanDuel",
+    "price": "-106",
+    "edge": 0.1375
    }
   ],
   "hit": {
@@ -220,337 +781,6 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Ja Morant",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
-  "line": 6.5,
-  "side": "Under",
-  "projection": 4.15,
-  "proj_min": 26.9,
-  "model_prob": 0.844,
-  "market_proj": 6.24,
-  "market_prob": 0.574,
-  "prob": 0.709,
-  "fair": "-244",
-  "book": "FanDuel",
-  "price": "-146",
-  "price_int": -146,
-  "edge": 0.1947,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "-146",
-    "edge": 0.1947
-   }
-  ],
-  "hit": {
-   "l5": 0.8,
-   "l10": 0.57,
-   "l20": 0.57,
-   "season": 0.57
-  },
-  "h2h": [
-   3.0
-  ],
-  "last10": [
-   8.0,
-   7.0,
-   4.0,
-   3.0,
-   10.0,
-   3.0,
-   4.0
-  ],
-  "games": 7,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [
-   "big gap vs market - check news"
-  ],
-  "grade": "C"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Ja Morant",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 28.5,
-  "side": "Under",
-  "projection": 21.96,
-  "proj_min": 26.9,
-  "model_prob": 0.797,
-  "market_proj": 28.71,
-  "market_prob": 0.525,
-  "prob": 0.661,
-  "fair": "-195",
-  "book": "Bovada",
-  "price": "-125",
-  "price_int": -125,
-  "edge": 0.1894,
-  "all_books": [
-   {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": 0.1894
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-127",
-    "edge": 0.1811
-   },
-   {
-    "book": "FanDuel",
-    "price": "-128",
-    "edge": 0.177
-   }
-  ],
-  "hit": {
-   "l5": 0.8,
-   "l10": 0.86,
-   "l20": 0.86,
-   "season": 0.86
-  },
-  "h2h": [
-   19.0
-  ],
-  "last10": [
-   27.0,
-   22.0,
-   27.0,
-   19.0,
-   37.0,
-   19.0,
-   19.0
-  ],
-  "games": 7,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [
-   "big gap vs market - check news"
-  ],
-  "grade": "C"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Deni Avdija",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 38.5,
-  "side": "Under",
-  "projection": 33.02,
-  "proj_min": 31.7,
-  "model_prob": 0.738,
-  "market_proj": 39.36,
-  "market_prob": 0.492,
-  "prob": 0.615,
-  "fair": "-160",
-  "book": "DraftKings",
-  "price": "-108",
-  "price_int": -108,
-  "edge": 0.1838,
-  "all_books": [
-   {
-    "book": "DraftKings",
-    "price": "-108",
-    "edge": 0.1838
-   },
-   {
-    "book": "Bovada",
-    "price": "-110",
-    "edge": 0.1735
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-111",
-    "edge": 0.1684
-   },
-   {
-    "book": "FanDuel",
-    "price": "-118",
-    "edge": 0.1356
-   }
-  ],
-  "hit": {
-   "l5": 0.2,
-   "l10": 0.3,
-   "l20": 0.45,
-   "season": 0.45
-  },
-  "h2h": [
-   40.0
-  ],
-  "last10": [
-   37.0,
-   44.0,
-   39.0,
-   34.0,
-   41.0,
-   52.0,
-   40.0,
-   14.0,
-   42.0,
-   45.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [
-   "big gap vs market - check news"
-  ],
-  "grade": "C"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Ja Morant",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 18.5,
-  "side": "Under",
-  "projection": 14.34,
-  "proj_min": 26.9,
-  "model_prob": 0.757,
-  "market_proj": 19.12,
-  "market_prob": 0.512,
-  "prob": 0.635,
-  "fair": "-174",
-  "book": "DraftKings",
-  "price": "-117",
-  "price_int": -117,
-  "edge": 0.1773,
-  "all_books": [
-   {
-    "book": "DraftKings",
-    "price": "-117",
-    "edge": 0.1773
-   },
-   {
-    "book": "Bovada",
-    "price": "-120",
-    "edge": 0.1637
-   },
-   {
-    "book": "FanDuel",
-    "price": "-122",
-    "edge": 0.155
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-125",
-    "edge": 0.1425
-   },
-   {
-    "book": "BetMGM",
-    "price": "-125",
-    "edge": 0.1425
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.71,
-   "l20": 0.71,
-   "season": 0.71
-  },
-  "h2h": [
-   14.0
-  ],
-  "last10": [
-   14.0,
-   12.0,
-   23.0,
-   14.0,
-   24.0,
-   12.0,
-   14.0
-  ],
-  "games": 7,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [
-   "big gap vs market - check news"
-  ],
-  "grade": "C"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Deni Avdija",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 39.5,
-  "side": "Under",
-  "projection": 33.02,
-  "proj_min": 31.7,
-  "model_prob": 0.768,
-  "market_proj": 39.36,
-  "market_prob": 0.532,
-  "prob": 0.65,
-  "fair": "-186",
-  "book": "BetMGM",
-  "price": "-125",
-  "price_int": -125,
-  "edge": 0.1706,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "-125",
-    "edge": 0.1706
-   },
-   {
-    "book": "BetRivers",
-    "price": "-134",
-    "edge": 0.1357
-   }
-  ],
-  "hit": {
-   "l5": 0.2,
-   "l10": 0.4,
-   "l20": 0.55,
-   "season": 0.55
-  },
-  "h2h": [
-   40.0
-  ],
-  "last10": [
-   37.0,
-   44.0,
-   39.0,
-   34.0,
-   41.0,
-   52.0,
-   40.0,
-   14.0,
-   42.0,
-   45.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [
-   "big gap vs market - check news"
-  ],
-  "grade": "C"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
   "player": "Zach Edey",
   "team": "MEM",
   "opp": "POR",
@@ -562,19 +792,24 @@
   "projection": 5.2,
   "proj_min": 18.8,
   "model_prob": 0.81,
-  "market_proj": 7.09,
-  "market_prob": 0.588,
+  "market_proj": 7.1,
+  "market_prob": 0.587,
   "prob": 0.699,
-  "fair": "-233",
+  "fair": "-232",
   "book": "BetRivers",
-  "price": "-150",
-  "price_int": -150,
-  "edge": 0.1656,
+  "price": "-143",
+  "price_int": -143,
+  "edge": 0.1875,
   "all_books": [
    {
     "book": "BetRivers",
-    "price": "-150",
-    "edge": 0.1656
+    "price": "-143",
+    "edge": 0.1875
+   },
+   {
+    "book": "BetMGM",
+    "price": "-165",
+    "edge": 0.1223
    }
   ],
   "hit": {
@@ -607,55 +842,161 @@
   "grade": "C"
  },
  {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Jayson Tatum",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 6.5,
+  "side": "Under",
+  "projection": 5.7,
+  "proj_min": 35.1,
+  "model_prob": 0.649,
+  "market_proj": 6.97,
+  "market_prob": 0.477,
+  "prob": 0.563,
+  "fair": "-129",
+  "book": "BetOnline.ag",
+  "price": "+110",
+  "price_int": 110,
+  "edge": 0.1821,
+  "all_books": [
+   {
+    "book": "BetOnline.ag",
+    "price": "+110",
+    "edge": 0.1821
+   },
+   {
+    "book": "FanDuel",
+    "price": "+100",
+    "edge": 0.1258
+   },
+   {
+    "book": "BetMGM",
+    "price": "+100",
+    "edge": 0.1258
+   },
+   {
+    "book": "DraftKings",
+    "price": "-104",
+    "edge": 0.1042
+   },
+   {
+    "book": "Bovada",
+    "price": "-105",
+    "edge": 0.099
+   },
+   {
+    "book": "BetRivers",
+    "price": "-106",
+    "edge": 0.094
+   }
+  ],
+  "hit": {
+   "l5": 0.2,
+   "l10": 0.5,
+   "l20": 0.4,
+   "season": 0.4
+  },
+  "h2h": [
+   11.0
+  ],
+  "last10": [
+   8.0,
+   6.0,
+   4.0,
+   3.0,
+   6.0,
+   8.0,
+   5.0,
+   7.0,
+   10.0,
+   7.0
+  ],
+  "games": 20,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "A"
+ },
+ {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Ja Morant",
+  "player": "Deni Avdija",
   "team": "POR",
   "opp": "MEM",
   "market": "player_points",
   "stat": "pts",
   "stat_label": "Points",
-  "line": 17.5,
+  "line": 26.5,
   "side": "Under",
-  "projection": 14.34,
-  "proj_min": 26.9,
-  "model_prob": 0.716,
-  "market_proj": 19.12,
-  "market_prob": 0.458,
-  "prob": 0.587,
-  "fair": "-142",
-  "book": "BetRivers",
-  "price": "-103",
-  "price_int": -103,
-  "edge": 0.1569,
+  "projection": 21.04,
+  "proj_min": 31.7,
+  "model_prob": 0.772,
+  "market_proj": 27.01,
+  "market_prob": 0.512,
+  "prob": 0.642,
+  "fair": "-180",
+  "book": "DraftKings",
+  "price": "-119",
+  "price_int": -119,
+  "edge": 0.1821,
   "all_books": [
    {
+    "book": "DraftKings",
+    "price": "-119",
+    "edge": 0.1821
+   },
+   {
+    "book": "Bovada",
+    "price": "-120",
+    "edge": 0.1776
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-120",
+    "edge": 0.1776
+   },
+   {
     "book": "BetRivers",
-    "price": "-103",
-    "edge": 0.1569
+    "price": "-122",
+    "edge": 0.1688
+   },
+   {
+    "book": "FanDuel",
+    "price": "-130",
+    "edge": 0.1364
    }
   ],
   "hit": {
    "l5": 0.6,
-   "l10": 0.71,
-   "l20": 0.71,
-   "season": 0.71
+   "l10": 0.4,
+   "l20": 0.65,
+   "season": 0.65
   },
   "h2h": [
-   14.0
+   24.0
   ],
   "last10": [
-   14.0,
-   12.0,
-   23.0,
-   14.0,
-   24.0,
-   12.0,
-   14.0
+   28.0,
+   34.0,
+   27.0,
+   20.0,
+   31.0,
+   33.0,
+   26.0,
+   7.0,
+   20.0,
+   27.0
   ],
-  "games": 7,
+  "games": 20,
   "injury": "",
-  "teammates_out": [],
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
   "flags": [
    "big gap vs market - check news"
   ],
@@ -675,39 +1016,19 @@
   "projection": 21.04,
   "proj_min": 31.7,
   "model_prob": 0.737,
-  "market_proj": 26.06,
-  "market_prob": 0.511,
-  "prob": 0.624,
-  "fair": "-166",
+  "market_proj": 27.01,
+  "market_prob": 0.466,
+  "prob": 0.602,
+  "fair": "-151",
   "book": "BetMGM",
-  "price": "-118",
-  "price_int": -118,
-  "edge": 0.1529,
+  "price": "-105",
+  "price_int": -105,
+  "edge": 0.1746,
   "all_books": [
    {
     "book": "BetMGM",
-    "price": "-118",
-    "edge": 0.1529
-   },
-   {
-    "book": "DraftKings",
-    "price": "-120",
-    "edge": 0.1441
-   },
-   {
-    "book": "Bovada",
-    "price": "-120",
-    "edge": 0.1441
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-120",
-    "edge": 0.1441
-   },
-   {
-    "book": "BetRivers",
-    "price": "-124",
-    "edge": 0.1273
+    "price": "-105",
+    "edge": 0.1746
    }
   ],
   "hit": {
@@ -733,165 +1054,155 @@
   ],
   "games": 20,
   "injury": "",
-  "teammates_out": [],
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
   "flags": [
    "big gap vs market - check news"
   ],
   "grade": "C"
  },
  {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Jayson Tatum",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 40.5,
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Deni Avdija",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 6.5,
   "side": "Under",
-  "projection": 35.92,
-  "proj_min": 35.1,
-  "model_prob": 0.703,
-  "market_proj": 41.43,
-  "market_prob": 0.488,
-  "prob": 0.595,
-  "fair": "-147",
-  "book": "FanDuel",
-  "price": "-108",
-  "price_int": -108,
-  "edge": 0.1467,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "-108",
-    "edge": 0.1467
-   },
-   {
-    "book": "DraftKings",
-    "price": "-108",
-    "edge": 0.1467
-   },
-   {
-    "book": "BetRivers",
-    "price": "-109",
-    "edge": 0.1416
-   },
-   {
-    "book": "Bovada",
-    "price": "-110",
-    "edge": 0.1367
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-112",
-    "edge": 0.127
-   }
-  ],
-  "hit": {
-   "l5": 0.8,
-   "l10": 0.7,
-   "l20": 0.65,
-   "season": 0.65
-  },
-  "h2h": [
-   28.0
-  ],
-  "last10": [
-   39.0,
-   44.0,
-   40.0,
-   35.0,
-   43.0,
-   55.0,
-   34.0,
-   37.0,
-   39.0,
-   35.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [
-   "big gap vs market - check news"
-  ],
-  "grade": "C"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Kevin Huerter",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 2.5,
-  "side": "Over",
-  "projection": 4.02,
-  "proj_min": 29.3,
-  "model_prob": 0.693,
-  "market_proj": 3.11,
-  "market_prob": 0.533,
-  "prob": 0.613,
-  "fair": "-158",
+  "projection": 5.14,
+  "proj_min": 31.7,
+  "model_prob": 0.724,
+  "market_proj": 6.65,
+  "market_prob": 0.519,
+  "prob": 0.622,
+  "fair": "-164",
   "book": "BetMGM",
   "price": "-115",
   "price_int": -115,
-  "edge": 0.1463,
+  "edge": 0.162,
   "all_books": [
    {
     "book": "BetMGM",
     "price": "-115",
-    "edge": 0.1463
+    "edge": 0.162
    },
    {
     "book": "BetOnline.ag",
-    "price": "-127",
-    "edge": 0.0959
+    "price": "-122",
+    "edge": 0.131
+   },
+   {
+    "book": "FanDuel",
+    "price": "-125",
+    "edge": 0.1187
    },
    {
     "book": "Bovada",
-    "price": "-135",
-    "edge": 0.0673
+    "price": "-125",
+    "edge": 0.1187
    },
    {
     "book": "DraftKings",
-    "price": "-137",
-    "edge": 0.0607
+    "price": "-128",
+    "edge": 0.1071
    },
    {
     "book": "BetRivers",
-    "price": "-157",
-    "edge": 0.0037
+    "price": "-137",
+    "edge": 0.0752
    }
   ],
   "hit": {
-   "l5": 0.6,
-   "l10": 0.6,
+   "l5": 0.2,
+   "l10": 0.5,
    "l20": 0.5,
    "season": 0.5
   },
   "h2h": [
-   3.0
+   7.0
   ],
   "last10": [
-   1.0,
-   4.0,
-   7.0,
-   1.0,
-   3.0,
-   3.0,
    6.0,
-   2.0,
-   2.0,
-   8.0
+   4.0,
+   4.0,
+   5.0,
+   7.0,
+   7.0,
+   7.0,
+   0.0,
+   7.0,
+   10.0
   ],
   "games": 20,
   "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "A"
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Ja Morant",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 18.5,
+  "side": "Under",
+  "projection": 14.34,
+  "proj_min": 26.9,
+  "model_prob": 0.757,
+  "market_proj": 20.13,
+  "market_prob": 0.458,
+  "prob": 0.608,
+  "fair": "-155",
+  "book": "BetMGM",
+  "price": "-110",
+  "price_int": -110,
+  "edge": 0.1605,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "-110",
+    "edge": 0.1605
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.71,
+   "l20": 0.71,
+   "season": 0.71
+  },
+  "h2h": [
+   14.0
+  ],
+  "last10": [
+   14.0,
+   12.0,
+   23.0,
+   14.0,
+   24.0,
+   12.0,
+   14.0
+  ],
+  "games": 7,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
  },
  {
   "game": "BOS @ DET",
@@ -907,43 +1218,43 @@
   "projection": 2.24,
   "proj_min": 35.1,
   "model_prob": 0.621,
-  "market_proj": 3.04,
-  "market_prob": 0.441,
-  "prob": 0.531,
-  "fair": "-113",
-  "book": "DraftKings",
-  "price": "+115",
-  "price_int": 115,
-  "edge": 0.1423,
+  "market_proj": 3.02,
+  "market_prob": 0.447,
+  "prob": 0.534,
+  "fair": "-115",
+  "book": "BetRivers",
+  "price": "+117",
+  "price_int": 117,
+  "edge": 0.1584,
   "all_books": [
    {
-    "book": "DraftKings",
-    "price": "+115",
-    "edge": 0.1423
-   },
-   {
-    "book": "Bovada",
-    "price": "+115",
-    "edge": 0.1423
-   },
-   {
-    "book": "BetMGM",
-    "price": "+115",
-    "edge": 0.1423
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+111",
-    "edge": 0.121
-   },
-   {
     "book": "BetRivers",
-    "price": "+110",
-    "edge": 0.1157
+    "price": "+117",
+    "edge": 0.1584
    },
    {
     "book": "FanDuel",
-    "price": "+108",
+    "price": "+110",
+    "edge": 0.1211
+   },
+   {
+    "book": "Bovada",
+    "price": "+110",
+    "edge": 0.1211
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+110",
+    "edge": 0.1211
+   },
+   {
+    "book": "BetMGM",
+    "price": "+110",
+    "edge": 0.1211
+   },
+   {
+    "book": "DraftKings",
+    "price": "+107",
     "edge": 0.1051
    }
   ],
@@ -975,223 +1286,6 @@
   "grade": "A"
  },
  {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Mitchell Robinson",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 5.5,
-  "side": "Under",
-  "projection": 4.8,
-  "proj_min": 17.3,
-  "model_prob": 0.647,
-  "market_proj": 6.02,
-  "market_prob": 0.469,
-  "prob": 0.558,
-  "fair": "-126",
-  "book": "FanDuel",
-  "price": "+104",
-  "price_int": 104,
-  "edge": 0.1386,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "+104",
-    "edge": 0.1386
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+104",
-    "edge": 0.1386
-   },
-   {
-    "book": "Bovada",
-    "price": "+100",
-    "edge": 0.1162
-   },
-   {
-    "book": "DraftKings",
-    "price": "-101",
-    "edge": 0.1107
-   },
-   {
-    "book": "BetRivers",
-    "price": "-103",
-    "edge": 0.1
-   },
-   {
-    "book": "BetMGM",
-    "price": "-105",
-    "edge": 0.0897
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.4,
-   "l20": 0.56,
-   "season": 0.56
-  },
-  "h2h": [
-   3.0
-  ],
-  "last10": [
-   10.0,
-   7.0,
-   7.0,
-   6.0,
-   2.0,
-   7.0,
-   5.0,
-   4.0,
-   8.0,
-   5.0
-  ],
-  "games": 16,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "A"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Jayson Tatum",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 26.5,
-  "side": "Under",
-  "projection": 22.34,
-  "proj_min": 35.1,
-  "model_prob": 0.722,
-  "market_proj": 26.47,
-  "market_prob": 0.537,
-  "prob": 0.63,
-  "fair": "-170",
-  "book": "BetRivers",
-  "price": "-124",
-  "price_int": -124,
-  "edge": 0.1372,
-  "all_books": [
-   {
-    "book": "BetRivers",
-    "price": "-124",
-    "edge": 0.1372
-   },
-   {
-    "book": "BetMGM",
-    "price": "-155",
-    "edge": 0.0357
-   }
-  ],
-  "hit": {
-   "l5": 0.8,
-   "l10": 0.7,
-   "l20": 0.65,
-   "season": 0.65
-  },
-  "h2h": [
-   13.0
-  ],
-  "last10": [
-   24.0,
-   32.0,
-   24.0,
-   24.0,
-   27.0,
-   41.0,
-   20.0,
-   23.0,
-   22.0,
-   17.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [
-   "big gap vs market - check news"
-  ],
-  "grade": "C"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Jayson Tatum",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 25.5,
-  "side": "Under",
-  "projection": 22.34,
-  "proj_min": 35.1,
-  "model_prob": 0.683,
-  "market_proj": 26.47,
-  "market_prob": 0.491,
-  "prob": 0.587,
-  "fair": "-142",
-  "book": "DraftKings",
-  "price": "-108",
-  "price_int": -108,
-  "edge": 0.1303,
-  "all_books": [
-   {
-    "book": "DraftKings",
-    "price": "-108",
-    "edge": 0.1303
-   },
-   {
-    "book": "Bovada",
-    "price": "-110",
-    "edge": 0.1204
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-110",
-    "edge": 0.1204
-   },
-   {
-    "book": "FanDuel",
-    "price": "-112",
-    "edge": 0.1109
-   }
-  ],
-  "hit": {
-   "l5": 0.8,
-   "l10": 0.7,
-   "l20": 0.6,
-   "season": 0.6
-  },
-  "h2h": [
-   13.0
-  ],
-  "last10": [
-   24.0,
-   32.0,
-   24.0,
-   24.0,
-   27.0,
-   41.0,
-   20.0,
-   23.0,
-   22.0,
-   17.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [
-   "big gap vs market - check news"
-  ],
-  "grade": "C"
- },
- {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
   "player": "Ty Jerome",
@@ -1205,44 +1299,39 @@
   "projection": 17.72,
   "proj_min": 27.9,
   "model_prob": 0.683,
-  "market_proj": 21.52,
-  "market_prob": 0.49,
-  "prob": 0.586,
-  "fair": "-142",
-  "book": "DraftKings",
-  "price": "-108",
-  "price_int": -108,
-  "edge": 0.1295,
+  "market_proj": 21.29,
+  "market_prob": 0.502,
+  "prob": 0.593,
+  "fair": "-145",
+  "book": "BetMGM",
+  "price": "-105",
+  "price_int": -105,
+  "edge": 0.1569,
   "all_books": [
    {
-    "book": "DraftKings",
-    "price": "-108",
-    "edge": 0.1295
-   },
-   {
-    "book": "Bovada",
-    "price": "-110",
-    "edge": 0.1196
-   },
-   {
     "book": "BetMGM",
-    "price": "-110",
-    "edge": 0.1196
+    "price": "-105",
+    "edge": 0.1569
    },
    {
-    "book": "FanDuel",
+    "book": "DraftKings",
     "price": "-114",
-    "edge": 0.1009
+    "edge": 0.1123
    },
    {
     "book": "BetOnline.ag",
     "price": "-114",
-    "edge": 0.1009
+    "edge": 0.1123
+   },
+   {
+    "book": "Bovada",
+    "price": "-115",
+    "edge": 0.1078
    },
    {
     "book": "BetRivers",
-    "price": "-120",
-    "edge": 0.0752
+    "price": "-118",
+    "edge": 0.0947
    }
   ],
   "hit": {
@@ -1275,61 +1364,159 @@
   "grade": "C"
  },
  {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Sidy Cissoko",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 6.5,
-  "side": "Over",
-  "projection": 9.8,
-  "proj_min": 28.4,
-  "model_prob": 0.674,
-  "market_proj": 8.23,
-  "market_prob": 0.556,
-  "prob": 0.615,
-  "fair": "-160",
-  "book": "BetRivers",
-  "price": "-121",
-  "price_int": -121,
-  "edge": 0.1227,
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Mitchell Robinson",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 5.5,
+  "side": "Under",
+  "projection": 4.8,
+  "proj_min": 17.3,
+  "model_prob": 0.647,
+  "market_proj": 6.08,
+  "market_prob": 0.46,
+  "prob": 0.554,
+  "fair": "-124",
+  "book": "FanDuel",
+  "price": "+108",
+  "price_int": 108,
+  "edge": 0.1516,
   "all_books": [
    {
-    "book": "BetRivers",
-    "price": "-121",
-    "edge": 0.1227
+    "book": "FanDuel",
+    "price": "+108",
+    "edge": 0.1516
    },
    {
-    "book": "FanDuel",
-    "price": "-130",
-    "edge": 0.0876
+    "book": "Bovada",
+    "price": "+105",
+    "edge": 0.135
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+104",
+    "edge": 0.1294
+   },
+   {
+    "book": "DraftKings",
+    "price": "+102",
+    "edge": 0.1183
+   },
+   {
+    "book": "BetRivers",
+    "price": "-105",
+    "edge": 0.0809
+   },
+   {
+    "book": "BetMGM",
+    "price": "-105",
+    "edge": 0.0809
    }
   ],
   "hit": {
-   "l5": 0.4,
+   "l5": 0.6,
    "l10": 0.4,
-   "l20": 0.45,
-   "season": 0.45
+   "l20": 0.56,
+   "season": 0.56
   },
   "h2h": [
-   4.0
+   3.0
   ],
   "last10": [
-   5.0,
+   10.0,
+   7.0,
+   7.0,
    6.0,
-   13.0,
-   11.0,
+   2.0,
+   7.0,
    5.0,
-   16.0,
    4.0,
-   18.0,
-   4.0,
-   2.0
+   8.0,
+   5.0
   ],
-  "games": 22,
+  "games": 16,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "C"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Kevin Huerter",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 2.5,
+  "side": "Over",
+  "projection": 4.02,
+  "proj_min": 29.3,
+  "model_prob": 0.693,
+  "market_proj": 3.1,
+  "market_prob": 0.532,
+  "prob": 0.612,
+  "fair": "-158",
+  "book": "BetMGM",
+  "price": "-115",
+  "price_int": -115,
+  "edge": 0.1449,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "-115",
+    "edge": 0.1449
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-125",
+    "edge": 0.1023
+   },
+   {
+    "book": "Bovada",
+    "price": "-135",
+    "edge": 0.066
+   },
+   {
+    "book": "DraftKings",
+    "price": "-138",
+    "edge": 0.0562
+   },
+   {
+    "book": "BetRivers",
+    "price": "-148",
+    "edge": 0.0262
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.6,
+   "l20": 0.5,
+   "season": 0.5
+  },
+  "h2h": [
+   3.0
+  ],
+  "last10": [
+   1.0,
+   4.0,
+   7.0,
+   1.0,
+   3.0,
+   3.0,
+   6.0,
+   2.0,
+   2.0,
+   8.0
+  ],
+  "games": 20,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -1341,576 +1528,64 @@
   "player": "Jayson Tatum",
   "team": "BOS",
   "opp": "DET",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
-  "line": 6.5,
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 25.5,
   "side": "Under",
-  "projection": 5.7,
+  "projection": 22.34,
   "proj_min": 35.1,
-  "model_prob": 0.649,
-  "market_proj": 7.0,
-  "market_prob": 0.472,
-  "prob": 0.56,
-  "fair": "-128",
-  "book": "DraftKings",
-  "price": "+100",
-  "price_int": 100,
-  "edge": 0.1209,
+  "model_prob": 0.683,
+  "market_proj": 26.12,
+  "market_prob": 0.508,
+  "prob": 0.595,
+  "fair": "-147",
+  "book": "FanDuel",
+  "price": "-111",
+  "price_int": -111,
+  "edge": 0.1312,
   "all_books": [
    {
-    "book": "DraftKings",
-    "price": "+100",
-    "edge": 0.1209
-   },
-   {
-    "book": "Bovada",
-    "price": "+100",
-    "edge": 0.1209
-   },
-   {
-    "book": "BetMGM",
-    "price": "+100",
-    "edge": 0.1209
-   },
-   {
     "book": "FanDuel",
-    "price": "-102",
-    "edge": 0.1099
-   },
-   {
-    "book": "BetRivers",
-    "price": "-112",
-    "edge": 0.0608
+    "price": "-111",
+    "edge": 0.1312
    },
    {
     "book": "BetOnline.ag",
     "price": "-114",
-    "edge": 0.0521
-   }
-  ],
-  "hit": {
-   "l5": 0.2,
-   "l10": 0.5,
-   "l20": 0.4,
-   "season": 0.4
-  },
-  "h2h": [
-   11.0
-  ],
-  "last10": [
-   8.0,
-   6.0,
-   4.0,
-   3.0,
-   6.0,
-   8.0,
-   5.0,
-   7.0,
-   10.0,
-   7.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "A"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Deni Avdija",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
-  "line": 5.5,
-  "side": "Under",
-  "projection": 5.14,
-  "proj_min": 31.7,
-  "model_prob": 0.596,
-  "market_proj": 6.2,
-  "market_prob": 0.442,
-  "prob": 0.519,
-  "fair": "-108",
-  "book": "FanDuel",
-  "price": "+116",
-  "price_int": 116,
-  "edge": 0.1208,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "+116",
-    "edge": 0.1208
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+114",
-    "edge": 0.1104
+    "edge": 0.1171
    },
    {
     "book": "DraftKings",
-    "price": "+112",
-    "edge": 0.1
-   },
-   {
-    "book": "Bovada",
-    "price": "+110",
-    "edge": 0.0897
-   },
-   {
-    "book": "BetRivers",
-    "price": "-107",
-    "edge": 0.0038
-   }
-  ],
-  "hit": {
-   "l5": 0.2,
-   "l10": 0.4,
-   "l20": 0.4,
-   "season": 0.4
-  },
-  "h2h": [
-   7.0
-  ],
-  "last10": [
-   6.0,
-   4.0,
-   4.0,
-   5.0,
-   7.0,
-   7.0,
-   7.0,
-   0.0,
-   7.0,
-   10.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "A"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Donovan Clingan",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 11.5,
-  "side": "Under",
-  "projection": 10.48,
-  "proj_min": 30.2,
-  "model_prob": 0.637,
-  "market_proj": 11.96,
-  "market_prob": 0.471,
-  "prob": 0.554,
-  "fair": "-124",
-  "book": "FanDuel",
-  "price": "+102",
-  "price_int": 102,
-  "edge": 0.1193,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "+102",
-    "edge": 0.1193
-   },
-   {
-    "book": "DraftKings",
-    "price": "-104",
-    "edge": 0.0869
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-104",
-    "edge": 0.0869
-   },
-   {
-    "book": "Bovada",
-    "price": "-105",
-    "edge": 0.0818
-   }
-  ],
-  "hit": {
-   "l5": 0.2,
-   "l10": 0.2,
-   "l20": 0.45,
-   "season": 0.5
-  },
-  "h2h": [
-   8.0
-  ],
-  "last10": [
-   10.0,
-   12.0,
-   13.0,
-   13.0,
-   18.0,
-   8.0,
-   12.0,
-   13.0,
-   13.0,
-   14.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "A"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Deni Avdija",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
-  "line": 6.5,
-  "side": "Under",
-  "projection": 5.14,
-  "proj_min": 31.7,
-  "model_prob": 0.724,
-  "market_proj": 6.2,
-  "market_prob": 0.58,
-  "prob": 0.652,
-  "fair": "-187",
-  "book": "BetMGM",
-  "price": "-140",
-  "price_int": -140,
-  "edge": 0.1175,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "-140",
-    "edge": 0.1175
-   }
-  ],
-  "hit": {
-   "l5": 0.2,
-   "l10": 0.5,
-   "l20": 0.5,
-   "season": 0.5
-  },
-  "h2h": [
-   7.0
-  ],
-  "last10": [
-   6.0,
-   4.0,
-   4.0,
-   5.0,
-   7.0,
-   7.0,
-   7.0,
-   0.0,
-   7.0,
-   10.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "A"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Scoot Henderson",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_threes",
-  "stat": "fg3m",
-  "stat_label": "3PM",
-  "line": 1.5,
-  "side": "Under",
-  "projection": 1.5,
-  "proj_min": 28.3,
-  "model_prob": 0.578,
-  "market_proj": 1.92,
-  "market_prob": 0.459,
-  "prob": 0.519,
-  "fair": "-108",
-  "book": "BetMGM",
-  "price": "+115",
-  "price_int": 115,
-  "edge": 0.1149,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "+115",
-    "edge": 0.1149
-   },
-   {
-    "book": "DraftKings",
-    "price": "+106",
-    "edge": 0.0682
-   },
-   {
-    "book": "Bovada",
-    "price": "+105",
-    "edge": 0.063
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+100",
-    "edge": 0.0371
-   },
-   {
-    "book": "BetRivers",
-    "price": "-108",
-    "edge": -0.0013
-   }
-  ],
-  "hit": {
-   "l5": 0.4,
-   "l10": 0.5,
-   "l20": 0.6,
-   "season": 0.64
-  },
-  "h2h": [
-   1.0
-  ],
-  "last10": [
-   0.0,
-   0.0,
-   5.0,
-   0.0,
-   3.0,
-   1.0,
-   2.0,
-   2.0,
-   0.0,
-   4.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "A"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Sam Hauser",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 6.5,
-  "side": "Over",
-  "projection": 8.24,
-  "proj_min": 21.3,
-  "model_prob": 0.556,
-  "market_proj": 7.31,
-  "market_prob": 0.48,
-  "prob": 0.518,
-  "fair": "-107",
-  "book": "BetMGM",
-  "price": "+115",
-  "price_int": 115,
-  "edge": 0.1134,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "+115",
-    "edge": 0.1134
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+104",
-    "edge": 0.0565
-   },
-   {
-    "book": "DraftKings",
-    "price": "-104",
-    "edge": 0.0158
-   },
-   {
-    "book": "Bovada",
-    "price": "-105",
-    "edge": 0.0111
-   },
-   {
-    "book": "BetRivers",
-    "price": "-108",
-    "edge": -0.0026
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.7,
-   "l20": 0.7,
-   "season": 0.68
-  },
-  "h2h": [
-   11.0
-  ],
-  "last10": [
-   8.0,
-   12.0,
-   9.0,
-   14.0,
-   3.0,
-   4.0,
-   8.0,
-   8.0,
-   6.0,
-   9.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "A"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Isaiah Joe",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 15.5,
-  "side": "Under",
-  "projection": 14.44,
-  "proj_min": 27.4,
-  "model_prob": 0.612,
-  "market_proj": 15.6,
-  "market_prob": 0.545,
-  "prob": 0.579,
-  "fair": "-137",
-  "book": "BetRivers",
-  "price": "-110",
-  "price_int": -110,
-  "edge": 0.105,
-  "all_books": [
-   {
-    "book": "BetRivers",
-    "price": "-110",
-    "edge": 0.105
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-125",
-    "edge": 0.0419
-   },
-   {
-    "book": "BetMGM",
-    "price": "-125",
-    "edge": 0.0419
-   }
-  ],
-  "hit": {
-   "l5": 0.2,
-   "l10": 0.5,
-   "l20": 0.55,
-   "season": 0.55
-  },
-  "h2h": [
-   8.0
-  ],
-  "last10": [
-   12.0,
-   2.0,
-   11.0,
-   9.0,
-   19.0,
-   21.0,
-   22.0,
-   23.0,
-   18.0,
-   15.0
-  ],
-  "games": 11,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "A"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Kevin Huerter",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 8.5,
-  "side": "Over",
-  "projection": 10.78,
-  "proj_min": 29.3,
-  "model_prob": 0.592,
-  "market_proj": 9.5,
-  "market_prob": 0.5,
-  "prob": 0.546,
-  "fair": "-120",
-  "book": "FanDuel",
-  "price": "+102",
-  "price_int": 102,
-  "edge": 0.1031,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "+102",
-    "edge": 0.1031
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-111",
-    "edge": 0.038
-   },
-   {
-    "book": "DraftKings",
-    "price": "-113",
-    "edge": 0.0293
-   },
-   {
-    "book": "Bovada",
     "price": "-115",
-    "edge": 0.0209
+    "edge": 0.1125
    },
    {
-    "book": "BetMGM",
+    "book": "Bovada",
     "price": "-120",
-    "edge": 0.0011
-   },
-   {
-    "book": "BetRivers",
-    "price": "-125",
-    "edge": -0.0171
+    "edge": 0.091
    }
   ],
   "hit": {
-   "l5": 0.4,
+   "l5": 0.8,
    "l10": 0.7,
-   "l20": 0.55,
-   "season": 0.55
+   "l20": 0.6,
+   "season": 0.6
   },
   "h2h": [
-   3.0
+   13.0
   ],
   "last10": [
-   11.0,
+   24.0,
+   32.0,
+   24.0,
+   24.0,
+   27.0,
+   41.0,
    20.0,
-   9.0,
-   11.0,
-   20.0,
-   2.0,
-   13.0,
-   6.0,
-   12.0,
-   6.0
+   23.0,
+   22.0,
+   17.0
   ],
   "games": 20,
   "injury": "",
@@ -1927,31 +1602,51 @@
   "market": "player_points_rebounds_assists",
   "stat": "pra",
   "stat_label": "Pts+Reb+Ast",
-  "line": 13.5,
+  "line": 14.5,
   "side": "Over",
   "projection": 18.09,
   "proj_min": 29.3,
-  "model_prob": 0.691,
-  "market_proj": 15.57,
-  "market_prob": 0.556,
-  "prob": 0.623,
-  "fair": "-165",
+  "model_prob": 0.638,
+  "market_proj": 15.27,
+  "market_prob": 0.484,
+  "prob": 0.561,
+  "fair": "-128",
   "book": "FanDuel",
-  "price": "-130",
-  "price_int": -130,
-  "edge": 0.1028,
+  "price": "+100",
+  "price_int": 100,
+  "edge": 0.1216,
   "all_books": [
    {
     "book": "FanDuel",
-    "price": "-130",
-    "edge": 0.1028
+    "price": "+100",
+    "edge": 0.1216
+   },
+   {
+    "book": "DraftKings",
+    "price": "-105",
+    "edge": 0.0949
+   },
+   {
+    "book": "Bovada",
+    "price": "-105",
+    "edge": 0.0949
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-106",
+    "edge": 0.0898
+   },
+   {
+    "book": "BetMGM",
+    "price": "-115",
+    "edge": 0.0484
    }
   ],
   "hit": {
    "l5": 0.6,
    "l10": 0.7,
-   "l20": 0.55,
-   "season": 0.55
+   "l20": 0.45,
+   "season": 0.45
   },
   "h2h": [
    8.0
@@ -1977,121 +1672,75 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Donovan Clingan",
+  "player": "Scoot Henderson",
   "team": "POR",
   "opp": "MEM",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 12.5,
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 2.5,
   "side": "Under",
-  "projection": 10.48,
-  "proj_min": 30.2,
-  "model_prob": 0.735,
-  "market_proj": 11.96,
-  "market_prob": 0.581,
-  "prob": 0.658,
-  "fair": "-192",
-  "book": "BetRivers",
-  "price": "-148",
-  "price_int": -148,
-  "edge": 0.1022,
+  "projection": 2.44,
+  "proj_min": 28.3,
+  "model_prob": 0.576,
+  "market_proj": 3.18,
+  "market_prob": 0.42,
+  "prob": 0.498,
+  "fair": "+101",
+  "book": "Bovada",
+  "price": "+125",
+  "price_int": 125,
+  "edge": 0.1207,
   "all_books": [
    {
-    "book": "BetRivers",
-    "price": "-148",
-    "edge": 0.1022
+    "book": "Bovada",
+    "price": "+125",
+    "edge": 0.1207
    },
    {
-    "book": "BetMGM",
-    "price": "-150",
-    "edge": 0.0963
+    "book": "DraftKings",
+    "price": "+123",
+    "edge": 0.1108
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+118",
+    "edge": 0.0859
+   },
+   {
+    "book": "BetRivers",
+    "price": "+104",
+    "edge": 0.0161
    }
   ],
   "hit": {
-   "l5": 0.4,
-   "l10": 0.4,
-   "l20": 0.6,
-   "season": 0.64
+   "l5": 0.6,
+   "l10": 0.6,
+   "l20": 0.7,
+   "season": 0.73
   },
   "h2h": [
-   8.0
+   0.0
   ],
   "last10": [
-   10.0,
-   12.0,
-   13.0,
-   13.0,
-   18.0,
-   8.0,
-   12.0,
-   13.0,
-   13.0,
-   14.0
+   0.0,
+   1.0,
+   3.0,
+   1.0,
+   3.0,
+   1.0,
+   7.0,
+   4.0,
+   2.0,
+   2.0
   ],
   "games": 22,
   "injury": "",
-  "teammates_out": [],
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
   "flags": [],
   "grade": "A"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Deni Avdija",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 24.5,
-  "side": "Under",
-  "projection": 21.04,
-  "proj_min": 31.7,
-  "model_prob": 0.699,
-  "market_proj": 26.06,
-  "market_prob": 0.464,
-  "prob": 0.581,
-  "fair": "-139",
-  "book": "FanDuel",
-  "price": "-112",
-  "price_int": -112,
-  "edge": 0.1003,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "-112",
-    "edge": 0.1003
-   }
-  ],
-  "hit": {
-   "l5": 0.4,
-   "l10": 0.3,
-   "l20": 0.55,
-   "season": 0.55
-  },
-  "h2h": [
-   24.0
-  ],
-  "last10": [
-   28.0,
-   34.0,
-   27.0,
-   20.0,
-   31.0,
-   33.0,
-   26.0,
-   7.0,
-   20.0,
-   27.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [
-   "big gap vs market - check news"
-  ],
-  "grade": "C"
  },
  {
   "game": "BOS @ DET",
@@ -2107,19 +1756,19 @@
   "projection": 35.92,
   "proj_min": 35.1,
   "model_prob": 0.736,
-  "market_proj": 41.43,
-  "market_prob": 0.528,
-  "prob": 0.632,
-  "fair": "-172",
+  "market_proj": 40.96,
+  "market_prob": 0.547,
+  "prob": 0.641,
+  "fair": "-179",
   "book": "BetMGM",
   "price": "-135",
   "price_int": -135,
-  "edge": 0.0998,
+  "edge": 0.1164,
   "all_books": [
    {
     "book": "BetMGM",
     "price": "-135",
-    "edge": 0.0998
+    "edge": 0.1164
    }
   ],
   "hit": {
@@ -2152,152 +1801,200 @@
   "grade": "C"
  },
  {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Sidy Cissoko",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 12.5,
-  "side": "Over",
-  "projection": 15.97,
-  "proj_min": 28.4,
-  "model_prob": 0.634,
-  "market_proj": 13.82,
-  "market_prob": 0.511,
-  "prob": 0.573,
-  "fair": "-134",
-  "book": "BetRivers",
-  "price": "-109",
-  "price_int": -109,
-  "edge": 0.0982,
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Paul George",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 18.5,
+  "side": "Under",
+  "projection": 16.6,
+  "proj_min": 30.2,
+  "model_prob": 0.647,
+  "market_proj": 18.59,
+  "market_prob": 0.541,
+  "prob": 0.594,
+  "fair": "-146",
+  "book": "FanDuel",
+  "price": "-115",
+  "price_int": -115,
+  "edge": 0.1099,
   "all_books": [
    {
-    "book": "BetRivers",
-    "price": "-109",
-    "edge": 0.0982
-   },
-   {
     "book": "FanDuel",
-    "price": "-114",
-    "edge": 0.0752
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-118",
-    "edge": 0.0582
-   },
-   {
-    "book": "DraftKings",
-    "price": "-125",
-    "edge": 0.031
-   },
-   {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": 0.031
+    "price": "-115",
+    "edge": 0.1099
    }
   ],
   "hit": {
    "l5": 0.4,
    "l10": 0.4,
-   "l20": 0.35,
-   "season": 0.36
+   "l20": 0.5,
+   "season": 0.5
   },
   "h2h": [
-   12.0
+   38.0
   ],
   "last10": [
-   12.0,
-   12.0,
-   21.0,
-   14.0,
-   9.0,
+   27.0,
+   36.0,
+   7.0,
    22.0,
-   9.0,
-   24.0,
+   10.0,
+   19.0,
+   28.0,
    8.0,
-   8.0
+   12.0,
+   21.0
   ],
-  "games": 22,
+  "games": 18,
   "injury": "",
   "teammates_out": [],
   "flags": [],
-  "grade": "B"
+  "grade": "A"
  },
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Cedric Coward",
-  "team": "MEM",
-  "opp": "POR",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 28.5,
+  "player": "Scoot Henderson",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 15.5,
   "side": "Under",
-  "projection": 26.05,
-  "proj_min": 29.4,
-  "model_prob": 0.643,
-  "market_proj": 29.02,
-  "market_prob": 0.511,
-  "prob": 0.577,
-  "fair": "-136",
-  "book": "BetMGM",
-  "price": "-111",
-  "price_int": -111,
-  "edge": 0.0968,
+  "projection": 13.67,
+  "proj_min": 28.3,
+  "model_prob": 0.656,
+  "market_proj": 16.52,
+  "market_prob": 0.492,
+  "prob": 0.574,
+  "fair": "-135",
+  "book": "DraftKings",
+  "price": "-109",
+  "price_int": -109,
+  "edge": 0.1009,
   "all_books": [
    {
-    "book": "BetMGM",
-    "price": "-111",
-    "edge": 0.0968
-   },
-   {
-    "book": "BetRivers",
-    "price": "-114",
-    "edge": 0.0831
-   },
-   {
     "book": "DraftKings",
-    "price": "-118",
-    "edge": 0.0659
+    "price": "-109",
+    "edge": 0.1009
    },
    {
     "book": "Bovada",
-    "price": "-120",
-    "edge": 0.0578
+    "price": "-110",
+    "edge": 0.0961
    },
    {
     "book": "BetOnline.ag",
-    "price": "-120",
-    "edge": 0.0578
+    "price": "-114",
+    "edge": 0.0778
+   },
+   {
+    "book": "BetMGM",
+    "price": "-115",
+    "edge": 0.0734
+   },
+   {
+    "book": "FanDuel",
+    "price": "-118",
+    "edge": 0.0607
    }
   ],
   "hit": {
-   "l5": 0.6,
-   "l10": 0.6,
-   "l20": 0.6,
-   "season": 0.59
+   "l5": 0.4,
+   "l10": 0.5,
+   "l20": 0.75,
+   "season": 0.77
   },
   "h2h": [
-   28.0
+   9.0
   ],
   "last10": [
-   32.0,
-   28.0,
+   10.0,
+   9.0,
    27.0,
-   32.0,
-   28.0,
-   25.0,
-   28.0,
-   33.0,
-   31.0,
-   25.0
+   3.0,
+   17.0,
+   10.0,
+   18.0,
+   20.0,
+   11.0,
+   26.0
   ],
   "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "A"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Derrick White",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 3.5,
+  "side": "Over",
+  "projection": 3.88,
+  "proj_min": 29.3,
+  "model_prob": 0.499,
+  "market_proj": 3.42,
+  "market_prob": 0.42,
+  "prob": 0.46,
+  "fair": "+118",
+  "book": "BetOnline.ag",
+  "price": "+139",
+  "price_int": 139,
+  "edge": 0.0985,
+  "all_books": [
+   {
+    "book": "BetOnline.ag",
+    "price": "+139",
+    "edge": 0.0985
+   },
+   {
+    "book": "BetMGM",
+    "price": "+130",
+    "edge": 0.0571
+   },
+   {
+    "book": "BetRivers",
+    "price": "+116",
+    "edge": -0.0073
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.3,
+   "l20": 0.4,
+   "season": 0.38
+  },
+  "h2h": [
+   1.0
+  ],
+  "last10": [
+   1.0,
+   4.0,
+   3.0,
+   3.0,
+   3.0,
+   7.0,
+   3.0,
+   5.0,
+   1.0,
+   2.0
+  ],
+  "games": 21,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -2317,19 +2014,19 @@
   "projection": 4.24,
   "proj_min": 34.3,
   "model_prob": 0.59,
-  "market_proj": 5.3,
-  "market_prob": 0.422,
-  "prob": 0.506,
-  "fair": "-102",
+  "market_proj": 5.28,
+  "market_prob": 0.425,
+  "prob": 0.507,
+  "fair": "-103",
   "book": "FanDuel",
   "price": "+116",
   "price_int": 116,
-  "edge": 0.0928,
+  "edge": 0.0958,
   "all_books": [
    {
     "book": "FanDuel",
     "price": "+116",
-    "edge": 0.0928
+    "edge": 0.0958
    }
   ],
   "hit": {
@@ -2362,81 +2059,83 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Ty Jerome",
-  "team": "MEM",
-  "opp": "POR",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 28.5,
+  "player": "Deni Avdija",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 7.5,
   "side": "Under",
-  "projection": 25.4,
-  "proj_min": 27.9,
-  "model_prob": 0.67,
-  "market_proj": 28.89,
-  "market_prob": 0.517,
-  "prob": 0.593,
-  "fair": "-146",
-  "book": "DraftKings",
-  "price": "-119",
-  "price_int": -119,
-  "edge": 0.092,
+  "projection": 6.83,
+  "proj_min": 31.7,
+  "model_prob": 0.621,
+  "market_proj": 7.61,
+  "market_prob": 0.519,
+  "prob": 0.57,
+  "fair": "-133",
+  "book": "BetRivers",
+  "price": "-109",
+  "price_int": -109,
+  "edge": 0.0932,
   "all_books": [
    {
-    "book": "DraftKings",
-    "price": "-119",
-    "edge": 0.092
-   },
-   {
-    "book": "Bovada",
-    "price": "-120",
-    "edge": 0.0879
-   },
-   {
-    "book": "FanDuel",
-    "price": "-125",
-    "edge": 0.0681
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-125",
-    "edge": 0.0681
+    "book": "BetRivers",
+    "price": "-109",
+    "edge": 0.0932
    },
    {
     "book": "BetMGM",
-    "price": "-125",
-    "edge": 0.0681
+    "price": "-120",
+    "edge": 0.0452
    },
    {
-    "book": "BetRivers",
-    "price": "-132",
-    "edge": 0.0429
+    "book": "FanDuel",
+    "price": "-122",
+    "edge": 0.0374
+   },
+   {
+    "book": "Bovada",
+    "price": "-125",
+    "edge": 0.0262
+   },
+   {
+    "book": "DraftKings",
+    "price": "-127",
+    "edge": 0.019
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-128",
+    "edge": 0.0155
    }
   ],
   "hit": {
-   "l5": 0.8,
-   "l10": 0.6,
-   "l20": 0.5,
-   "season": 0.5
+   "l5": 0.4,
+   "l10": 0.5,
+   "l20": 0.6,
+   "season": 0.6
   },
   "h2h": [
-   15.0
+   9.0
   ],
   "last10": [
-   35.0,
-   29.0,
-   28.0,
-   28.0,
-   36.0,
-   29.0,
-   22.0,
-   18.0,
-   20.0,
-   25.0
+   3.0,
+   6.0,
+   8.0,
+   9.0,
+   3.0,
+   12.0,
+   7.0,
+   7.0,
+   15.0,
+   8.0
   ],
-  "games": 18,
+  "games": 20,
   "injury": "",
-  "teammates_out": [],
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
   "flags": [],
   "grade": "B"
  },
@@ -2454,44 +2153,39 @@
   "projection": 2.79,
   "proj_min": 27.4,
   "model_prob": 0.69,
-  "market_proj": 3.45,
-  "market_prob": 0.56,
-  "prob": 0.625,
-  "fair": "-166",
+  "market_proj": 3.43,
+  "market_prob": 0.563,
+  "prob": 0.626,
+  "fair": "-168",
   "book": "BetMGM",
   "price": "-135",
   "price_int": -135,
-  "edge": 0.0875,
+  "edge": 0.0904,
   "all_books": [
    {
     "book": "BetMGM",
     "price": "-135",
-    "edge": 0.0875
+    "edge": 0.0904
    },
    {
     "book": "BetOnline.ag",
-    "price": "-147",
-    "edge": 0.0498
-   },
-   {
-    "book": "DraftKings",
-    "price": "-148",
-    "edge": 0.0469
+    "price": "-149",
+    "edge": 0.0468
    },
    {
     "book": "Bovada",
     "price": "-150",
-    "edge": 0.0413
+    "edge": 0.044
+   },
+   {
+    "book": "DraftKings",
+    "price": "-153",
+    "edge": 0.0358
    },
    {
     "book": "BetRivers",
-    "price": "-157",
-    "edge": 0.0227
-   },
-   {
-    "book": "FanDuel",
-    "price": "-162",
-    "edge": 0.0104
+    "price": "-167",
+    "edge": 0.0015
    }
   ],
   "hit": {
@@ -2524,77 +2218,6 @@
  {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
-  "player": "Kevin Huerter",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 14.5,
-  "side": "Over",
-  "projection": 18.09,
-  "proj_min": 29.3,
-  "model_prob": 0.638,
-  "market_proj": 15.57,
-  "market_prob": 0.501,
-  "prob": 0.569,
-  "fair": "-132",
-  "book": "BetOnline.ag",
-  "price": "-110",
-  "price_int": -110,
-  "edge": 0.0868,
-  "all_books": [
-   {
-    "book": "BetOnline.ag",
-    "price": "-110",
-    "edge": 0.0868
-   },
-   {
-    "book": "DraftKings",
-    "price": "-115",
-    "edge": 0.0643
-   },
-   {
-    "book": "Bovada",
-    "price": "-115",
-    "edge": 0.0643
-   },
-   {
-    "book": "BetMGM",
-    "price": "-120",
-    "edge": 0.0436
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.7,
-   "l20": 0.45,
-   "season": 0.45
-  },
-  "h2h": [
-   8.0
-  ],
-  "last10": [
-   12.0,
-   31.0,
-   17.0,
-   19.0,
-   26.0,
-   6.0,
-   24.0,
-   13.0,
-   17.0,
-   19.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "B"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
   "player": "Daniss Jenkins",
   "team": "DET",
   "opp": "BOS",
@@ -2606,39 +2229,39 @@
   "projection": 4.24,
   "proj_min": 34.3,
   "model_prob": 0.73,
-  "market_proj": 5.3,
-  "market_prob": 0.572,
-  "prob": 0.651,
-  "fair": "-187",
+  "market_proj": 5.28,
+  "market_prob": 0.575,
+  "prob": 0.653,
+  "fair": "-188",
   "book": "BetMGM",
   "price": "-150",
   "price_int": -150,
-  "edge": 0.0857,
+  "edge": 0.088,
   "all_books": [
    {
     "book": "BetMGM",
     "price": "-150",
-    "edge": 0.0857
+    "edge": 0.088
    },
    {
     "book": "BetOnline.ag",
     "price": "-156",
-    "edge": 0.069
+    "edge": 0.0713
    },
    {
     "book": "DraftKings",
-    "price": "-157",
-    "edge": 0.0663
-   },
-   {
-    "book": "BetRivers",
     "price": "-159",
-    "edge": 0.0611
+    "edge": 0.0634
    },
    {
     "book": "Bovada",
     "price": "-160",
-    "edge": 0.0585
+    "edge": 0.0608
+   },
+   {
+    "book": "BetRivers",
+    "price": "-162",
+    "edge": 0.0558
    }
   ],
   "hit": {
@@ -2671,6 +2294,162 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
+  "player": "Scoot Henderson",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 1.5,
+  "side": "Under",
+  "projection": 1.5,
+  "proj_min": 28.3,
+  "model_prob": 0.578,
+  "market_proj": 1.99,
+  "market_prob": 0.442,
+  "prob": 0.51,
+  "fair": "-104",
+  "book": "BetOnline.ag",
+  "price": "+113",
+  "price_int": 113,
+  "edge": 0.0867,
+  "all_books": [
+   {
+    "book": "BetOnline.ag",
+    "price": "+113",
+    "edge": 0.0867
+   },
+   {
+    "book": "BetRivers",
+    "price": "+112",
+    "edge": 0.0816
+   },
+   {
+    "book": "DraftKings",
+    "price": "+111",
+    "edge": 0.0765
+   },
+   {
+    "book": "Bovada",
+    "price": "+110",
+    "edge": 0.0714
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.5,
+   "l20": 0.6,
+   "season": 0.64
+  },
+  "h2h": [
+   1.0
+  ],
+  "last10": [
+   0.0,
+   0.0,
+   5.0,
+   0.0,
+   3.0,
+   1.0,
+   2.0,
+   2.0,
+   0.0,
+   4.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Deni Avdija",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 1.5,
+  "side": "Under",
+  "projection": 1.84,
+  "proj_min": 31.7,
+  "model_prob": 0.48,
+  "market_proj": 2.06,
+  "market_prob": 0.425,
+  "prob": 0.452,
+  "fair": "+121",
+  "book": "BetMGM",
+  "price": "+140",
+  "price_int": 140,
+  "edge": 0.0858,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "+140",
+    "edge": 0.0858
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+121",
+    "edge": -0.0002
+   },
+   {
+    "book": "DraftKings",
+    "price": "+120",
+    "edge": -0.0047
+   },
+   {
+    "book": "Bovada",
+    "price": "+120",
+    "edge": -0.0047
+   },
+   {
+    "book": "BetRivers",
+    "price": "+120",
+    "edge": -0.0047
+   },
+   {
+    "book": "FanDuel",
+    "price": "+110",
+    "edge": -0.0499
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.3,
+   "l20": 0.35,
+   "season": 0.35
+  },
+  "h2h": [
+   0.0
+  ],
+  "last10": [
+   4.0,
+   3.0,
+   3.0,
+   2.0,
+   5.0,
+   5.0,
+   0.0,
+   0.0,
+   0.0,
+   3.0
+  ],
+  "games": 20,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
   "player": "Cedric Coward",
   "team": "MEM",
   "opp": "POR",
@@ -2682,44 +2461,44 @@
   "projection": 3.06,
   "proj_min": 29.4,
   "model_prob": 0.637,
-  "market_proj": 3.74,
-  "market_prob": 0.509,
-  "prob": 0.573,
-  "fair": "-134",
+  "market_proj": 3.73,
+  "market_prob": 0.51,
+  "prob": 0.574,
+  "fair": "-135",
   "book": "BetRivers",
-  "price": "-113",
-  "price_int": -113,
-  "edge": 0.0802,
+  "price": "-112",
+  "price_int": -112,
+  "edge": 0.0857,
   "all_books": [
    {
     "book": "BetRivers",
-    "price": "-113",
-    "edge": 0.0802
+    "price": "-112",
+    "edge": 0.0857
    },
    {
     "book": "DraftKings",
     "price": "-115",
-    "edge": 0.0714
+    "edge": 0.0723
    },
    {
     "book": "Bovada",
     "price": "-115",
-    "edge": 0.0714
+    "edge": 0.0723
    },
    {
     "book": "BetOnline.ag",
-    "price": "-122",
-    "edge": 0.0428
+    "price": "-123",
+    "edge": 0.0399
    },
    {
     "book": "BetMGM",
     "price": "-125",
-    "edge": 0.0315
+    "edge": 0.0324
    },
    {
     "book": "FanDuel",
-    "price": "-132",
-    "edge": 0.0072
+    "price": "-136",
+    "edge": -0.0047
    }
   ],
   "hit": {
@@ -2750,81 +2529,144 @@
   "grade": "B"
  },
  {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "John Collins",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_threes",
-  "stat": "fg3m",
-  "stat_label": "3PM",
-  "line": 1.5,
-  "side": "Over",
-  "projection": 1.62,
-  "proj_min": 25.2,
-  "model_prob": 0.456,
-  "market_proj": 1.33,
-  "market_prob": 0.369,
-  "prob": 0.412,
-  "fair": "+142",
-  "book": "Bovada",
-  "price": "+160",
-  "price_int": 160,
-  "edge": 0.0724,
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Donovan Clingan",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 28.5,
+  "side": "Under",
+  "projection": 25.72,
+  "proj_min": 30.2,
+  "model_prob": 0.657,
+  "market_proj": 28.58,
+  "market_prob": 0.531,
+  "prob": 0.594,
+  "fair": "-146",
+  "book": "DraftKings",
+  "price": "-121",
+  "price_int": -121,
+  "edge": 0.0846,
   "all_books": [
    {
-    "book": "Bovada",
-    "price": "+160",
-    "edge": 0.0724
-   },
-   {
     "book": "DraftKings",
-    "price": "+158",
-    "edge": 0.0642
+    "price": "-121",
+    "edge": 0.0846
    },
    {
     "book": "BetRivers",
-    "price": "+155",
-    "edge": 0.0518
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+152",
-    "edge": 0.0394
-   },
-   {
-    "book": "FanDuel",
-    "price": "+142",
-    "edge": -0.0018
-   },
-   {
-    "book": "BetMGM",
-    "price": "+125",
-    "edge": -0.072
+    "price": "-124",
+    "edge": 0.0728
    }
   ],
   "hit": {
-   "l5": 0.4,
-   "l10": 0.5,
-   "l20": 0.45,
-   "season": 0.43
+   "l5": 0.8,
+   "l10": 0.6,
+   "l20": 0.65,
+   "season": 0.68
   },
   "h2h": [
-   0.0
+   20.0
   ],
   "last10": [
-   2.0,
-   1.0,
-   4.0,
-   0.0,
-   4.0,
-   2.0,
-   1.0,
-   0.0,
-   6.0,
-   0.0
+   21.0,
+   29.0,
+   22.0,
+   39.0,
+   38.0,
+   15.0,
+   24.0,
+   26.0,
+   33.0,
+   28.0
   ],
-  "games": 21,
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Cedric Coward",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 17.5,
+  "side": "Under",
+  "projection": 15.85,
+  "proj_min": 29.4,
+  "model_prob": 0.637,
+  "market_proj": 18.0,
+  "market_prob": 0.52,
+  "prob": 0.579,
+  "fair": "-137",
+  "book": "BetMGM",
+  "price": "-115",
+  "price_int": -115,
+  "edge": 0.0818,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "-115",
+    "edge": 0.0818
+   },
+   {
+    "book": "DraftKings",
+    "price": "-122",
+    "edge": 0.0529
+   },
+   {
+    "book": "BetRivers",
+    "price": "-122",
+    "edge": 0.0529
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-123",
+    "edge": 0.049
+   },
+   {
+    "book": "Bovada",
+    "price": "-125",
+    "edge": 0.0415
+   },
+   {
+    "book": "FanDuel",
+    "price": "-130",
+    "edge": 0.0237
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.4,
+   "l20": 0.6,
+   "season": 0.64
+  },
+  "h2h": [
+   17.0
+  ],
+  "last10": [
+   18.0,
+   20.0,
+   19.0,
+   23.0,
+   16.0,
+   14.0,
+   22.0,
+   16.0,
+   24.0,
+   12.0
+  ],
+  "games": 22,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -2836,74 +2678,54 @@
   "player": "Ty Jerome",
   "team": "MEM",
   "opp": "POR",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
-  "line": 4.5,
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 27.5,
   "side": "Under",
-  "projection": 3.83,
+  "projection": 25.4,
   "proj_min": 27.9,
-  "model_prob": 0.659,
-  "market_proj": 4.46,
-  "market_prob": 0.553,
-  "prob": 0.606,
-  "fair": "-154",
-  "book": "FanDuel",
-  "price": "-130",
-  "price_int": -130,
-  "edge": 0.0715,
+  "model_prob": 0.63,
+  "market_proj": 28.71,
+  "market_prob": 0.48,
+  "prob": 0.555,
+  "fair": "-125",
+  "book": "DraftKings",
+  "price": "-106",
+  "price_int": -106,
+  "edge": 0.0784,
   "all_books": [
    {
-    "book": "FanDuel",
-    "price": "-130",
-    "edge": 0.0715
-   },
-   {
     "book": "DraftKings",
-    "price": "-143",
-    "edge": 0.0291
+    "price": "-106",
+    "edge": 0.0784
    },
    {
-    "book": "BetOnline.ag",
-    "price": "-143",
-    "edge": 0.0291
-   },
-   {
-    "book": "Bovada",
-    "price": "-145",
-    "edge": 0.0233
-   },
-   {
-    "book": "BetMGM",
-    "price": "-150",
-    "edge": 0.0094
-   },
-   {
-    "book": "BetRivers",
-    "price": "-167",
-    "edge": -0.0317
+    "book": "FanDuel",
+    "price": "-114",
+    "edge": 0.0416
    }
   ],
   "hit": {
    "l5": 0.8,
-   "l10": 0.6,
-   "l20": 0.44,
-   "season": 0.44
+   "l10": 0.4,
+   "l20": 0.33,
+   "season": 0.33
   },
   "h2h": [
-   3.0
+   15.0
   ],
   "last10": [
-   2.0,
-   5.0,
-   9.0,
-   6.0,
-   3.0,
-   7.0,
-   3.0,
-   4.0,
-   4.0,
-   4.0
+   35.0,
+   29.0,
+   28.0,
+   28.0,
+   36.0,
+   29.0,
+   22.0,
+   18.0,
+   20.0,
+   25.0
   ],
   "games": 18,
   "injury": "",
@@ -2914,59 +2736,802 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Toumani Camara",
+  "player": "Sidy Cissoko",
   "team": "POR",
   "opp": "MEM",
   "market": "player_points",
   "stat": "pts",
   "stat_label": "Points",
-  "line": 11.5,
+  "line": 7.5,
   "side": "Over",
-  "projection": 13.65,
-  "proj_min": 33.2,
-  "model_prob": 0.578,
-  "market_proj": 13.35,
-  "market_prob": 0.559,
-  "prob": 0.568,
-  "fair": "-132",
-  "book": "BetRivers",
-  "price": "-114",
-  "price_int": -114,
-  "edge": 0.0666,
+  "projection": 9.8,
+  "proj_min": 28.4,
+  "model_prob": 0.597,
+  "market_proj": 9.0,
+  "market_prob": 0.537,
+  "prob": 0.567,
+  "fair": "-131",
+  "book": "BetMGM",
+  "price": "-111",
+  "price_int": -111,
+  "edge": 0.0779,
   "all_books": [
    {
-    "book": "BetRivers",
-    "price": "-114",
-    "edge": 0.0666
-   },
+    "book": "BetMGM",
+    "price": "-111",
+    "edge": 0.0779
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.4,
+   "l20": 0.35,
+   "season": 0.36
+  },
+  "h2h": [
+   4.0
+  ],
+  "last10": [
+   5.0,
+   6.0,
+   13.0,
+   11.0,
+   5.0,
+   16.0,
+   4.0,
+   18.0,
+   4.0,
+   2.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Donovan Clingan",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 27.5,
+  "side": "Under",
+  "projection": 25.72,
+  "proj_min": 30.2,
+  "model_prob": 0.616,
+  "market_proj": 28.58,
+  "market_prob": 0.486,
+  "prob": 0.551,
+  "fair": "-123",
+  "book": "BetMGM",
+  "price": "-105",
+  "price_int": -105,
+  "edge": 0.0759,
+  "all_books": [
    {
     "book": "BetMGM",
-    "price": "-120",
-    "edge": 0.0417
+    "price": "-105",
+    "edge": 0.0759
+   },
+   {
+    "book": "FanDuel",
+    "price": "-106",
+    "edge": 0.071
+   },
+   {
+    "book": "Bovada",
+    "price": "-110",
+    "edge": 0.0521
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-110",
+    "edge": 0.0521
    }
   ],
   "hit": {
    "l5": 0.6,
-   "l10": 0.4,
-   "l20": 0.55,
-   "season": 0.59
+   "l10": 0.5,
+   "l20": 0.6,
+   "season": 0.64
+  },
+  "h2h": [
+   20.0
+  ],
+  "last10": [
+   21.0,
+   29.0,
+   22.0,
+   39.0,
+   38.0,
+   15.0,
+   24.0,
+   26.0,
+   33.0,
+   28.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Scoot Henderson",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 3.5,
+  "side": "Under",
+  "projection": 2.44,
+  "proj_min": 28.3,
+  "model_prob": 0.755,
+  "market_proj": 3.18,
+  "market_prob": 0.614,
+  "prob": 0.685,
+  "fair": "-217",
+  "book": "BetMGM",
+  "price": "-175",
+  "price_int": -175,
+  "edge": 0.0758,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "-175",
+    "edge": 0.0758
+   },
+   {
+    "book": "FanDuel",
+    "price": "-180",
+    "edge": 0.0649
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.8,
+   "l20": 0.85,
+   "season": 0.86
+  },
+  "h2h": [
+   0.0
+  ],
+  "last10": [
+   0.0,
+   1.0,
+   3.0,
+   1.0,
+   3.0,
+   1.0,
+   7.0,
+   4.0,
+   2.0,
+   2.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Ty Jerome",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 28.5,
+  "side": "Under",
+  "projection": 25.4,
+  "proj_min": 27.9,
+  "model_prob": 0.67,
+  "market_proj": 28.71,
+  "market_prob": 0.525,
+  "prob": 0.597,
+  "fair": "-148",
+  "book": "Bovada",
+  "price": "-125",
+  "price_int": -125,
+  "edge": 0.0752,
+  "all_books": [
+   {
+    "book": "Bovada",
+    "price": "-125",
+    "edge": 0.0752
+   },
+   {
+    "book": "BetRivers",
+    "price": "-125",
+    "edge": 0.0752
+   },
+   {
+    "book": "BetMGM",
+    "price": "-125",
+    "edge": 0.0752
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-128",
+    "edge": 0.064
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.6,
+   "l20": 0.5,
+   "season": 0.5
+  },
+  "h2h": [
+   15.0
+  ],
+  "last10": [
+   35.0,
+   29.0,
+   28.0,
+   28.0,
+   36.0,
+   29.0,
+   22.0,
+   18.0,
+   20.0,
+   25.0
+  ],
+  "games": 18,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Scoot Henderson",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 22.5,
+  "side": "Under",
+  "projection": 19.74,
+  "proj_min": 28.3,
+  "model_prob": 0.671,
+  "market_proj": 22.92,
+  "market_prob": 0.521,
+  "prob": 0.596,
+  "fair": "-148",
+  "book": "FanDuel",
+  "price": "-125",
+  "price_int": -125,
+  "edge": 0.0734,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "-125",
+    "edge": 0.0734
+   },
+   {
+    "book": "Bovada",
+    "price": "-125",
+    "edge": 0.0734
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-125",
+    "edge": 0.0734
+   },
+   {
+    "book": "DraftKings",
+    "price": "-127",
+    "edge": 0.0659
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.5,
+   "l20": 0.75,
+   "season": 0.77
   },
   "h2h": [
    13.0
   ],
   "last10": [
-   3.0,
-   10.0,
-   18.0,
-   6.0,
+   11.0,
+   11.0,
+   37.0,
    5.0,
-   8.0,
-   20.0,
-   6.0,
-   26.0,
-   18.0
+   23.0,
+   16.0,
+   31.0,
+   29.0,
+   16.0,
+   31.0
   ],
   "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Ty Jerome",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 2.5,
+  "side": "Under",
+  "projection": 1.88,
+  "proj_min": 27.9,
+  "model_prob": 0.707,
+  "market_proj": 2.49,
+  "market_prob": 0.563,
+  "prob": 0.635,
+  "fair": "-174",
+  "book": "Bovada",
+  "price": "-145",
+  "price_int": -145,
+  "edge": 0.0721,
+  "all_books": [
+   {
+    "book": "Bovada",
+    "price": "-145",
+    "edge": 0.0721
+   },
+   {
+    "book": "DraftKings",
+    "price": "-146",
+    "edge": 0.0691
+   },
+   {
+    "book": "FanDuel",
+    "price": "-148",
+    "edge": 0.0633
+   },
+   {
+    "book": "BetMGM",
+    "price": "-155",
+    "edge": 0.0439
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-156",
+    "edge": 0.0413
+   },
+   {
+    "book": "BetRivers",
+    "price": "-167",
+    "edge": 0.0145
+   }
+  ],
+  "hit": {
+   "l5": 1.0,
+   "l10": 0.7,
+   "l20": 0.67,
+   "season": 0.67
+  },
+  "h2h": [
+   1.0
+  ],
+  "last10": [
+   5.0,
+   1.0,
+   2.0,
+   3.0,
+   7.0,
+   1.0,
+   2.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  "games": 18,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Cedric Coward",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 28.5,
+  "side": "Under",
+  "projection": 26.05,
+  "proj_min": 29.4,
+  "model_prob": 0.643,
+  "market_proj": 29.28,
+  "market_prob": 0.499,
+  "prob": 0.571,
+  "fair": "-133",
+  "book": "BetRivers",
+  "price": "-114",
+  "price_int": -114,
+  "edge": 0.0718,
+  "all_books": [
+   {
+    "book": "BetRivers",
+    "price": "-114",
+    "edge": 0.0718
+   },
+   {
+    "book": "DraftKings",
+    "price": "-115",
+    "edge": 0.0675
+   },
+   {
+    "book": "Bovada",
+    "price": "-115",
+    "edge": 0.0675
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-119",
+    "edge": 0.0508
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.6,
+   "l20": 0.6,
+   "season": 0.59
+  },
+  "h2h": [
+   28.0
+  ],
+  "last10": [
+   32.0,
+   28.0,
+   27.0,
+   32.0,
+   28.0,
+   25.0,
+   28.0,
+   33.0,
+   31.0,
+   25.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Jaylen Wells",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 3.5,
+  "side": "Over",
+  "projection": 3.61,
+  "proj_min": 25.3,
+  "model_prob": 0.454,
+  "market_proj": 3.4,
+  "market_prob": 0.417,
+  "prob": 0.435,
+  "fair": "+130",
+  "book": "FanDuel",
+  "price": "+146",
+  "price_int": 146,
+  "edge": 0.0701,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "+146",
+    "edge": 0.0701
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+130",
+    "edge": 0.0005
+   },
+   {
+    "book": "Bovada",
+    "price": "+125",
+    "edge": -0.0212
+   },
+   {
+    "book": "BetMGM",
+    "price": "+125",
+    "edge": -0.0212
+   },
+   {
+    "book": "DraftKings",
+    "price": "+123",
+    "edge": -0.0299
+   },
+   {
+    "book": "BetRivers",
+    "price": "+112",
+    "edge": -0.0778
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.6,
+   "l20": 0.35,
+   "season": 0.43
+  },
+  "h2h": [
+   1.0
+  ],
+  "last10": [
+   4.0,
+   4.0,
+   7.0,
+   1.0,
+   2.0,
+   6.0,
+   3.0,
+   4.0,
+   4.0,
+   3.0
+  ],
+  "games": 23,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Kevin Huerter",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 8.5,
+  "side": "Over",
+  "projection": 10.78,
+  "proj_min": 29.3,
+  "model_prob": 0.592,
+  "market_proj": 9.2,
+  "market_prob": 0.477,
+  "prob": 0.535,
+  "fair": "-115",
+  "book": "FanDuel",
+  "price": "+100",
+  "price_int": 100,
+  "edge": 0.0695,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "+100",
+    "edge": 0.0695
+   },
+   {
+    "book": "DraftKings",
+    "price": "+100",
+    "edge": 0.0695
+   },
+   {
+    "book": "Bovada",
+    "price": "+100",
+    "edge": 0.0695
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-103",
+    "edge": 0.0539
+   },
+   {
+    "book": "BetMGM",
+    "price": "-120",
+    "edge": -0.0196
+   },
+   {
+    "book": "BetRivers",
+    "price": "-127",
+    "edge": -0.0442
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.7,
+   "l20": 0.55,
+   "season": 0.55
+  },
+  "h2h": [
+   3.0
+  ],
+  "last10": [
+   11.0,
+   20.0,
+   9.0,
+   11.0,
+   20.0,
+   2.0,
+   13.0,
+   6.0,
+   12.0,
+   6.0
+  ],
+  "games": 20,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Sam Hauser",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 6.5,
+  "side": "Over",
+  "projection": 8.24,
+  "proj_min": 21.3,
+  "model_prob": 0.556,
+  "market_proj": 7.04,
+  "market_prob": 0.456,
+  "prob": 0.506,
+  "fair": "-103",
+  "book": "DraftKings",
+  "price": "+111",
+  "price_int": 111,
+  "edge": 0.0682,
+  "all_books": [
+   {
+    "book": "DraftKings",
+    "price": "+111",
+    "edge": 0.0682
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+106",
+    "edge": 0.0429
+   },
+   {
+    "book": "BetMGM",
+    "price": "+105",
+    "edge": 0.0378
+   },
+   {
+    "book": "FanDuel",
+    "price": "+104",
+    "edge": 0.0328
+   },
+   {
+    "book": "BetRivers",
+    "price": "-108",
+    "edge": -0.025
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.7,
+   "l20": 0.7,
+   "season": 0.68
+  },
+  "h2h": [
+   11.0
+  ],
+  "last10": [
+   8.0,
+   12.0,
+   9.0,
+   14.0,
+   3.0,
+   4.0,
+   8.0,
+   8.0,
+   6.0,
+   9.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "B"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Zach Edey",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 8.5,
+  "side": "Under",
+  "projection": 8.36,
+  "proj_min": 18.8,
+  "model_prob": 0.586,
+  "market_proj": 9.6,
+  "market_prob": 0.493,
+  "prob": 0.539,
+  "fair": "-117",
+  "book": "FanDuel",
+  "price": "-102",
+  "price_int": -102,
+  "edge": 0.068,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "-102",
+    "edge": 0.068
+   },
+   {
+    "book": "DraftKings",
+    "price": "-109",
+    "edge": 0.034
+   },
+   {
+    "book": "Bovada",
+    "price": "-110",
+    "edge": 0.0295
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-118",
+    "edge": -0.0037
+   },
+   {
+    "book": "BetRivers",
+    "price": "-122",
+    "edge": -0.0187
+   }
+  ],
+  "hit": {
+   "l5": 1.0,
+   "l10": 0.7,
+   "l20": 0.71,
+   "season": 0.71
+  },
+  "h2h": [
+   13.0
+  ],
+  "last10": [
+   14.0,
+   8.0,
+   2.0,
+   23.0,
+   11.0,
+   8.0,
+   8.0,
+   7.0,
+   5.0,
+   8.0
+  ],
+  "games": 17,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -3031,79 +3596,54 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Ty Jerome",
+  "player": "Cedric Coward",
   "team": "MEM",
   "opp": "POR",
-  "market": "player_threes",
-  "stat": "fg3m",
-  "stat_label": "3PM",
-  "line": 2.5,
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 29.5,
   "side": "Under",
-  "projection": 1.88,
-  "proj_min": 27.9,
-  "model_prob": 0.707,
-  "market_proj": 2.47,
-  "market_prob": 0.566,
-  "prob": 0.636,
-  "fair": "-175",
-  "book": "FanDuel",
-  "price": "-148",
-  "price_int": -148,
-  "edge": 0.0658,
+  "projection": 26.05,
+  "proj_min": 29.4,
+  "model_prob": 0.682,
+  "market_proj": 29.28,
+  "market_prob": 0.543,
+  "prob": 0.613,
+  "fair": "-158",
+  "book": "BetMGM",
+  "price": "-135",
+  "price_int": -135,
+  "edge": 0.0663,
   "all_books": [
    {
-    "book": "FanDuel",
-    "price": "-148",
-    "edge": 0.0658
-   },
-   {
-    "book": "Bovada",
-    "price": "-150",
-    "edge": 0.0601
-   },
-   {
-    "book": "DraftKings",
-    "price": "-152",
-    "edge": 0.0545
-   },
-   {
     "book": "BetMGM",
-    "price": "-155",
-    "edge": 0.0464
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-156",
-    "edge": 0.0438
-   },
-   {
-    "book": "BetRivers",
-    "price": "-167",
-    "edge": 0.0169
+    "price": "-135",
+    "edge": 0.0663
    }
   ],
   "hit": {
-   "l5": 1.0,
-   "l10": 0.7,
-   "l20": 0.67,
-   "season": 0.67
+   "l5": 0.6,
+   "l10": 0.6,
+   "l20": 0.6,
+   "season": 0.64
   },
   "h2h": [
-   1.0
+   28.0
   ],
   "last10": [
-   5.0,
-   1.0,
-   2.0,
-   3.0,
-   7.0,
-   1.0,
-   2.0,
-   1.0,
-   0.0,
-   1.0
+   32.0,
+   28.0,
+   27.0,
+   32.0,
+   28.0,
+   25.0,
+   28.0,
+   33.0,
+   31.0,
+   25.0
   ],
-  "games": 18,
+  "games": 22,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -3191,147 +3731,56 @@
   "grade": "B"
  },
  {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Sidy Cissoko",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 7.5,
-  "side": "Over",
-  "projection": 9.8,
-  "proj_min": 28.4,
-  "model_prob": 0.597,
-  "market_proj": 8.23,
-  "market_prob": 0.477,
-  "prob": 0.537,
-  "fair": "-116",
-  "book": "BetOnline.ag",
-  "price": "-102",
-  "price_int": -102,
-  "edge": 0.0634,
-  "all_books": [
-   {
-    "book": "BetOnline.ag",
-    "price": "-102",
-    "edge": 0.0634
-   },
-   {
-    "book": "DraftKings",
-    "price": "-104",
-    "edge": 0.0533
-   },
-   {
-    "book": "Bovada",
-    "price": "-105",
-    "edge": 0.0484
-   },
-   {
-    "book": "BetMGM",
-    "price": "-111",
-    "edge": 0.0207
-   }
-  ],
-  "hit": {
-   "l5": 0.4,
-   "l10": 0.4,
-   "l20": 0.35,
-   "season": 0.36
-  },
-  "h2h": [
-   4.0
-  ],
-  "last10": [
-   5.0,
-   6.0,
-   13.0,
-   11.0,
-   5.0,
-   16.0,
-   4.0,
-   18.0,
-   4.0,
-   2.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "B"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Cedric Coward",
-  "team": "MEM",
-  "opp": "POR",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 17.5,
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Paul George",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 27.5,
   "side": "Under",
-  "projection": 15.85,
-  "proj_min": 29.4,
-  "model_prob": 0.637,
-  "market_proj": 17.97,
-  "market_prob": 0.521,
-  "prob": 0.579,
-  "fair": "-138",
-  "book": "BetMGM",
-  "price": "-120",
-  "price_int": -120,
-  "edge": 0.0621,
+  "projection": 25.48,
+  "proj_min": 30.2,
+  "model_prob": 0.626,
+  "market_proj": 27.38,
+  "market_prob": 0.541,
+  "prob": 0.584,
+  "fair": "-140",
+  "book": "FanDuel",
+  "price": "-122",
+  "price_int": -122,
+  "edge": 0.0623,
   "all_books": [
    {
-    "book": "BetMGM",
-    "price": "-120",
-    "edge": 0.0621
-   },
-   {
-    "book": "BetRivers",
+    "book": "FanDuel",
     "price": "-122",
-    "edge": 0.0542
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-123",
-    "edge": 0.0503
-   },
-   {
-    "book": "DraftKings",
-    "price": "-125",
-    "edge": 0.0428
-   },
-   {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": 0.0428
+    "edge": 0.0623
    }
   ],
   "hit": {
    "l5": 0.6,
-   "l10": 0.4,
-   "l20": 0.6,
-   "season": 0.64
+   "l10": 0.5,
+   "l20": 0.44,
+   "season": 0.44
   },
   "h2h": [
-   17.0
+   46.0
   ],
   "last10": [
-   18.0,
+   31.0,
+   42.0,
    20.0,
+   33.0,
+   15.0,
+   32.0,
+   41.0,
+   12.0,
    19.0,
-   23.0,
-   16.0,
-   14.0,
-   22.0,
-   16.0,
-   24.0,
-   12.0
+   27.0
   ],
-  "games": 22,
+  "games": 18,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -3340,139 +3789,83 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Jaylen Wells",
+  "player": "Kris Murray",
   "team": "MEM",
   "opp": "POR",
   "market": "player_rebounds",
   "stat": "reb",
   "stat_label": "Rebounds",
-  "line": 3.5,
-  "side": "Over",
-  "projection": 3.61,
-  "proj_min": 25.3,
-  "model_prob": 0.454,
-  "market_proj": 3.4,
-  "market_prob": 0.417,
-  "prob": 0.435,
-  "fair": "+130",
-  "book": "FanDuel",
-  "price": "+144",
-  "price_int": 144,
-  "edge": 0.0614,
+  "line": 4.5,
+  "side": "Under",
+  "projection": 3.79,
+  "proj_min": 24.0,
+  "model_prob": 0.665,
+  "market_proj": 4.5,
+  "market_prob": 0.554,
+  "prob": 0.61,
+  "fair": "-156",
+  "book": "Bovada",
+  "price": "-135",
+  "price_int": -135,
+  "edge": 0.0612,
   "all_books": [
    {
-    "book": "FanDuel",
-    "price": "+144",
-    "edge": 0.0614
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+130",
-    "edge": 0.0005
-   },
-   {
     "book": "Bovada",
-    "price": "+125",
-    "edge": -0.0212
-   },
-   {
-    "book": "BetMGM",
-    "price": "+125",
-    "edge": -0.0212
+    "price": "-135",
+    "edge": 0.0612
    },
    {
     "book": "DraftKings",
-    "price": "+123",
-    "edge": -0.0299
+    "price": "-136",
+    "edge": 0.0579
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-147",
+    "edge": 0.0243
+   },
+   {
+    "book": "FanDuel",
+    "price": "-148",
+    "edge": 0.0215
    },
    {
     "book": "BetRivers",
-    "price": "+110",
-    "edge": -0.0865
+    "price": "-148",
+    "edge": 0.0215
+   },
+   {
+    "book": "BetMGM",
+    "price": "-150",
+    "edge": 0.0161
    }
   ],
   "hit": {
-   "l5": 0.6,
-   "l10": 0.6,
-   "l20": 0.35,
-   "season": 0.43
+   "l5": 0.4,
+   "l10": 0.7,
+   "l20": 0.84,
+   "season": 0.84
   },
   "h2h": [
    1.0
   ],
   "last10": [
-   4.0,
-   4.0,
-   7.0,
    1.0,
-   2.0,
-   6.0,
+   0.0,
+   1.0,
+   0.0,
    3.0,
    4.0,
-   4.0,
-   3.0
+   6.0,
+   1.0,
+   7.0,
+   7.0
   ],
-  "games": 23,
+  "games": 19,
   "injury": "",
   "teammates_out": [],
   "flags": [],
   "grade": "B"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Sidy Cissoko",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 13.5,
-  "side": "Over",
-  "projection": 15.97,
-  "proj_min": 28.4,
-  "model_prob": 0.578,
-  "market_proj": 13.82,
-  "market_prob": 0.455,
-  "prob": 0.517,
-  "fair": "-107",
-  "book": "BetMGM",
-  "price": "+105",
-  "price_int": 105,
-  "edge": 0.0595,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "+105",
-    "edge": 0.0595
-   }
-  ],
-  "hit": {
-   "l5": 0.4,
-   "l10": 0.4,
-   "l20": 0.35,
-   "season": 0.36
-  },
-  "h2h": [
-   12.0
-  ],
-  "last10": [
-   12.0,
-   12.0,
-   21.0,
-   14.0,
-   9.0,
-   22.0,
-   9.0,
-   24.0,
-   8.0,
-   8.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "C"
  },
  {
   "game": "MEM @ POR",
@@ -3488,19 +3881,19 @@
   "projection": 3.8,
   "proj_min": 27.9,
   "model_prob": 0.486,
-  "market_proj": 3.29,
-  "market_prob": 0.396,
-  "prob": 0.441,
-  "fair": "+127",
+  "market_proj": 3.33,
+  "market_prob": 0.404,
+  "prob": 0.445,
+  "fair": "+125",
   "book": "FanDuel",
-  "price": "+140",
-  "price_int": 140,
-  "edge": 0.058,
+  "price": "+138",
+  "price_int": 138,
+  "edge": 0.059,
   "all_books": [
    {
     "book": "FanDuel",
-    "price": "+140",
-    "edge": 0.058
+    "price": "+138",
+    "edge": 0.059
    }
   ],
   "hit": {
@@ -3531,224 +3924,6 @@
   "grade": "C"
  },
  {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Toumani Camara",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_threes",
-  "stat": "fg3m",
-  "stat_label": "3PM",
-  "line": 2.5,
-  "side": "Under",
-  "projection": 2.25,
-  "proj_min": 33.2,
-  "model_prob": 0.618,
-  "market_proj": 2.61,
-  "market_prob": 0.535,
-  "prob": 0.577,
-  "fair": "-136",
-  "book": "Bovada",
-  "price": "-120",
-  "price_int": -120,
-  "edge": 0.057,
-  "all_books": [
-   {
-    "book": "Bovada",
-    "price": "-120",
-    "edge": 0.057
-   },
-   {
-    "book": "DraftKings",
-    "price": "-121",
-    "edge": 0.053
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-132",
-    "edge": 0.0133
-   },
-   {
-    "book": "BetMGM",
-    "price": "-135",
-    "edge": 0.0036
-   },
-   {
-    "book": "FanDuel",
-    "price": "-144",
-    "edge": -0.0231
-   },
-   {
-    "book": "BetRivers",
-    "price": "-157",
-    "edge": -0.0563
-   }
-  ],
-  "hit": {
-   "l5": 0.4,
-   "l10": 0.6,
-   "l20": 0.55,
-   "season": 0.5
-  },
-  "h2h": [
-   3.0
-  ],
-  "last10": [
-   0.0,
-   2.0,
-   4.0,
-   1.0,
-   1.0,
-   1.0,
-   4.0,
-   0.0,
-   6.0,
-   4.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "C"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Cam Spencer",
-  "team": "MEM",
-  "opp": "POR",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 3.5,
-  "side": "Over",
-  "projection": 3.72,
-  "proj_min": 26.6,
-  "model_prob": 0.471,
-  "market_proj": 3.44,
-  "market_prob": 0.424,
-  "prob": 0.447,
-  "fair": "+123",
-  "book": "FanDuel",
-  "price": "+136",
-  "price_int": 136,
-  "edge": 0.056,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "+136",
-    "edge": 0.056
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+130",
-    "edge": 0.0291
-   },
-   {
-    "book": "Bovada",
-    "price": "+120",
-    "edge": -0.0156
-   },
-   {
-    "book": "BetRivers",
-    "price": "+120",
-    "edge": -0.0156
-   },
-   {
-    "book": "DraftKings",
-    "price": "+117",
-    "edge": -0.029
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.5,
-   "l20": 0.45,
-   "season": 0.39
-  },
-  "h2h": [
-   6.0
-  ],
-  "last10": [
-   6.0,
-   1.0,
-   2.0,
-   5.0,
-   1.0,
-   0.0,
-   6.0,
-   4.0,
-   0.0,
-   7.0
-  ],
-  "games": 23,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "C"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Derrick White",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 3.5,
-  "side": "Over",
-  "projection": 3.88,
-  "proj_min": 29.3,
-  "model_prob": 0.499,
-  "market_proj": 3.42,
-  "market_prob": 0.419,
-  "prob": 0.459,
-  "fair": "+118",
-  "book": "BetMGM",
-  "price": "+130",
-  "price_int": 130,
-  "edge": 0.0559,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "+130",
-    "edge": 0.0559
-   },
-   {
-    "book": "BetRivers",
-    "price": "+120",
-    "edge": 0.01
-   }
-  ],
-  "hit": {
-   "l5": 0.4,
-   "l10": 0.3,
-   "l20": 0.4,
-   "season": 0.38
-  },
-  "h2h": [
-   1.0
-  ],
-  "last10": [
-   1.0,
-   4.0,
-   3.0,
-   3.0,
-   3.0,
-   7.0,
-   3.0,
-   5.0,
-   1.0,
-   2.0
-  ],
-  "games": 21,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "C"
- },
- {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
   "player": "Paul George",
@@ -3762,44 +3937,39 @@
   "projection": 16.6,
   "proj_min": 30.2,
   "model_prob": 0.597,
-  "market_proj": 18.54,
-  "market_prob": 0.49,
-  "prob": 0.543,
-  "fair": "-119",
-  "book": "BetRivers",
-  "price": "-106",
-  "price_int": -106,
-  "edge": 0.0556,
+  "market_proj": 18.59,
+  "market_prob": 0.487,
+  "prob": 0.542,
+  "fair": "-118",
+  "book": "BetOnline.ag",
+  "price": "-105",
+  "price_int": -105,
+  "edge": 0.0581,
   "all_books": [
    {
-    "book": "BetRivers",
-    "price": "-106",
-    "edge": 0.0556
+    "book": "BetOnline.ag",
+    "price": "-105",
+    "edge": 0.0581
    },
    {
     "book": "DraftKings",
-    "price": "-108",
-    "edge": 0.0461
+    "price": "-107",
+    "edge": 0.0484
    },
    {
-    "book": "BetOnline.ag",
-    "price": "-109",
-    "edge": 0.0415
+    "book": "BetRivers",
+    "price": "-107",
+    "edge": 0.0484
    },
    {
     "book": "Bovada",
     "price": "-110",
-    "edge": 0.0369
-   },
-   {
-    "book": "FanDuel",
-    "price": "-112",
-    "edge": 0.0281
+    "edge": 0.0346
    },
    {
     "book": "BetMGM",
-    "price": "-125",
-    "edge": -0.0223
+    "price": "-110",
+    "edge": 0.0346
    }
   ],
   "hit": {
@@ -3830,135 +4000,137 @@
   "grade": "C"
  },
  {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Isaiah Joe",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 22.5,
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Ty Jerome",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 19.5,
   "side": "Under",
-  "projection": 20.91,
-  "proj_min": 27.4,
-  "model_prob": 0.618,
-  "market_proj": 22.07,
-  "market_prob": 0.563,
-  "prob": 0.59,
-  "fair": "-144",
-  "book": "BetRivers",
-  "price": "-127",
-  "price_int": -127,
-  "edge": 0.0552,
+  "projection": 17.72,
+  "proj_min": 27.9,
+  "model_prob": 0.637,
+  "market_proj": 21.29,
+  "market_prob": 0.451,
+  "prob": 0.544,
+  "fair": "-119",
+  "book": "FanDuel",
+  "price": "-106",
+  "price_int": -106,
+  "edge": 0.0569,
   "all_books": [
    {
-    "book": "BetRivers",
-    "price": "-127",
-    "edge": 0.0552
+    "book": "FanDuel",
+    "price": "-106",
+    "edge": 0.0569
    }
   ],
   "hit": {
-   "l5": 0.2,
-   "l10": 0.5,
-   "l20": 0.55,
-   "season": 0.55
+   "l5": 1.0,
+   "l10": 0.7,
+   "l20": 0.5,
+   "season": 0.5
   },
   "h2h": [
-   12.0
+   10.0
   ],
   "last10": [
-   16.0,
-   2.0,
-   15.0,
-   10.0,
-   24.0,
-   25.0,
-   26.0,
+   27.0,
+   22.0,
+   17.0,
+   18.0,
    29.0,
-   36.0,
-   16.0
+   17.0,
+   18.0,
+   11.0,
+   12.0,
+   17.0
   ],
-  "games": 11,
+  "games": 18,
   "injury": "",
   "teammates_out": [],
-  "flags": [],
-  "grade": "C"
+  "flags": [
+   "big gap vs market - check news"
+  ],
+  "grade": "D"
  },
  {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Deni Avdija",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_threes",
-  "stat": "fg3m",
-  "stat_label": "3PM",
-  "line": 1.5,
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Jayson Tatum",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 7.5,
   "side": "Under",
-  "projection": 1.84,
-  "proj_min": 31.7,
-  "model_prob": 0.48,
-  "market_proj": 2.08,
-  "market_prob": 0.418,
-  "prob": 0.449,
-  "fair": "+123",
-  "book": "BetMGM",
-  "price": "+135",
-  "price_int": 135,
-  "edge": 0.055,
+  "projection": 7.72,
+  "proj_min": 35.1,
+  "model_prob": 0.504,
+  "market_proj": 7.95,
+  "market_prob": 0.475,
+  "prob": 0.49,
+  "fair": "+104",
+  "book": "BetOnline.ag",
+  "price": "+115",
+  "price_int": 115,
+  "edge": 0.0529,
   "all_books": [
    {
-    "book": "BetMGM",
-    "price": "+135",
-    "edge": 0.055
-   },
-   {
-    "book": "Bovada",
-    "price": "+130",
-    "edge": 0.0326
-   },
-   {
-    "book": "DraftKings",
-    "price": "+127",
-    "edge": 0.0191
-   },
-   {
     "book": "BetOnline.ag",
-    "price": "+122",
-    "edge": -0.0033
+    "price": "+115",
+    "edge": 0.0529
    },
    {
     "book": "FanDuel",
-    "price": "+118",
-    "edge": -0.0213
+    "price": "+108",
+    "edge": 0.0187
    },
    {
     "book": "BetRivers",
-    "price": "+116",
-    "edge": -0.0303
+    "price": "+104",
+    "edge": -0.0009
+   },
+   {
+    "book": "BetMGM",
+    "price": "+100",
+    "edge": -0.0205
+   },
+   {
+    "book": "DraftKings",
+    "price": "-108",
+    "edge": -0.0568
+   },
+   {
+    "book": "Bovada",
+    "price": "-110",
+    "edge": -0.065
    }
   ],
   "hit": {
    "l5": 0.6,
-   "l10": 0.3,
-   "l20": 0.35,
-   "season": 0.35
+   "l10": 0.5,
+   "l20": 0.65,
+   "season": 0.65
   },
   "h2h": [
-   0.0
+   4.0
   ],
   "last10": [
-   4.0,
-   3.0,
-   3.0,
-   2.0,
-   5.0,
-   5.0,
-   0.0,
-   0.0,
-   0.0,
-   3.0
+   7.0,
+   6.0,
+   12.0,
+   8.0,
+   10.0,
+   6.0,
+   9.0,
+   7.0,
+   7.0,
+   11.0
   ],
   "games": 20,
   "injury": "",
@@ -3969,150 +4141,223 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Kris Murray",
-  "team": "MEM",
-  "opp": "POR",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 4.5,
+  "player": "Scoot Henderson",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 21.5,
   "side": "Under",
-  "projection": 3.79,
-  "proj_min": 24.0,
-  "model_prob": 0.665,
-  "market_proj": 4.55,
-  "market_prob": 0.546,
-  "prob": 0.606,
-  "fair": "-154",
-  "book": "Bovada",
-  "price": "-135",
-  "price_int": -135,
-  "edge": 0.0542,
+  "projection": 19.74,
+  "proj_min": 28.3,
+  "model_prob": 0.629,
+  "market_proj": 22.92,
+  "market_prob": 0.473,
+  "prob": 0.551,
+  "fair": "-123",
+  "book": "BetMGM",
+  "price": "-110",
+  "price_int": -110,
+  "edge": 0.0519,
   "all_books": [
    {
-    "book": "Bovada",
-    "price": "-135",
-    "edge": 0.0542
-   },
-   {
-    "book": "DraftKings",
-    "price": "-139",
-    "edge": 0.0413
-   },
-   {
-    "book": "FanDuel",
-    "price": "-140",
-    "edge": 0.0382
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-149",
-    "edge": 0.0121
+    "book": "BetMGM",
+    "price": "-110",
+    "edge": 0.0519
    },
    {
     "book": "BetRivers",
-    "price": "-150",
-    "edge": 0.0094
-   },
-   {
-    "book": "BetMGM",
-    "price": "-160",
-    "edge": -0.0159
+    "price": "-124",
+    "edge": -0.0047
    }
   ],
   "hit": {
    "l5": 0.4,
-   "l10": 0.7,
-   "l20": 0.84,
-   "season": 0.84
+   "l10": 0.5,
+   "l20": 0.75,
+   "season": 0.77
   },
   "h2h": [
-   1.0
+   13.0
   ],
   "last10": [
-   1.0,
-   0.0,
-   1.0,
-   0.0,
-   3.0,
-   4.0,
-   6.0,
-   1.0,
-   7.0,
-   7.0
+   11.0,
+   11.0,
+   37.0,
+   5.0,
+   23.0,
+   16.0,
+   31.0,
+   29.0,
+   16.0,
+   31.0
   ],
-  "games": 19,
+  "games": 22,
   "injury": "",
-  "teammates_out": [],
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
   "flags": [],
   "grade": "C"
  },
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Toumani Camara",
-  "team": "POR",
-  "opp": "MEM",
+  "player": "Ty Jerome",
+  "team": "MEM",
+  "opp": "POR",
   "market": "player_assists",
   "stat": "ast",
   "stat_label": "Assists",
-  "line": 1.5,
-  "side": "Over",
-  "projection": 1.89,
-  "proj_min": 33.2,
-  "model_prob": 0.528,
-  "market_proj": 1.61,
-  "market_prob": 0.451,
-  "prob": 0.489,
-  "fair": "+104",
-  "book": "DraftKings",
-  "price": "+115",
-  "price_int": 115,
-  "edge": 0.0521,
+  "line": 4.5,
+  "side": "Under",
+  "projection": 3.83,
+  "proj_min": 27.9,
+  "model_prob": 0.659,
+  "market_proj": 4.44,
+  "market_prob": 0.558,
+  "prob": 0.608,
+  "fair": "-155",
+  "book": "BetRivers",
+  "price": "-137",
+  "price_int": -137,
+  "edge": 0.0518,
   "all_books": [
    {
-    "book": "DraftKings",
-    "price": "+115",
-    "edge": 0.0521
+    "book": "BetRivers",
+    "price": "-137",
+    "edge": 0.0518
    },
    {
-    "book": "Bovada",
-    "price": "+115",
-    "edge": 0.0521
+    "book": "FanDuel",
+    "price": "-144",
+    "edge": 0.0302
    },
    {
     "book": "BetOnline.ag",
-    "price": "+102",
-    "edge": -0.0115
+    "price": "-147",
+    "edge": 0.0216
+   },
+   {
+    "book": "DraftKings",
+    "price": "-150",
+    "edge": 0.0134
+   },
+   {
+    "book": "Bovada",
+    "price": "-150",
+    "edge": 0.0134
    },
    {
     "book": "BetMGM",
-    "price": "-105",
-    "edge": -0.0446
+    "price": "-150",
+    "edge": 0.0134
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.6,
+   "l20": 0.44,
+   "season": 0.44
+  },
+  "h2h": [
+   3.0
+  ],
+  "last10": [
+   2.0,
+   5.0,
+   9.0,
+   6.0,
+   3.0,
+   7.0,
+   3.0,
+   4.0,
+   4.0,
+   4.0
+  ],
+  "games": 18,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "C"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "John Collins",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 1.5,
+  "side": "Over",
+  "projection": 1.62,
+  "proj_min": 25.2,
+  "model_prob": 0.456,
+  "market_proj": 1.38,
+  "market_prob": 0.385,
+  "prob": 0.421,
+  "fair": "+138",
+  "book": "BetRivers",
+  "price": "+150",
+  "price_int": 150,
+  "edge": 0.0514,
+  "all_books": [
+   {
+    "book": "BetRivers",
+    "price": "+150",
+    "edge": 0.0514
+   },
+   {
+    "book": "DraftKings",
+    "price": "+145",
+    "edge": 0.0304
+   },
+   {
+    "book": "Bovada",
+    "price": "+145",
+    "edge": 0.0304
+   },
+   {
+    "book": "FanDuel",
+    "price": "+144",
+    "edge": 0.0262
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+141",
+    "edge": 0.0135
+   },
+   {
+    "book": "BetMGM",
+    "price": "+125",
+    "edge": -0.0537
    }
   ],
   "hit": {
    "l5": 0.4,
-   "l10": 0.4,
-   "l20": 0.35,
-   "season": 0.36
+   "l10": 0.5,
+   "l20": 0.45,
+   "season": 0.43
   },
   "h2h": [
-   1.0
+   0.0
   ],
   "last10": [
-   0.0,
+   2.0,
    1.0,
    4.0,
    0.0,
-   3.0,
-   2.0,
+   4.0,
    2.0,
    1.0,
    0.0,
-   1.0
+   6.0,
+   0.0
   ],
-  "games": 22,
+  "games": 21,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -4133,43 +4378,43 @@
   "proj_min": 29.3,
   "model_prob": 0.501,
   "market_proj": 2.11,
-  "market_prob": 0.412,
+  "market_prob": 0.413,
   "prob": 0.457,
   "fair": "+119",
   "book": "Bovada",
   "price": "+130",
   "price_int": 130,
-  "edge": 0.0505,
+  "edge": 0.0508,
   "all_books": [
    {
     "book": "Bovada",
     "price": "+130",
-    "edge": 0.0505
+    "edge": 0.0508
+   },
+   {
+    "book": "BetRivers",
+    "price": "+130",
+    "edge": 0.0508
    },
    {
     "book": "DraftKings",
     "price": "+129",
-    "edge": 0.0459
-   },
-   {
-    "book": "BetRivers",
-    "price": "+128",
-    "edge": 0.0413
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+126",
-    "edge": 0.0322
+    "edge": 0.0462
    },
    {
     "book": "BetMGM",
     "price": "+125",
-    "edge": 0.0276
+    "edge": 0.0279
    },
    {
     "book": "FanDuel",
-    "price": "+120",
-    "edge": 0.0048
+    "price": "+124",
+    "edge": 0.0234
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+124",
+    "edge": 0.0234
    }
   ],
   "hit": {
@@ -4217,20 +4462,20 @@
   "market_prob": 0.52,
   "prob": 0.572,
   "fair": "-134",
-  "book": "BetMGM",
+  "book": "FanDuel",
   "price": "-120",
   "price_int": -120,
   "edge": 0.049,
   "all_books": [
    {
-    "book": "BetMGM",
+    "book": "FanDuel",
     "price": "-120",
     "edge": 0.049
    },
    {
-    "book": "FanDuel",
-    "price": "-122",
-    "edge": 0.0412
+    "book": "BetMGM",
+    "price": "-120",
+    "edge": 0.049
    },
    {
     "book": "Bovada",
@@ -4238,12 +4483,12 @@
     "edge": 0.0299
    },
    {
-    "book": "BetOnline.ag",
-    "price": "-125",
-    "edge": 0.0299
+    "book": "DraftKings",
+    "price": "-128",
+    "edge": 0.0192
    },
    {
-    "book": "DraftKings",
+    "book": "BetOnline.ag",
     "price": "-128",
     "edge": 0.0192
    },
@@ -4294,44 +4539,44 @@
   "projection": 3.83,
   "proj_min": 18.8,
   "model_prob": 0.659,
-  "market_proj": 4.57,
-  "market_prob": 0.543,
-  "prob": 0.601,
-  "fair": "-151",
-  "book": "Bovada",
-  "price": "-135",
-  "price_int": -135,
-  "edge": 0.0465,
+  "market_proj": 4.58,
+  "market_prob": 0.541,
+  "prob": 0.6,
+  "fair": "-150",
+  "book": "DraftKings",
+  "price": "-134",
+  "price_int": -134,
+  "edge": 0.0478,
   "all_books": [
+   {
+    "book": "DraftKings",
+    "price": "-134",
+    "edge": 0.0478
+   },
    {
     "book": "Bovada",
     "price": "-135",
-    "edge": 0.0465
+    "edge": 0.0445
    },
    {
     "book": "BetRivers",
     "price": "-137",
-    "edge": 0.04
-   },
-   {
-    "book": "DraftKings",
-    "price": "-138",
-    "edge": 0.0368
+    "edge": 0.038
    },
    {
     "book": "BetOnline.ag",
-    "price": "-147",
-    "edge": 0.0101
+    "price": "-145",
+    "edge": 0.0138
    },
    {
     "book": "BetMGM",
-    "price": "-160",
-    "edge": -0.0231
+    "price": "-150",
+    "edge": 0.0
    },
    {
     "book": "FanDuel",
-    "price": "-162",
-    "edge": -0.0277
+    "price": "-160",
+    "edge": -0.025
    }
   ],
   "hit": {
@@ -4367,69 +4612,69 @@
   "player": "Cam Spencer",
   "team": "MEM",
   "opp": "POR",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
-  "line": 4.5,
-  "side": "Under",
-  "projection": 4.76,
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 3.5,
+  "side": "Over",
+  "projection": 3.72,
   "proj_min": 26.6,
-  "model_prob": 0.505,
-  "market_proj": 5.2,
-  "market_prob": 0.437,
-  "prob": 0.471,
-  "fair": "+112",
+  "model_prob": 0.471,
+  "market_proj": 3.4,
+  "market_prob": 0.417,
+  "prob": 0.444,
+  "fair": "+125",
   "book": "FanDuel",
-  "price": "+122",
-  "price_int": 122,
-  "edge": 0.0449,
+  "price": "+136",
+  "price_int": 136,
+  "edge": 0.0475,
   "all_books": [
    {
     "book": "FanDuel",
-    "price": "+122",
-    "edge": 0.0449
+    "price": "+136",
+    "edge": 0.0475
    },
    {
     "book": "BetOnline.ag",
-    "price": "+117",
-    "edge": 0.0213
-   },
-   {
-    "book": "Bovada",
-    "price": "+115",
-    "edge": 0.0119
+    "price": "+134",
+    "edge": 0.0386
    },
    {
     "book": "DraftKings",
-    "price": "+113",
-    "edge": 0.0025
+    "price": "+126",
+    "edge": 0.0031
+   },
+   {
+    "book": "Bovada",
+    "price": "+125",
+    "edge": -0.0013
    },
    {
     "book": "BetRivers",
-    "price": "+107",
-    "edge": -0.0257
+    "price": "+120",
+    "edge": -0.0235
    }
   ],
   "hit": {
-   "l5": 0.4,
-   "l10": 0.2,
-   "l20": 0.25,
-   "season": 0.35
+   "l5": 0.6,
+   "l10": 0.5,
+   "l20": 0.45,
+   "season": 0.39
   },
   "h2h": [
-   8.0
+   6.0
   ],
   "last10": [
-   9.0,
-   7.0,
-   11.0,
-   5.0,
-   5.0,
-   4.0,
-   4.0,
    6.0,
-   7.0,
-   5.0
+   1.0,
+   2.0,
+   5.0,
+   1.0,
+   0.0,
+   6.0,
+   4.0,
+   0.0,
+   7.0
   ],
   "games": 23,
   "injury": "",
@@ -4438,57 +4683,52 @@
   "grade": "C"
  },
  {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Deni Avdija",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 7.5,
-  "side": "Under",
-  "projection": 6.83,
-  "proj_min": 31.7,
-  "model_prob": 0.621,
-  "market_proj": 7.46,
-  "market_prob": 0.54,
-  "prob": 0.58,
-  "fair": "-138",
-  "book": "BetMGM",
-  "price": "-125",
-  "price_int": -125,
-  "edge": 0.0448,
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Paul Reed",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 1.5,
+  "side": "Over",
+  "projection": 2.15,
+  "proj_min": 25.3,
+  "model_prob": 0.59,
+  "market_proj": 1.87,
+  "market_prob": 0.52,
+  "prob": 0.555,
+  "fair": "-125",
+  "book": "FanDuel",
+  "price": "-113",
+  "price_int": -113,
+  "edge": 0.0467,
   "all_books": [
    {
-    "book": "BetMGM",
-    "price": "-125",
-    "edge": 0.0448
-   },
-   {
     "book": "FanDuel",
-    "price": "-130",
-    "edge": 0.027
-   },
-   {
-    "book": "BetRivers",
-    "price": "-130",
-    "edge": 0.027
-   },
-   {
-    "book": "Bovada",
-    "price": "-135",
-    "edge": 0.0104
+    "price": "-113",
+    "edge": 0.0467
    },
    {
     "book": "BetOnline.ag",
-    "price": "-135",
-    "edge": 0.0104
+    "price": "-119",
+    "edge": 0.0219
+   },
+   {
+    "book": "Bovada",
+    "price": "-125",
+    "edge": -0.0005
    },
    {
     "book": "DraftKings",
-    "price": "-139",
-    "edge": -0.0019
+    "price": "-126",
+    "edge": -0.004
+   },
+   {
+    "book": "BetRivers",
+    "price": "-148",
+    "edge": -0.0695
    }
   ],
   "hit": {
@@ -4498,19 +4738,19 @@
    "season": 0.6
   },
   "h2h": [
-   9.0
+   2.0
   ],
   "last10": [
    3.0,
-   6.0,
-   8.0,
-   9.0,
+   1.0,
+   5.0,
+   1.0,
    3.0,
-   12.0,
-   7.0,
-   7.0,
-   15.0,
-   8.0
+   2.0,
+   1.0,
+   1.0,
+   3.0,
+   1.0
   ],
   "games": 20,
   "injury": "",
@@ -4532,29 +4772,29 @@
   "projection": 2.78,
   "proj_min": 28.3,
   "model_prob": 0.468,
-  "market_proj": 2.46,
-  "market_prob": 0.404,
-  "prob": 0.436,
+  "market_proj": 2.47,
+  "market_prob": 0.406,
+  "prob": 0.437,
   "fair": "+129",
   "book": "BetOnline.ag",
   "price": "+139",
   "price_int": 139,
-  "edge": 0.0427,
+  "edge": 0.0455,
   "all_books": [
    {
     "book": "BetOnline.ag",
     "price": "+139",
-    "edge": 0.0427
+    "edge": 0.0455
    },
    {
     "book": "Bovada",
     "price": "+135",
-    "edge": 0.0253
+    "edge": 0.028
    },
    {
     "book": "DraftKings",
     "price": "+134",
-    "edge": 0.0209
+    "edge": 0.0236
    }
   ],
   "hit": {
@@ -4587,155 +4827,54 @@
  {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
-  "player": "Paul Reed",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
-  "line": 1.5,
+  "player": "Neemias Queta",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 8.5,
   "side": "Over",
-  "projection": 2.15,
-  "proj_min": 25.3,
-  "model_prob": 0.59,
-  "market_proj": 1.87,
-  "market_prob": 0.52,
-  "prob": 0.555,
-  "fair": "-125",
-  "book": "FanDuel",
-  "price": "-114",
-  "price_int": -114,
-  "edge": 0.0424,
+  "projection": 11.04,
+  "proj_min": 24.8,
+  "model_prob": 0.611,
+  "market_proj": 10.05,
+  "market_prob": 0.54,
+  "prob": 0.575,
+  "fair": "-136",
+  "book": "BetRivers",
+  "price": "-124",
+  "price_int": -124,
+  "edge": 0.0396,
   "all_books": [
    {
-    "book": "FanDuel",
-    "price": "-114",
-    "edge": 0.0424
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-122",
-    "edge": 0.0104
-   },
-   {
-    "book": "DraftKings",
-    "price": "-125",
-    "edge": -0.0005
-   },
-   {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": -0.0005
-   },
-   {
     "book": "BetRivers",
-    "price": "-157",
-    "edge": -0.091
+    "price": "-124",
+    "edge": 0.0396
    }
   ],
   "hit": {
-   "l5": 0.4,
-   "l10": 0.5,
-   "l20": 0.6,
-   "season": 0.6
+   "l5": 1.0,
+   "l10": 0.8,
+   "l20": 0.65,
+   "season": 0.62
   },
   "h2h": [
-   2.0
+   3.0
   ],
   "last10": [
-   3.0,
-   1.0,
-   5.0,
-   1.0,
-   3.0,
-   2.0,
-   1.0,
-   1.0,
-   3.0,
-   1.0
+   11.0,
+   8.0,
+   17.0,
+   15.0,
+   6.0,
+   21.0,
+   11.0,
+   12.0,
+   12.0,
+   12.0
   ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "C"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Jaylen Wells",
-  "team": "MEM",
-  "opp": "POR",
-  "market": "player_threes",
-  "stat": "fg3m",
-  "stat_label": "3PM",
-  "line": 1.5,
-  "side": "Under",
-  "projection": 1.7,
-  "proj_min": 25.3,
-  "model_prob": 0.519,
-  "market_proj": 1.88,
-  "market_prob": 0.47,
-  "prob": 0.495,
-  "fair": "+102",
-  "book": "BetMGM",
-  "price": "+110",
-  "price_int": 110,
-  "edge": 0.0392,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "+110",
-    "edge": 0.0392
-   },
-   {
-    "book": "Bovada",
-    "price": "+105",
-    "edge": 0.0145
-   },
-   {
-    "book": "DraftKings",
-    "price": "+102",
-    "edge": -0.0004
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-103",
-    "edge": -0.0247
-   },
-   {
-    "book": "FanDuel",
-    "price": "-114",
-    "edge": -0.071
-   },
-   {
-    "book": "BetRivers",
-    "price": "-121",
-    "edge": -0.0961
-   }
-  ],
-  "hit": {
-   "l5": 0.4,
-   "l10": 0.4,
-   "l20": 0.4,
-   "season": 0.39
-  },
-  "h2h": [
-   2.0
-  ],
-  "last10": [
-   2.0,
-   1.0,
-   4.0,
-   0.0,
-   2.0,
-   3.0,
-   1.0,
-   3.0,
-   1.0,
-   2.0
-  ],
-  "games": 23,
+  "games": 21,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -4744,69 +4883,79 @@
  {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
-  "player": "Isaiah Joe",
+  "player": "Ausar Thompson",
   "team": "DET",
   "opp": "BOS",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 21.5,
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 5.5,
   "side": "Under",
-  "projection": 20.91,
-  "proj_min": 27.4,
-  "model_prob": 0.573,
-  "market_proj": 22.07,
-  "market_prob": 0.515,
-  "prob": 0.544,
-  "fair": "-119",
+  "projection": 5.04,
+  "proj_min": 31.5,
+  "model_prob": 0.612,
+  "market_proj": 5.65,
+  "market_prob": 0.52,
+  "prob": 0.566,
+  "fair": "-130",
   "book": "BetMGM",
-  "price": "-110",
-  "price_int": -110,
-  "edge": 0.0385,
+  "price": "-120",
+  "price_int": -120,
+  "edge": 0.0378,
   "all_books": [
    {
     "book": "BetMGM",
-    "price": "-110",
-    "edge": 0.0385
+    "price": "-120",
+    "edge": 0.0378
    },
    {
-    "book": "BetOnline.ag",
-    "price": "-119",
-    "edge": 0.0011
+    "book": "BetRivers",
+    "price": "-124",
+    "edge": 0.0225
    },
    {
     "book": "Bovada",
     "price": "-125",
-    "edge": -0.0208
+    "edge": 0.0189
    },
    {
     "book": "DraftKings",
-    "price": "-126",
-    "edge": -0.0243
+    "price": "-128",
+    "edge": 0.0083
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-128",
+    "edge": 0.0083
+   },
+   {
+    "book": "FanDuel",
+    "price": "-146",
+    "edge": -0.0462
    }
   ],
   "hit": {
    "l5": 0.2,
    "l10": 0.5,
-   "l20": 0.55,
-   "season": 0.55
+   "l20": 0.6,
+   "season": 0.6
   },
   "h2h": [
-   12.0
+   5.0
   ],
   "last10": [
-   16.0,
-   2.0,
-   15.0,
-   10.0,
-   24.0,
-   25.0,
-   26.0,
-   29.0,
-   36.0,
-   16.0
+   5.0,
+   12.0,
+   4.0,
+   3.0,
+   5.0,
+   7.0,
+   4.0,
+   7.0,
+   6.0,
+   6.0
   ],
-  "games": 11,
+  "games": 20,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -4818,74 +4967,74 @@
   "player": "Daniss Jenkins",
   "team": "DET",
   "opp": "BOS",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 23.5,
-  "side": "Under",
-  "projection": 22.96,
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 3.5,
+  "side": "Over",
+  "projection": 4.44,
   "proj_min": 34.3,
-  "model_prob": 0.566,
-  "market_proj": 24.41,
-  "market_prob": 0.497,
-  "prob": 0.532,
-  "fair": "-114",
-  "book": "BetMGM",
-  "price": "-105",
-  "price_int": -105,
-  "edge": 0.0381,
+  "model_prob": 0.594,
+  "market_proj": 4.14,
+  "market_prob": 0.545,
+  "prob": 0.569,
+  "fair": "-132",
+  "book": "FanDuel",
+  "price": "-122",
+  "price_int": -122,
+  "edge": 0.0356,
   "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "-105",
-    "edge": 0.0381
-   },
-   {
-    "book": "Bovada",
-    "price": "-115",
-    "edge": -0.0059
-   },
-   {
-    "book": "DraftKings",
-    "price": "-116",
-    "edge": -0.0099
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-119",
-    "edge": -0.0215
-   },
-   {
-    "book": "BetRivers",
-    "price": "-120",
-    "edge": -0.0252
-   },
    {
     "book": "FanDuel",
     "price": "-122",
-    "edge": -0.0324
+    "edge": 0.0356
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-127",
+    "edge": 0.0172
+   },
+   {
+    "book": "BetRivers",
+    "price": "-136",
+    "edge": -0.0124
+   },
+   {
+    "book": "BetMGM",
+    "price": "-140",
+    "edge": -0.0244
+   },
+   {
+    "book": "DraftKings",
+    "price": "-142",
+    "edge": -0.0301
+   },
+   {
+    "book": "Bovada",
+    "price": "-145",
+    "edge": -0.0384
    }
   ],
   "hit": {
    "l5": 0.6,
-   "l10": 0.6,
-   "l20": 0.55,
+   "l10": 0.7,
+   "l20": 0.6,
    "season": 0.57
   },
   "h2h": [
-   8.0
+   2.0
   ],
   "last10": [
-   16.0,
-   35.0,
-   30.0,
-   19.0,
-   18.0,
-   29.0,
-   18.0,
-   17.0,
-   10.0,
-   31.0
+   1.0,
+   5.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   2.0,
+   4.0,
+   4.0,
+   3.0
   ],
   "games": 21,
   "injury": "",
@@ -4907,19 +5056,19 @@
   "projection": 26.05,
   "proj_min": 29.4,
   "model_prob": 0.601,
-  "market_proj": 29.02,
-  "market_prob": 0.466,
-  "prob": 0.534,
-  "fair": "-114",
+  "market_proj": 29.28,
+  "market_prob": 0.454,
+  "prob": 0.528,
+  "fair": "-112",
   "book": "FanDuel",
-  "price": "-106",
-  "price_int": -106,
-  "edge": 0.0373,
+  "price": "-104",
+  "price_int": -104,
+  "edge": 0.0352,
   "all_books": [
    {
     "book": "FanDuel",
-    "price": "-106",
-    "edge": 0.0373
+    "price": "-104",
+    "edge": 0.0352
    }
   ],
   "hit": {
@@ -4950,76 +5099,219 @@
   "grade": "C"
  },
  {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Paul George",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 26.5,
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Scoot Henderson",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 2.5,
   "side": "Under",
-  "projection": 25.48,
-  "proj_min": 30.2,
-  "model_prob": 0.584,
-  "market_proj": 27.04,
-  "market_prob": 0.512,
-  "prob": 0.548,
-  "fair": "-121",
-  "book": "BetRivers",
-  "price": "-112",
-  "price_int": -112,
-  "edge": 0.0368,
+  "projection": 1.5,
+  "proj_min": 28.3,
+  "model_prob": 0.796,
+  "market_proj": 1.99,
+  "market_prob": 0.681,
+  "prob": 0.738,
+  "fair": "-282",
+  "book": "BetMGM",
+  "price": "-250",
+  "price_int": -250,
+  "edge": 0.0338,
   "all_books": [
    {
-    "book": "BetRivers",
-    "price": "-112",
-    "edge": 0.0368
+    "book": "BetMGM",
+    "price": "-250",
+    "edge": 0.0338
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.7,
+   "l20": 0.8,
+   "season": 0.82
+  },
+  "h2h": [
+   1.0
+  ],
+  "last10": [
+   0.0,
+   0.0,
+   5.0,
+   0.0,
+   3.0,
+   1.0,
+   2.0,
+   2.0,
+   0.0,
+   4.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "C"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Ja Morant",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 1.5,
+  "side": "Under",
+  "projection": 1.42,
+  "proj_min": 26.9,
+  "model_prob": 0.603,
+  "market_proj": 1.48,
+  "market_prob": 0.583,
+  "prob": 0.593,
+  "fair": "-146",
+  "book": "BetMGM",
+  "price": "-135",
+  "price_int": -135,
+  "edge": 0.0325,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "-135",
+    "edge": 0.0325
    },
    {
-    "book": "DraftKings",
-    "price": "-119",
-    "edge": 0.0081
+    "book": "BetRivers",
+    "price": "-162",
+    "edge": -0.0407
    },
    {
     "book": "BetOnline.ag",
-    "price": "-119",
-    "edge": 0.0081
-   },
-   {
-    "book": "Bovada",
-    "price": "-120",
-    "edge": 0.0042
+    "price": "-164",
+    "edge": -0.0452
    },
    {
     "book": "FanDuel",
-    "price": "-122",
-    "edge": -0.0032
+    "price": "-166",
+    "edge": -0.0495
+   },
+   {
+    "book": "Bovada",
+    "price": "-170",
+    "edge": -0.0579
+   },
+   {
+    "book": "DraftKings",
+    "price": "-174",
+    "edge": -0.0659
    }
   ],
   "hit": {
    "l5": 0.4,
-   "l10": 0.4,
-   "l20": 0.39,
-   "season": 0.39
+   "l10": 0.43,
+   "l20": 0.43,
+   "season": 0.43
   },
   "h2h": [
-   46.0
+   2.0
   ],
   "last10": [
-   31.0,
-   42.0,
-   20.0,
-   33.0,
-   15.0,
-   32.0,
-   41.0,
-   12.0,
-   19.0,
-   27.0
+   2.0,
+   1.0,
+   1.0,
+   2.0,
+   2.0,
+   1.0,
+   2.0
   ],
-  "games": 18,
+  "games": 7,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Daniss Jenkins",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 14.5,
+  "side": "Under",
+  "projection": 14.21,
+  "proj_min": 34.3,
+  "model_prob": 0.57,
+  "market_proj": 14.91,
+  "market_prob": 0.529,
+  "prob": 0.55,
+  "fair": "-122",
+  "book": "BetOnline.ag",
+  "price": "-114",
+  "price_int": -114,
+  "edge": 0.0317,
+  "all_books": [
+   {
+    "book": "BetOnline.ag",
+    "price": "-114",
+    "edge": 0.0317
+   },
+   {
+    "book": "BetMGM",
+    "price": "-120",
+    "edge": 0.0076
+   },
+   {
+    "book": "BetRivers",
+    "price": "-125",
+    "edge": -0.0107
+   },
+   {
+    "book": "DraftKings",
+    "price": "-128",
+    "edge": -0.021
+   },
+   {
+    "book": "FanDuel",
+    "price": "-130",
+    "edge": -0.0276
+   },
+   {
+    "book": "Bovada",
+    "price": "-130",
+    "edge": -0.0276
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.6,
+   "l20": 0.55,
+   "season": 0.57
+  },
+  "h2h": [
+   3.0
+  ],
+  "last10": [
+   10.0,
+   25.0,
+   17.0,
+   14.0,
+   11.0,
+   15.0,
+   13.0,
+   9.0,
+   4.0,
+   24.0
+  ],
+  "games": 21,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -5039,44 +5331,44 @@
   "projection": 3.73,
   "proj_min": 28.3,
   "model_prob": 0.511,
-  "market_proj": 3.88,
-  "market_prob": 0.484,
-  "prob": 0.497,
-  "fair": "+101",
+  "market_proj": 3.9,
+  "market_prob": 0.48,
+  "prob": 0.495,
+  "fair": "+102",
   "book": "BetRivers",
   "price": "+108",
   "price_int": 108,
-  "edge": 0.0348,
+  "edge": 0.0305,
   "all_books": [
    {
     "book": "BetRivers",
     "price": "+108",
-    "edge": 0.0348
+    "edge": 0.0305
    },
    {
     "book": "FanDuel",
     "price": "+106",
-    "edge": 0.0248
+    "edge": 0.0206
    },
    {
     "book": "BetOnline.ag",
     "price": "-104",
-    "edge": -0.0242
-   },
-   {
-    "book": "DraftKings",
-    "price": "-109",
-    "edge": -0.0461
+    "edge": -0.0282
    },
    {
     "book": "Bovada",
-    "price": "-110",
-    "edge": -0.0503
+    "price": "-105",
+    "edge": -0.0327
+   },
+   {
+    "book": "DraftKings",
+    "price": "-107",
+    "edge": -0.0415
    },
    {
     "book": "BetMGM",
-    "price": "-115",
-    "edge": -0.0699
+    "price": "-110",
+    "edge": -0.0542
    }
   ],
   "hit": {
@@ -5109,83 +5401,296 @@
  {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
-  "player": "Ausar Thompson",
+  "player": "Isaiah Joe",
   "team": "DET",
   "opp": "BOS",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
-  "line": 5.5,
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 15.5,
   "side": "Under",
-  "projection": 5.04,
-  "proj_min": 31.5,
+  "projection": 14.44,
+  "proj_min": 27.4,
   "model_prob": 0.612,
-  "market_proj": 5.67,
-  "market_prob": 0.517,
-  "prob": 0.564,
-  "fair": "-130",
-  "book": "BetMGM",
+  "market_proj": 16.18,
+  "market_prob": 0.512,
+  "prob": 0.562,
+  "fair": "-128",
+  "book": "DraftKings",
   "price": "-120",
   "price_int": -120,
-  "edge": 0.0346,
+  "edge": 0.0303,
   "all_books": [
    {
-    "book": "BetMGM",
-    "price": "-120",
-    "edge": 0.0346
-   },
-   {
     "book": "DraftKings",
-    "price": "-123",
-    "edge": 0.0232
+    "price": "-120",
+    "edge": 0.0303
    },
    {
     "book": "Bovada",
-    "price": "-125",
-    "edge": 0.0158
+    "price": "-120",
+    "edge": 0.0303
    },
    {
     "book": "BetRivers",
-    "price": "-125",
-    "edge": 0.0158
+    "price": "-121",
+    "edge": 0.0264
    },
    {
     "book": "BetOnline.ag",
-    "price": "-128",
-    "edge": 0.0052
+    "price": "-123",
+    "edge": 0.0189
    },
    {
-    "book": "FanDuel",
-    "price": "-140",
-    "edge": -0.0325
+    "book": "BetMGM",
+    "price": "-125",
+    "edge": 0.0115
    }
   ],
   "hit": {
    "l5": 0.2,
    "l10": 0.5,
-   "l20": 0.6,
-   "season": 0.6
+   "l20": 0.55,
+   "season": 0.55
   },
   "h2h": [
-   5.0
+   8.0
   ],
   "last10": [
-   5.0,
    12.0,
-   4.0,
-   3.0,
-   5.0,
-   7.0,
-   4.0,
-   7.0,
-   6.0,
-   6.0
+   2.0,
+   11.0,
+   9.0,
+   19.0,
+   21.0,
+   22.0,
+   23.0,
+   18.0,
+   15.0
   ],
-  "games": 20,
+  "games": 11,
   "injury": "",
   "teammates_out": [],
   "flags": [],
   "grade": "C"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Jaylen Wells",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 1.5,
+  "side": "Under",
+  "projection": 1.7,
+  "proj_min": 25.3,
+  "model_prob": 0.519,
+  "market_proj": 1.82,
+  "market_prob": 0.486,
+  "prob": 0.503,
+  "fair": "-101",
+  "book": "Bovada",
+  "price": "+105",
+  "price_int": 105,
+  "edge": 0.0301,
+  "all_books": [
+   {
+    "book": "Bovada",
+    "price": "+105",
+    "edge": 0.0301
+   },
+   {
+    "book": "DraftKings",
+    "price": "+102",
+    "edge": 0.0151
+   },
+   {
+    "book": "BetMGM",
+    "price": "-105",
+    "edge": -0.0189
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-110",
+    "edge": -0.0407
+   },
+   {
+    "book": "FanDuel",
+    "price": "-118",
+    "edge": -0.0717
+   },
+   {
+    "book": "BetRivers",
+    "price": "-120",
+    "edge": -0.0787
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.4,
+   "l20": 0.4,
+   "season": 0.39
+  },
+  "h2h": [
+   2.0
+  ],
+  "last10": [
+   2.0,
+   1.0,
+   4.0,
+   0.0,
+   2.0,
+   3.0,
+   1.0,
+   3.0,
+   1.0,
+   2.0
+  ],
+  "games": 23,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "C"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Sam Hauser",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 2.5,
+  "side": "Over",
+  "projection": 3.44,
+  "proj_min": 21.3,
+  "model_prob": 0.594,
+  "market_proj": 3.12,
+  "market_prob": 0.535,
+  "prob": 0.564,
+  "fair": "-130",
+  "book": "FanDuel",
+  "price": "-122",
+  "price_int": -122,
+  "edge": 0.0269,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "-122",
+    "edge": 0.0269
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-130",
+    "edge": -0.0016
+   },
+   {
+    "book": "DraftKings",
+    "price": "-134",
+    "edge": -0.0145
+   },
+   {
+    "book": "Bovada",
+    "price": "-135",
+    "edge": -0.0176
+   },
+   {
+    "book": "BetMGM",
+    "price": "-135",
+    "edge": -0.0176
+   },
+   {
+    "book": "BetRivers",
+    "price": "-150",
+    "edge": -0.0594
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.4,
+   "l20": 0.55,
+   "season": 0.55
+  },
+  "h2h": [
+   4.0
+  ],
+  "last10": [
+   1.0,
+   1.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   2.0,
+   5.0,
+   3.0,
+   1.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Sam Hauser",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 5.5,
+  "side": "Over",
+  "projection": 8.24,
+  "proj_min": 21.3,
+  "model_prob": 0.64,
+  "market_proj": 7.04,
+  "market_prob": 0.54,
+  "prob": 0.59,
+  "fair": "-144",
+  "book": "Bovada",
+  "price": "-135",
+  "price_int": -135,
+  "edge": 0.0267,
+  "all_books": [
+   {
+    "book": "Bovada",
+    "price": "-135",
+    "edge": 0.0267
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.8,
+   "l20": 0.8,
+   "season": 0.82
+  },
+  "h2h": [
+   11.0
+  ],
+  "last10": [
+   8.0,
+   12.0,
+   9.0,
+   14.0,
+   3.0,
+   4.0,
+   8.0,
+   8.0,
+   6.0,
+   9.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
  },
  {
   "game": "MEM @ POR",
@@ -5201,19 +5706,29 @@
   "projection": 4.76,
   "proj_min": 26.6,
   "model_prob": 0.653,
-  "market_proj": 5.2,
-  "market_prob": 0.587,
-  "prob": 0.62,
-  "fair": "-163",
+  "market_proj": 5.26,
+  "market_prob": 0.579,
+  "prob": 0.616,
+  "fair": "-160",
   "book": "BetMGM",
   "price": "-150",
   "price_int": -150,
-  "edge": 0.0341,
+  "edge": 0.0267,
   "all_books": [
    {
     "book": "BetMGM",
     "price": "-150",
-    "edge": 0.0341
+    "edge": 0.0267
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-154",
+    "edge": 0.016
+   },
+   {
+    "book": "FanDuel",
+    "price": "-162",
+    "edge": -0.0037
    }
   ],
   "hit": {
@@ -5241,144 +5756,227 @@
   "injury": "",
   "teammates_out": [],
   "flags": [],
-  "grade": "C"
+  "grade": "D"
  },
  {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Jayson Tatum",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 7.5,
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Cam Spencer",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 4.5,
   "side": "Under",
-  "projection": 7.72,
-  "proj_min": 35.1,
-  "model_prob": 0.504,
-  "market_proj": 8.09,
-  "market_prob": 0.457,
-  "prob": 0.481,
-  "fair": "+108",
-  "book": "BetOnline.ag",
-  "price": "+115",
-  "price_int": 115,
-  "edge": 0.0333,
+  "projection": 4.76,
+  "proj_min": 26.6,
+  "model_prob": 0.505,
+  "market_proj": 5.26,
+  "market_prob": 0.428,
+  "prob": 0.466,
+  "fair": "+114",
+  "book": "Bovada",
+  "price": "+120",
+  "price_int": 120,
+  "edge": 0.0258,
   "all_books": [
    {
-    "book": "BetOnline.ag",
-    "price": "+115",
-    "edge": 0.0333
-   },
-   {
-    "book": "FanDuel",
-    "price": "+106",
-    "edge": -0.0099
+    "book": "Bovada",
+    "price": "+120",
+    "edge": 0.0258
    },
    {
     "book": "DraftKings",
-    "price": "+105",
-    "edge": -0.0147
-   },
-   {
-    "book": "Bovada",
-    "price": "+105",
-    "edge": -0.0147
-   },
-   {
-    "book": "BetMGM",
-    "price": "+100",
-    "edge": -0.0388
+    "price": "+117",
+    "edge": 0.0118
    },
    {
     "book": "BetRivers",
-    "price": "-107",
-    "edge": -0.0702
+    "price": "+108",
+    "edge": -0.0302
    }
   ],
   "hit": {
-   "l5": 0.6,
-   "l10": 0.5,
-   "l20": 0.65,
-   "season": 0.65
-  },
-  "h2h": [
-   4.0
-  ],
-  "last10": [
-   7.0,
-   6.0,
-   12.0,
-   8.0,
-   10.0,
-   6.0,
-   9.0,
-   7.0,
-   7.0,
-   11.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "C"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Kevin Huerter",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 15.5,
-  "side": "Over",
-  "projection": 18.09,
-  "proj_min": 29.3,
-  "model_prob": 0.585,
-  "market_proj": 15.57,
-  "market_prob": 0.447,
-  "prob": 0.516,
-  "fair": "-107",
-  "book": "BetRivers",
-  "price": "+100",
-  "price_int": 100,
-  "edge": 0.0319,
-  "all_books": [
-   {
-    "book": "BetRivers",
-    "price": "+100",
-    "edge": 0.0319
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.7,
-   "l20": 0.45,
-   "season": 0.45
+   "l5": 0.4,
+   "l10": 0.2,
+   "l20": 0.25,
+   "season": 0.35
   },
   "h2h": [
    8.0
   ],
   "last10": [
-   12.0,
-   31.0,
-   17.0,
-   19.0,
-   26.0,
+   9.0,
+   7.0,
+   11.0,
+   5.0,
+   5.0,
+   4.0,
+   4.0,
    6.0,
-   24.0,
-   13.0,
-   17.0,
-   19.0
+   7.0,
+   5.0
   ],
-  "games": 20,
+  "games": 23,
   "injury": "",
   "teammates_out": [],
   "flags": [],
-  "grade": "C"
+  "grade": "D"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Sidy Cissoko",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 1.5,
+  "side": "Under",
+  "projection": 1.36,
+  "proj_min": 28.4,
+  "model_prob": 0.622,
+  "market_proj": 1.51,
+  "market_prob": 0.577,
+  "prob": 0.599,
+  "fair": "-149",
+  "book": "BetRivers",
+  "price": "-141",
+  "price_int": -141,
+  "edge": 0.0241,
+  "all_books": [
+   {
+    "book": "BetRivers",
+    "price": "-141",
+    "edge": 0.0241
+   },
+   {
+    "book": "BetMGM",
+    "price": "-155",
+    "edge": -0.0142
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-159",
+    "edge": -0.024
+   },
+   {
+    "book": "DraftKings",
+    "price": "-170",
+    "edge": -0.0483
+   },
+   {
+    "book": "Bovada",
+    "price": "-170",
+    "edge": -0.0483
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.6,
+   "l20": 0.6,
+   "season": 0.59
+  },
+  "h2h": [
+   0.0
+  ],
+  "last10": [
+   1.0,
+   2.0,
+   1.0,
+   3.0,
+   1.0,
+   4.0,
+   0.0,
+   2.0,
+   0.0,
+   0.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Paul George",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 26.5,
+  "side": "Under",
+  "projection": 25.48,
+  "proj_min": 30.2,
+  "model_prob": 0.584,
+  "market_proj": 27.38,
+  "market_prob": 0.496,
+  "prob": 0.54,
+  "fair": "-117",
+  "book": "BetRivers",
+  "price": "-112",
+  "price_int": -112,
+  "edge": 0.0221,
+  "all_books": [
+   {
+    "book": "BetRivers",
+    "price": "-112",
+    "edge": 0.0221
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-112",
+    "edge": 0.0221
+   },
+   {
+    "book": "DraftKings",
+    "price": "-113",
+    "edge": 0.0179
+   },
+   {
+    "book": "Bovada",
+    "price": "-115",
+    "edge": 0.0095
+   },
+   {
+    "book": "BetMGM",
+    "price": "-115",
+    "edge": 0.0095
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.4,
+   "l20": 0.39,
+   "season": 0.39
+  },
+  "h2h": [
+   46.0
+  ],
+  "last10": [
+   31.0,
+   42.0,
+   20.0,
+   33.0,
+   15.0,
+   32.0,
+   41.0,
+   12.0,
+   19.0,
+   27.0
+  ],
+  "games": 18,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
  },
  {
   "game": "BOS @ DET",
@@ -5398,25 +5996,25 @@
   "market_prob": 0.51,
   "prob": 0.535,
   "fair": "-115",
-  "book": "FanDuel",
-  "price": "-108",
-  "price_int": -108,
-  "edge": 0.0311,
+  "book": "BetMGM",
+  "price": "-110",
+  "price_int": -110,
+  "edge": 0.0221,
   "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "-108",
-    "edge": 0.0311
-   },
-   {
-    "book": "BetRivers",
-    "price": "-109",
-    "edge": 0.0265
-   },
    {
     "book": "BetMGM",
     "price": "-110",
     "edge": 0.0221
+   },
+   {
+    "book": "BetRivers",
+    "price": "-112",
+    "edge": 0.0134
+   },
+   {
+    "book": "FanDuel",
+    "price": "-115",
+    "edge": 0.0009
    },
    {
     "book": "Bovada",
@@ -5459,72 +6057,236 @@
   "injury": "",
   "teammates_out": [],
   "flags": [],
-  "grade": "C"
+  "grade": "D"
  },
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Donovan Clingan",
+  "player": "Toumani Camara",
   "team": "POR",
   "opp": "MEM",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 27.5,
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 2.5,
   "side": "Under",
-  "projection": 25.72,
-  "proj_min": 30.2,
-  "model_prob": 0.616,
-  "market_proj": 27.7,
-  "market_prob": 0.527,
-  "prob": 0.571,
-  "fair": "-133",
-  "book": "Bovada",
-  "price": "-125",
-  "price_int": -125,
-  "edge": 0.0282,
+  "projection": 2.25,
+  "proj_min": 33.2,
+  "model_prob": 0.618,
+  "market_proj": 2.61,
+  "market_prob": 0.535,
+  "prob": 0.577,
+  "fair": "-136",
+  "book": "DraftKings",
+  "price": "-130",
+  "price_int": -130,
+  "edge": 0.0203,
   "all_books": [
    {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": 0.0282
+    "book": "DraftKings",
+    "price": "-130",
+    "edge": 0.0203
    },
    {
-    "book": "BetMGM",
-    "price": "-125",
-    "edge": 0.0282
+    "book": "Bovada",
+    "price": "-130",
+    "edge": 0.0203
    },
    {
     "book": "BetOnline.ag",
-    "price": "-127",
-    "edge": 0.021
+    "price": "-135",
+    "edge": 0.0039
+   },
+   {
+    "book": "BetMGM",
+    "price": "-135",
+    "edge": 0.0039
    },
    {
     "book": "BetRivers",
-    "price": "-134",
-    "edge": -0.0025
+    "price": "-136",
+    "edge": 0.0007
+   },
+   {
+    "book": "FanDuel",
+    "price": "-140",
+    "edge": -0.0114
    }
   ],
   "hit": {
-   "l5": 0.6,
-   "l10": 0.5,
-   "l20": 0.6,
-   "season": 0.64
+   "l5": 0.4,
+   "l10": 0.6,
+   "l20": 0.55,
+   "season": 0.5
   },
   "h2h": [
-   20.0
+   3.0
   ],
   "last10": [
-   21.0,
-   29.0,
-   22.0,
-   39.0,
-   38.0,
+   0.0,
+   2.0,
+   4.0,
+   1.0,
+   1.0,
+   1.0,
+   4.0,
+   0.0,
+   6.0,
+   4.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Isaiah Joe",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 21.5,
+  "side": "Under",
+  "projection": 20.91,
+  "proj_min": 27.4,
+  "model_prob": 0.573,
+  "market_proj": 22.51,
+  "market_prob": 0.494,
+  "prob": 0.533,
+  "fair": "-114",
+  "book": "Bovada",
+  "price": "-110",
+  "price_int": -110,
+  "edge": 0.018,
+  "all_books": [
+   {
+    "book": "Bovada",
+    "price": "-110",
+    "edge": 0.018
+   },
+   {
+    "book": "DraftKings",
+    "price": "-112",
+    "edge": 0.0094
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-115",
+    "edge": -0.003
+   },
+   {
+    "book": "BetMGM",
+    "price": "-120",
+    "edge": -0.0224
+   }
+  ],
+  "hit": {
+   "l5": 0.2,
+   "l10": 0.5,
+   "l20": 0.55,
+   "season": 0.55
+  },
+  "h2h": [
+   12.0
+  ],
+  "last10": [
+   16.0,
+   2.0,
    15.0,
+   10.0,
    24.0,
+   25.0,
    26.0,
-   33.0,
-   28.0
+   29.0,
+   36.0,
+   16.0
+  ],
+  "games": 11,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Payton Pritchard",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 2.5,
+  "side": "Under",
+  "projection": 2.07,
+  "proj_min": 28.3,
+  "model_prob": 0.661,
+  "market_proj": 2.42,
+  "market_prob": 0.578,
+  "prob": 0.619,
+  "fair": "-163",
+  "book": "FanDuel",
+  "price": "-156",
+  "price_int": -156,
+  "edge": 0.0161,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "-156",
+    "edge": 0.0161
+   },
+   {
+    "book": "BetRivers",
+    "price": "-159",
+    "edge": 0.0086
+   },
+   {
+    "book": "BetMGM",
+    "price": "-160",
+    "edge": 0.0061
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-161",
+    "edge": 0.0037
+   },
+   {
+    "book": "DraftKings",
+    "price": "-164",
+    "edge": -0.0033
+   },
+   {
+    "book": "Bovada",
+    "price": "-165",
+    "edge": -0.0056
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.5,
+   "l20": 0.5,
+   "season": 0.55
+  },
+  "h2h": [
+   2.0
+  ],
+  "last10": [
+   2.0,
+   4.0,
+   3.0,
+   0.0,
+   1.0,
+   4.0,
+   2.0,
+   3.0,
+   4.0,
+   2.0
   ],
   "games": 22,
   "injury": "",
@@ -5535,64 +6297,309 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Toumani Camara",
+  "player": "Donovan Clingan",
   "team": "POR",
   "opp": "MEM",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 18.5,
-  "side": "Over",
-  "projection": 20.58,
-  "proj_min": 33.2,
-  "model_prob": 0.558,
-  "market_proj": 20.23,
-  "market_prob": 0.54,
-  "prob": 0.549,
-  "fair": "-122",
-  "book": "BetMGM",
-  "price": "-115",
-  "price_int": -115,
-  "edge": 0.0267,
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 13.5,
+  "side": "Under",
+  "projection": 12.73,
+  "proj_min": 30.2,
+  "model_prob": 0.603,
+  "market_proj": 14.06,
+  "market_prob": 0.521,
+  "prob": 0.562,
+  "fair": "-128",
+  "book": "DraftKings",
+  "price": "-124",
+  "price_int": -124,
+  "edge": 0.0157,
   "all_books": [
    {
-    "book": "BetMGM",
-    "price": "-115",
-    "edge": 0.0267
+    "book": "DraftKings",
+    "price": "-124",
+    "edge": 0.0157
+   },
+   {
+    "book": "Bovada",
+    "price": "-125",
+    "edge": 0.0121
    },
    {
     "book": "BetOnline.ag",
-    "price": "-118",
-    "edge": 0.0146
+    "price": "-128",
+    "edge": 0.0016
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.7,
+   "l20": 0.7,
+   "season": 0.73
+  },
+  "h2h": [
+   11.0
+  ],
+  "last10": [
+   10.0,
+   12.0,
+   7.0,
+   22.0,
+   15.0,
+   5.0,
+   10.0,
+   11.0,
+   17.0,
+   13.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
+  "player": "Cam Spencer",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_threes",
+  "stat": "fg3m",
+  "stat_label": "3PM",
+  "line": 1.5,
+  "side": "Under",
+  "projection": 1.75,
+  "proj_min": 26.6,
+  "model_prob": 0.506,
+  "market_proj": 1.92,
+  "market_prob": 0.46,
+  "prob": 0.483,
+  "fair": "+107",
+  "book": "DraftKings",
+  "price": "+110",
+  "price_int": 110,
+  "edge": 0.0149,
+  "all_books": [
+   {
+    "book": "DraftKings",
+    "price": "+110",
+    "edge": 0.0149
+   },
+   {
+    "book": "Bovada",
+    "price": "+110",
+    "edge": 0.0149
+   },
+   {
+    "book": "BetMGM",
+    "price": "+105",
+    "edge": -0.0093
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+102",
+    "edge": -0.0238
    },
    {
     "book": "FanDuel",
-    "price": "-132",
-    "edge": -0.0348
+    "price": "-104",
+    "edge": -0.0521
+   },
+   {
+    "book": "BetRivers",
+    "price": "-105",
+    "edge": -0.0565
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.5,
+   "l20": 0.45,
+   "season": 0.43
+  },
+  "h2h": [
+   1.0
+  ],
+  "last10": [
+   1.0,
+   5.0,
+   1.0,
+   0.0,
+   3.0,
+   2.0,
+   2.0,
+   1.0,
+   1.0,
+   2.0
+  ],
+  "games": 23,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Payton Pritchard",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 2.5,
+  "side": "Over",
+  "projection": 3.7,
+  "proj_min": 28.3,
+  "model_prob": 0.641,
+  "market_proj": 3.33,
+  "market_prob": 0.575,
+  "prob": 0.608,
+  "fair": "-155",
+  "book": "BetRivers",
+  "price": "-150",
+  "price_int": -150,
+  "edge": 0.0133,
+  "all_books": [
+   {
+    "book": "BetRivers",
+    "price": "-150",
+    "edge": 0.0133
+   },
+   {
+    "book": "FanDuel",
+    "price": "-154",
+    "edge": 0.0028
+   },
+   {
+    "book": "Bovada",
+    "price": "-160",
+    "edge": -0.0121
+   },
+   {
+    "book": "DraftKings",
+    "price": "-161",
+    "edge": -0.0144
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-161",
+    "edge": -0.0144
+   },
+   {
+    "book": "BetMGM",
+    "price": "-165",
+    "edge": -0.0236
    }
   ],
   "hit": {
    "l5": 0.6,
    "l10": 0.5,
-   "l20": 0.35,
-   "season": 0.41
+   "l20": 0.55,
+   "season": 0.55
   },
   "h2h": [
-   16.0
+   4.0
   ],
   "last10": [
+   1.0,
+   4.0,
+   1.0,
+   6.0,
+   1.0,
+   4.0,
    3.0,
-   19.0,
-   28.0,
-   11.0,
-   13.0,
-   14.0,
-   30.0,
-   12.0,
-   30.0,
-   27.0
+   2.0,
+   1.0,
+   3.0
   ],
   "games": 22,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Ausar Thompson",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
+  "line": 7.5,
+  "side": "Under",
+  "projection": 7.33,
+  "proj_min": 31.5,
+  "model_prob": 0.556,
+  "market_proj": 7.55,
+  "market_prob": 0.527,
+  "prob": 0.542,
+  "fair": "-118",
+  "book": "BetMGM",
+  "price": "-115",
+  "price_int": -115,
+  "edge": 0.0129,
+  "all_books": [
+   {
+    "book": "BetMGM",
+    "price": "-115",
+    "edge": 0.0129
+   },
+   {
+    "book": "FanDuel",
+    "price": "-120",
+    "edge": -0.0067
+   },
+   {
+    "book": "DraftKings",
+    "price": "-128",
+    "edge": -0.0349
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-128",
+    "edge": -0.0349
+   },
+   {
+    "book": "Bovada",
+    "price": "-130",
+    "edge": -0.0415
+   },
+   {
+    "book": "BetRivers",
+    "price": "-134",
+    "edge": -0.0539
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.6,
+   "l20": 0.5,
+   "season": 0.5
+  },
+  "h2h": [
+   11.0
+  ],
+  "last10": [
+   8.0,
+   9.0,
+   7.0,
+   6.0,
+   12.0,
+   10.0,
+   6.0,
+   7.0,
+   3.0,
+   4.0
+  ],
+  "games": 20,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -5604,287 +6611,54 @@
   "player": "Neemias Queta",
   "team": "BOS",
   "opp": "DET",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 8.5,
-  "side": "Over",
-  "projection": 11.04,
-  "proj_min": 24.8,
-  "model_prob": 0.611,
-  "market_proj": 9.99,
-  "market_prob": 0.536,
-  "prob": 0.573,
-  "fair": "-134",
-  "book": "BetRivers",
-  "price": "-127",
-  "price_int": -127,
-  "edge": 0.0249,
-  "all_books": [
-   {
-    "book": "BetRivers",
-    "price": "-127",
-    "edge": 0.0249
-   }
-  ],
-  "hit": {
-   "l5": 1.0,
-   "l10": 0.8,
-   "l20": 0.65,
-   "season": 0.62
-  },
-  "h2h": [
-   3.0
-  ],
-  "last10": [
-   11.0,
-   8.0,
-   17.0,
-   15.0,
-   6.0,
-   21.0,
-   11.0,
-   12.0,
-   12.0,
-   12.0
-  ],
-  "games": 21,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Daniss Jenkins",
-  "team": "DET",
-  "opp": "BOS",
   "market": "player_rebounds",
   "stat": "reb",
   "stat_label": "Rebounds",
-  "line": 3.5,
-  "side": "Over",
-  "projection": 4.44,
-  "proj_min": 34.3,
-  "model_prob": 0.594,
-  "market_proj": 4.09,
-  "market_prob": 0.535,
-  "prob": 0.565,
-  "fair": "-130",
-  "book": "BetOnline.ag",
-  "price": "-123",
-  "price_int": -123,
-  "edge": 0.0235,
+  "line": 7.5,
+  "side": "Under",
+  "projection": 7.29,
+  "proj_min": 24.8,
+  "model_prob": 0.562,
+  "market_proj": 7.28,
+  "market_prob": 0.563,
+  "prob": 0.562,
+  "fair": "-129",
+  "book": "BetRivers",
+  "price": "-125",
+  "price_int": -125,
+  "edge": 0.0125,
   "all_books": [
    {
-    "book": "BetOnline.ag",
-    "price": "-123",
-    "edge": 0.0235
-   },
-   {
-    "book": "FanDuel",
+    "book": "BetRivers",
     "price": "-125",
-    "edge": 0.0161
-   },
-   {
-    "book": "Bovada",
-    "price": "-135",
-    "edge": -0.0173
-   },
-   {
-    "book": "BetRivers",
-    "price": "-136",
-    "edge": -0.0204
-   },
-   {
-    "book": "DraftKings",
-    "price": "-137",
-    "edge": -0.0234
+    "edge": 0.0125
    },
    {
     "book": "BetMGM",
-    "price": "-140",
-    "edge": -0.0322
+    "price": "-150",
+    "edge": -0.0625
    }
   ],
   "hit": {
-   "l5": 0.6,
-   "l10": 0.7,
-   "l20": 0.6,
-   "season": 0.57
-  },
-  "h2h": [
-   2.0
-  ],
-  "last10": [
-   1.0,
-   5.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   2.0,
-   4.0,
-   4.0,
-   3.0
-  ],
-  "games": 21,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Mitchell Robinson",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 4.5,
-  "side": "Over",
-  "projection": 5.73,
-  "proj_min": 17.3,
-  "model_prob": 0.511,
-  "market_proj": 5.25,
-  "market_prob": 0.464,
-  "prob": 0.487,
-  "fair": "+105",
-  "book": "BetMGM",
-  "price": "+110",
-  "price_int": 110,
-  "edge": 0.0231,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "+110",
-    "edge": 0.0231
-   },
-   {
-    "book": "Bovada",
-    "price": "+105",
-    "edge": -0.0012
-   },
-   {
-    "book": "DraftKings",
-    "price": "+103",
-    "edge": -0.011
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-103",
-    "edge": -0.0398
-   },
-   {
-    "book": "BetRivers",
-    "price": "-106",
-    "edge": -0.0532
-   }
-  ],
-  "hit": {
-   "l5": 0.4,
-   "l10": 0.4,
-   "l20": 0.44,
-   "season": 0.44
+   "l5": 0.8,
+   "l10": 0.6,
+   "l20": 0.65,
+   "season": 0.67
   },
   "h2h": [
    4.0
   ],
   "last10": [
-   3.0,
-   6.0,
-   12.0,
-   2.0,
-   2.0,
-   0.0,
-   4.0,
-   6.0,
-   5.0,
-   2.0
-  ],
-  "games": 16,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Daniss Jenkins",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 14.5,
-  "side": "Under",
-  "projection": 14.21,
-  "proj_min": 34.3,
-  "model_prob": 0.57,
-  "market_proj": 15.07,
-  "market_prob": 0.52,
-  "prob": 0.545,
-  "fair": "-120",
-  "book": "BetOnline.ag",
-  "price": "-114",
-  "price_int": -114,
-  "edge": 0.023,
-  "all_books": [
-   {
-    "book": "BetOnline.ag",
-    "price": "-114",
-    "edge": 0.023
-   },
-   {
-    "book": "DraftKings",
-    "price": "-122",
-    "edge": -0.0084
-   },
-   {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": -0.0191
-   },
-   {
-    "book": "BetMGM",
-    "price": "-125",
-    "edge": -0.0191
-   },
-   {
-    "book": "BetRivers",
-    "price": "-129",
-    "edge": -0.0326
-   },
-   {
-    "book": "FanDuel",
-    "price": "-130",
-    "edge": -0.0359
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.6,
-   "l20": 0.55,
-   "season": 0.57
-  },
-  "h2h": [
-   3.0
-  ],
-  "last10": [
-   10.0,
-   25.0,
-   17.0,
-   14.0,
-   11.0,
-   15.0,
    13.0,
-   9.0,
+   6.0,
+   10.0,
+   7.0,
+   10.0,
+   5.0,
+   22.0,
+   6.0,
    4.0,
-   24.0
+   5.0
   ],
   "games": 21,
   "injury": "",
@@ -5893,56 +6667,61 @@
   "grade": "D"
  },
  {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Cedric Coward",
-  "team": "MEM",
-  "opp": "POR",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 16.5,
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Derrick White",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 3.5,
   "side": "Under",
-  "projection": 15.85,
-  "proj_min": 29.4,
-  "model_prob": 0.586,
-  "market_proj": 17.97,
-  "market_prob": 0.466,
-  "prob": 0.526,
-  "fair": "-111",
+  "projection": 4.01,
+  "proj_min": 29.3,
+  "model_prob": 0.46,
+  "market_proj": 4.34,
+  "market_prob": 0.405,
+  "prob": 0.433,
+  "fair": "+131",
   "book": "FanDuel",
-  "price": "-106",
-  "price_int": -106,
-  "edge": 0.0223,
+  "price": "+134",
+  "price_int": 134,
+  "edge": 0.0122,
   "all_books": [
    {
     "book": "FanDuel",
-    "price": "-106",
-    "edge": 0.0223
+    "price": "+134",
+    "edge": 0.0122
+   },
+   {
+    "book": "BetRivers",
+    "price": "+120",
+    "edge": -0.0484
    }
   ],
   "hit": {
-   "l5": 0.6,
-   "l10": 0.4,
-   "l20": 0.55,
-   "season": 0.55
+   "l5": 0.2,
+   "l10": 0.3,
+   "l20": 0.3,
+   "season": 0.29
   },
   "h2h": [
-   17.0
+   8.0
   ],
   "last10": [
-   18.0,
-   20.0,
-   19.0,
-   23.0,
-   16.0,
-   14.0,
-   22.0,
-   16.0,
-   24.0,
-   12.0
+   7.0,
+   2.0,
+   2.0,
+   8.0,
+   5.0,
+   5.0,
+   0.0,
+   5.0,
+   8.0,
+   4.0
   ],
-  "games": 22,
+  "games": 21,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -5957,44 +6736,24 @@
   "market": "player_points",
   "stat": "pts",
   "stat_label": "Points",
-  "line": 8.5,
+  "line": 9.5,
   "side": "Under",
   "projection": 8.36,
   "proj_min": 18.8,
-  "model_prob": 0.586,
-  "market_proj": 9.46,
-  "market_prob": 0.503,
-  "prob": 0.545,
-  "fair": "-120",
-  "book": "FanDuel",
-  "price": "-114",
-  "price_int": -114,
-  "edge": 0.0221,
+  "model_prob": 0.651,
+  "market_proj": 9.6,
+  "market_prob": 0.563,
+  "prob": 0.607,
+  "fair": "-155",
+  "book": "BetMGM",
+  "price": "-150",
+  "price_int": -150,
+  "edge": 0.0119,
   "all_books": [
    {
-    "book": "FanDuel",
-    "price": "-114",
-    "edge": 0.0221
-   },
-   {
-    "book": "DraftKings",
-    "price": "-114",
-    "edge": 0.0221
-   },
-   {
-    "book": "Bovada",
-    "price": "-115",
-    "edge": 0.018
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-118",
-    "edge": 0.0059
-   },
-   {
-    "book": "BetRivers",
-    "price": "-125",
-    "edge": -0.0199
+    "book": "BetMGM",
+    "price": "-150",
+    "edge": 0.0119
    }
   ],
   "hit": {
@@ -6027,6 +6786,163 @@
  {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
+  "player": "Paul Reed",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 9.5,
+  "side": "Over",
+  "projection": 10.92,
+  "proj_min": 25.3,
+  "model_prob": 0.531,
+  "market_proj": 10.62,
+  "market_prob": 0.51,
+  "prob": 0.52,
+  "fair": "-109",
+  "book": "FanDuel",
+  "price": "-106",
+  "price_int": -106,
+  "edge": 0.0114,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "-106",
+    "edge": 0.0114
+   },
+   {
+    "book": "BetRivers",
+    "price": "-117",
+    "edge": -0.0348
+   },
+   {
+    "book": "DraftKings",
+    "price": "-120",
+    "edge": -0.0459
+   },
+   {
+    "book": "Bovada",
+    "price": "-120",
+    "edge": -0.0459
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-120",
+    "edge": -0.0459
+   },
+   {
+    "book": "BetMGM",
+    "price": "-130",
+    "edge": -0.0793
+   }
+  ],
+  "hit": {
+   "l5": 0.6,
+   "l10": 0.6,
+   "l20": 0.55,
+   "season": 0.55
+  },
+  "h2h": [
+   6.0
+  ],
+  "last10": [
+   13.0,
+   9.0,
+   10.0,
+   17.0,
+   8.0,
+   16.0,
+   9.0,
+   14.0,
+   16.0,
+   9.0
+  ],
+  "games": 20,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Kevin Huerter",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_assists",
+  "stat": "ast",
+  "stat_label": "Assists",
+  "line": 2.5,
+  "side": "Over",
+  "projection": 3.27,
+  "proj_min": 29.3,
+  "model_prob": 0.596,
+  "market_proj": 3.05,
+  "market_prob": 0.554,
+  "prob": 0.575,
+  "fair": "-135",
+  "book": "FanDuel",
+  "price": "-132",
+  "price_int": -132,
+  "edge": 0.0111,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "-132",
+    "edge": 0.0111
+   },
+   {
+    "book": "DraftKings",
+    "price": "-141",
+    "edge": -0.0167
+   },
+   {
+    "book": "Bovada",
+    "price": "-145",
+    "edge": -0.028
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-152",
+    "edge": -0.0462
+   },
+   {
+    "book": "BetRivers",
+    "price": "-165",
+    "edge": -0.0761
+   }
+  ],
+  "hit": {
+   "l5": 0.8,
+   "l10": 0.7,
+   "l20": 0.6,
+   "season": 0.6
+  },
+  "h2h": [
+   2.0
+  ],
+  "last10": [
+   0.0,
+   7.0,
+   1.0,
+   7.0,
+   3.0,
+   1.0,
+   5.0,
+   5.0,
+   3.0,
+   5.0
+  ],
+  "games": 20,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
   "player": "Daniss Jenkins",
   "team": "DET",
   "opp": "BOS",
@@ -6038,44 +6954,44 @@
   "projection": 2.0,
   "proj_min": 34.3,
   "model_prob": 0.561,
-  "market_proj": 1.84,
-  "market_prob": 0.518,
-  "prob": 0.54,
+  "market_proj": 1.83,
+  "market_prob": 0.515,
+  "prob": 0.538,
   "fair": "-117",
   "book": "BetRivers",
-  "price": "-112",
-  "price_int": -112,
-  "edge": 0.022,
+  "price": "-114",
+  "price_int": -114,
+  "edge": 0.0106,
   "all_books": [
    {
     "book": "BetRivers",
-    "price": "-112",
-    "edge": 0.022
+    "price": "-114",
+    "edge": 0.0106
+   },
+   {
+    "book": "Bovada",
+    "price": "-120",
+    "edge": -0.013
    },
    {
     "book": "FanDuel",
-    "price": "-118",
-    "edge": -0.0025
+    "price": "-122",
+    "edge": -0.0203
+   },
+   {
+    "book": "DraftKings",
+    "price": "-122",
+    "edge": -0.0203
    },
    {
     "book": "BetOnline.ag",
     "price": "-122",
-    "edge": -0.0175
-   },
-   {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": -0.0282
-   },
-   {
-    "book": "DraftKings",
-    "price": "-127",
-    "edge": -0.035
+    "edge": -0.0203
    },
    {
     "book": "BetMGM",
     "price": "-135",
-    "edge": -0.0602
+    "edge": -0.0628
    }
   ],
   "hit": {
@@ -6108,6 +7024,160 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
+  "player": "Sidy Cissoko",
+  "team": "POR",
+  "opp": "MEM",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 8.5,
+  "side": "Over",
+  "projection": 9.8,
+  "proj_min": 28.4,
+  "model_prob": 0.522,
+  "market_proj": 9.0,
+  "market_prob": 0.463,
+  "prob": 0.493,
+  "fair": "+103",
+  "book": "Bovada",
+  "price": "+105",
+  "price_int": 105,
+  "edge": 0.0097,
+  "all_books": [
+   {
+    "book": "Bovada",
+    "price": "+105",
+    "edge": 0.0097
+   },
+   {
+    "book": "FanDuel",
+    "price": "+104",
+    "edge": 0.0048
+   },
+   {
+    "book": "DraftKings",
+    "price": "+104",
+    "edge": 0.0048
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+103",
+    "edge": -0.0002
+   },
+   {
+    "book": "BetRivers",
+    "price": "-120",
+    "edge": -0.097
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.4,
+   "l20": 0.3,
+   "season": 0.32
+  },
+  "h2h": [
+   4.0
+  ],
+  "last10": [
+   5.0,
+   6.0,
+   13.0,
+   11.0,
+   5.0,
+   16.0,
+   4.0,
+   18.0,
+   4.0,
+   2.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Neemias Queta",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 9.5,
+  "side": "Over",
+  "projection": 11.04,
+  "proj_min": 24.8,
+  "model_prob": 0.54,
+  "market_proj": 10.05,
+  "market_prob": 0.469,
+  "prob": 0.505,
+  "fair": "-102",
+  "book": "FanDuel",
+  "price": "+100",
+  "price_int": 100,
+  "edge": 0.0091,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "+100",
+    "edge": 0.0091
+   },
+   {
+    "book": "DraftKings",
+    "price": "+100",
+    "edge": 0.0091
+   },
+   {
+    "book": "Bovada",
+    "price": "+100",
+    "edge": 0.0091
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "+100",
+    "edge": 0.0091
+   },
+   {
+    "book": "BetMGM",
+    "price": "+100",
+    "edge": 0.0091
+   }
+  ],
+  "hit": {
+   "l5": 1.0,
+   "l10": 0.8,
+   "l20": 0.6,
+   "season": 0.57
+  },
+  "h2h": [
+   3.0
+  ],
+  "last10": [
+   11.0,
+   8.0,
+   17.0,
+   15.0,
+   6.0,
+   21.0,
+   11.0,
+   12.0,
+   12.0,
+   12.0
+  ],
+  "games": 21,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "MEM @ POR",
+  "start": "2026-12-06T03:00Z",
   "player": "Scoot Henderson",
   "team": "POR",
   "opp": "MEM",
@@ -6119,44 +7189,19 @@
   "projection": 13.67,
   "proj_min": 28.3,
   "model_prob": 0.603,
-  "market_proj": 15.06,
-  "market_prob": 0.52,
-  "prob": 0.561,
-  "fair": "-128",
+  "market_proj": 16.52,
+  "market_prob": 0.434,
+  "prob": 0.519,
+  "fair": "-108",
   "book": "BetRivers",
-  "price": "-122",
-  "price_int": -122,
-  "edge": 0.0217,
+  "price": "-106",
+  "price_int": -106,
+  "edge": 0.008,
   "all_books": [
    {
     "book": "BetRivers",
-    "price": "-122",
-    "edge": 0.0217
-   },
-   {
-    "book": "DraftKings",
-    "price": "-123",
-    "edge": 0.018
-   },
-   {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": 0.0107
-   },
-   {
-    "book": "BetMGM",
-    "price": "-125",
-    "edge": 0.0107
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-127",
-    "edge": 0.0036
-   },
-   {
-    "book": "FanDuel",
-    "price": "-136",
-    "edge": -0.0257
+    "price": "-106",
+    "edge": 0.008
    }
   ],
   "hit": {
@@ -6182,137 +7227,63 @@
   ],
   "games": 22,
   "injury": "",
-  "teammates_out": [],
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
   "flags": [],
   "grade": "D"
  },
  {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Scoot Henderson",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 2.5,
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Paul Reed",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 17.5,
   "side": "Over",
-  "projection": 3.65,
-  "proj_min": 28.3,
-  "model_prob": 0.631,
-  "market_proj": 3.16,
-  "market_prob": 0.542,
-  "prob": 0.587,
-  "fair": "-142",
-  "book": "DraftKings",
-  "price": "-135",
-  "price_int": -135,
-  "edge": 0.0211,
+  "projection": 19.19,
+  "proj_min": 25.3,
+  "model_prob": 0.538,
+  "market_proj": 19.08,
+  "market_prob": 0.532,
+  "prob": 0.535,
+  "fair": "-115",
+  "book": "FanDuel",
+  "price": "-113",
+  "price_int": -113,
+  "edge": 0.0079,
   "all_books": [
    {
-    "book": "DraftKings",
-    "price": "-135",
-    "edge": 0.0211
-   },
-   {
-    "book": "Bovada",
-    "price": "-135",
-    "edge": 0.0211
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-137",
-    "edge": 0.0148
-   },
-   {
-    "book": "BetRivers",
-    "price": "-157",
-    "edge": -0.0398
-   },
-   {
-    "book": "BetMGM",
-    "price": "-160",
-    "edge": -0.0468
+    "book": "FanDuel",
+    "price": "-113",
+    "edge": 0.0079
    }
   ],
   "hit": {
-   "l5": 1.0,
-   "l10": 0.7,
-   "l20": 0.45,
-   "season": 0.41
+   "l5": 0.6,
+   "l10": 0.8,
+   "l20": 0.75,
+   "season": 0.75
   },
   "h2h": [
-   4.0
+   14.0
   ],
   "last10": [
-   1.0,
-   1.0,
-   7.0,
-   1.0,
-   3.0,
-   5.0,
-   6.0,
-   5.0,
-   3.0,
-   3.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Zach Edey",
-  "team": "MEM",
-  "opp": "POR",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 9.5,
-  "side": "Under",
-  "projection": 8.36,
-  "proj_min": 18.8,
-  "model_prob": 0.651,
-  "market_proj": 9.46,
-  "market_prob": 0.573,
-  "prob": 0.612,
-  "fair": "-158",
-  "book": "BetMGM",
-  "price": "-150",
-  "price_int": -150,
-  "edge": 0.0203,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "-150",
-    "edge": 0.0203
-   }
-  ],
-  "hit": {
-   "l5": 1.0,
-   "l10": 0.7,
-   "l20": 0.71,
-   "season": 0.71
-  },
-  "h2h": [
-   13.0
-  ],
-  "last10": [
-   14.0,
-   8.0,
-   2.0,
+   27.0,
+   19.0,
+   21.0,
+   25.0,
+   18.0,
    23.0,
-   11.0,
-   8.0,
-   8.0,
-   7.0,
-   5.0,
-   8.0
+   16.0,
+   22.0,
+   23.0,
+   17.0
   ],
-  "games": 17,
+  "games": 20,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -6321,79 +7292,79 @@
  {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
-  "player": "Payton Pritchard",
-  "team": "BOS",
-  "opp": "DET",
+  "player": "Duncan Robinson",
+  "team": "DET",
+  "opp": "BOS",
   "market": "player_threes",
   "stat": "fg3m",
   "stat_label": "3PM",
   "line": 2.5,
   "side": "Under",
-  "projection": 2.07,
+  "projection": 2.77,
   "proj_min": 28.3,
-  "model_prob": 0.661,
-  "market_proj": 2.39,
-  "market_prob": 0.586,
-  "prob": 0.623,
-  "fair": "-165",
-  "book": "BetRivers",
-  "price": "-157",
-  "price_int": -157,
-  "edge": 0.0201,
+  "model_prob": 0.498,
+  "market_proj": 2.86,
+  "market_prob": 0.479,
+  "prob": 0.489,
+  "fair": "+105",
+  "book": "DraftKings",
+  "price": "+106",
+  "price_int": 106,
+  "edge": 0.007,
   "all_books": [
    {
-    "book": "BetRivers",
-    "price": "-157",
-    "edge": 0.0201
-   },
-   {
-    "book": "FanDuel",
-    "price": "-158",
-    "edge": 0.0176
-   },
-   {
-    "book": "BetMGM",
-    "price": "-165",
-    "edge": 0.0008
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-167",
-    "edge": -0.0037
-   },
-   {
     "book": "DraftKings",
-    "price": "-170",
-    "edge": -0.0103
+    "price": "+106",
+    "edge": 0.007
    },
    {
     "book": "Bovada",
-    "price": "-170",
-    "edge": -0.0103
+    "price": "+105",
+    "edge": 0.0021
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-103",
+    "edge": -0.0366
+   },
+   {
+    "book": "FanDuel",
+    "price": "-104",
+    "edge": -0.0412
+   },
+   {
+    "book": "BetMGM",
+    "price": "-110",
+    "edge": -0.0668
+   },
+   {
+    "book": "BetRivers",
+    "price": "-118",
+    "edge": -0.0969
    }
   ],
   "hit": {
-   "l5": 0.4,
-   "l10": 0.5,
-   "l20": 0.5,
-   "season": 0.55
+   "l5": 0.6,
+   "l10": 0.4,
+   "l20": 0.36,
+   "season": 0.36
   },
   "h2h": [
-   2.0
+   5.0
   ],
   "last10": [
-   2.0,
-   4.0,
    3.0,
-   0.0,
-   1.0,
-   4.0,
    2.0,
+   6.0,
+   7.0,
    3.0,
    4.0,
-   2.0
+   3.0,
+   2.0,
+   2.0,
+   1.0
   ],
-  "games": 22,
+  "games": 14,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -6413,44 +7384,44 @@
   "projection": 6.21,
   "proj_min": 25.3,
   "model_prob": 0.579,
-  "market_proj": 6.39,
-  "market_prob": 0.554,
-  "prob": 0.567,
-  "fair": "-131",
+  "market_proj": 6.52,
+  "market_prob": 0.536,
+  "prob": 0.557,
+  "fair": "-126",
   "book": "BetRivers",
-  "price": "-125",
-  "price_int": -125,
-  "edge": 0.0198,
+  "price": "-124",
+  "price_int": -124,
+  "edge": 0.0069,
   "all_books": [
    {
     "book": "BetRivers",
-    "price": "-125",
-    "edge": 0.0198
+    "price": "-124",
+    "edge": 0.0069
+   },
+   {
+    "book": "Bovada",
+    "price": "-130",
+    "edge": -0.0138
+   },
+   {
+    "book": "DraftKings",
+    "price": "-131",
+    "edge": -0.0171
    },
    {
     "book": "FanDuel",
     "price": "-136",
-    "edge": -0.0168
-   },
-   {
-    "book": "DraftKings",
-    "price": "-140",
-    "edge": -0.0287
-   },
-   {
-    "book": "Bovada",
-    "price": "-145",
-    "edge": -0.0427
+    "edge": -0.0327
    },
    {
     "book": "BetOnline.ag",
-    "price": "-145",
-    "edge": -0.0427
+    "price": "-143",
+    "edge": -0.0528
    },
    {
     "book": "BetMGM",
-    "price": "-155",
-    "edge": -0.0679
+    "price": "-150",
+    "edge": -0.071
    }
   ],
   "hit": {
@@ -6481,143 +7452,6 @@
   "grade": "D"
  },
  {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Donovan Clingan",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 26.5,
-  "side": "Under",
-  "projection": 25.72,
-  "proj_min": 30.2,
-  "model_prob": 0.573,
-  "market_proj": 27.7,
-  "market_prob": 0.481,
-  "prob": 0.527,
-  "fair": "-111",
-  "book": "DraftKings",
-  "price": "-107",
-  "price_int": -107,
-  "edge": 0.0197,
-  "all_books": [
-   {
-    "book": "DraftKings",
-    "price": "-107",
-    "edge": 0.0197
-   },
-   {
-    "book": "FanDuel",
-    "price": "-108",
-    "edge": 0.0151
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.5,
-   "l20": 0.6,
-   "season": 0.64
-  },
-  "h2h": [
-   20.0
-  ],
-  "last10": [
-   21.0,
-   29.0,
-   22.0,
-   39.0,
-   38.0,
-   15.0,
-   24.0,
-   26.0,
-   33.0,
-   28.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Ty Jerome",
-  "team": "MEM",
-  "opp": "POR",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 2.5,
-  "side": "Over",
-  "projection": 3.8,
-  "proj_min": 27.9,
-  "model_prob": 0.657,
-  "market_proj": 3.29,
-  "market_prob": 0.566,
-  "prob": 0.612,
-  "fair": "-158",
-  "book": "Bovada",
-  "price": "-150",
-  "price_int": -150,
-  "edge": 0.0196,
-  "all_books": [
-   {
-    "book": "Bovada",
-    "price": "-150",
-    "edge": 0.0196
-   },
-   {
-    "book": "DraftKings",
-    "price": "-153",
-    "edge": 0.0116
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-154",
-    "edge": 0.009
-   },
-   {
-    "book": "BetRivers",
-    "price": "-159",
-    "edge": -0.0035
-   },
-   {
-    "book": "BetMGM",
-    "price": "-175",
-    "edge": -0.0387
-   }
-  ],
-  "hit": {
-   "l5": 0.8,
-   "l10": 0.7,
-   "l20": 0.61,
-   "season": 0.61
-  },
-  "h2h": [
-   2.0
-  ],
-  "last10": [
-   6.0,
-   2.0,
-   2.0,
-   4.0,
-   4.0,
-   5.0,
-   1.0,
-   3.0,
-   4.0,
-   4.0
-  ],
-  "games": 18,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
   "player": "Sam Hauser",
@@ -6631,29 +7465,29 @@
   "projection": 1.81,
   "proj_min": 21.3,
   "model_prob": 0.49,
-  "market_proj": 2.01,
-  "market_prob": 0.437,
-  "prob": 0.463,
-  "fair": "+116",
+  "market_proj": 2.02,
+  "market_prob": 0.434,
+  "prob": 0.462,
+  "fair": "+117",
   "book": "BetRivers",
-  "price": "+120",
-  "price_int": 120,
-  "edge": 0.019,
+  "price": "+118",
+  "price_int": 118,
+  "edge": 0.0064,
   "all_books": [
    {
     "book": "BetRivers",
-    "price": "+120",
-    "edge": 0.019
+    "price": "+118",
+    "edge": 0.0064
+   },
+   {
+    "book": "DraftKings",
+    "price": "+116",
+    "edge": -0.0028
    },
    {
     "book": "Bovada",
     "price": "+115",
-    "edge": -0.0041
-   },
-   {
-    "book": "DraftKings",
-    "price": "+114",
-    "edge": -0.0088
+    "edge": -0.0074
    }
   ],
   "hit": {
@@ -6686,57 +7520,133 @@
  {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
-  "player": "Neemias Queta",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 7.5,
+  "player": "Daniss Jenkins",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 24.5,
   "side": "Under",
-  "projection": 7.29,
-  "proj_min": 24.8,
-  "model_prob": 0.562,
-  "market_proj": 7.25,
-  "market_prob": 0.567,
-  "prob": 0.564,
-  "fair": "-130",
-  "book": "BetRivers",
-  "price": "-125",
-  "price_int": -125,
-  "edge": 0.0161,
+  "projection": 22.96,
+  "proj_min": 34.3,
+  "model_prob": 0.611,
+  "market_proj": 24.41,
+  "market_prob": 0.544,
+  "prob": 0.577,
+  "fair": "-137",
+  "book": "BetMGM",
+  "price": "-135",
+  "price_int": -135,
+  "edge": 0.0049,
   "all_books": [
    {
-    "book": "BetRivers",
-    "price": "-125",
-    "edge": 0.0161
-   },
-   {
     "book": "BetMGM",
-    "price": "-150",
-    "edge": -0.0592
+    "price": "-135",
+    "edge": 0.0049
    }
   ],
   "hit": {
-   "l5": 0.8,
+   "l5": 0.6,
    "l10": 0.6,
-   "l20": 0.65,
-   "season": 0.67
+   "l20": 0.55,
+   "season": 0.57
   },
   "h2h": [
-   4.0
+   8.0
   ],
   "last10": [
-   13.0,
-   6.0,
+   16.0,
+   35.0,
+   30.0,
+   19.0,
+   18.0,
+   29.0,
+   18.0,
+   17.0,
    10.0,
-   7.0,
-   10.0,
-   5.0,
-   22.0,
-   6.0,
-   4.0,
-   5.0
+   31.0
+  ],
+  "games": 21,
+  "injury": "",
+  "teammates_out": [],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Neemias Queta",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 18.5,
+  "side": "Over",
+  "projection": 20.11,
+  "proj_min": 24.8,
+  "model_prob": 0.534,
+  "market_proj": 19.44,
+  "market_prob": 0.499,
+  "prob": 0.517,
+  "fair": "-107",
+  "book": "FanDuel",
+  "price": "-106",
+  "price_int": -106,
+  "edge": 0.0046,
+  "all_books": [
+   {
+    "book": "FanDuel",
+    "price": "-106",
+    "edge": 0.0046
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-109",
+    "edge": -0.0088
+   },
+   {
+    "book": "DraftKings",
+    "price": "-114",
+    "edge": -0.0296
+   },
+   {
+    "book": "Bovada",
+    "price": "-115",
+    "edge": -0.0336
+   },
+   {
+    "book": "BetMGM",
+    "price": "-115",
+    "edge": -0.0336
+   },
+   {
+    "book": "BetRivers",
+    "price": "-121",
+    "edge": -0.0559
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.6,
+   "l20": 0.55,
+   "season": 0.52
+  },
+  "h2h": [
+   9.0
+  ],
+  "last10": [
+   27.0,
+   16.0,
+   30.0,
+   23.0,
+   20.0,
+   28.0,
+   36.0,
+   18.0,
+   18.0,
+   17.0
   ],
   "games": 21,
   "injury": "",
@@ -6747,221 +7657,74 @@
  {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
-  "player": "Donovan Clingan",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
+  "player": "Ty Jerome",
+  "team": "MEM",
+  "opp": "POR",
+  "market": "player_rebounds",
+  "stat": "reb",
+  "stat_label": "Rebounds",
   "line": 2.5,
   "side": "Over",
-  "projection": 2.5,
-  "proj_min": 30.2,
-  "model_prob": 0.438,
-  "market_proj": 2.41,
-  "market_prob": 0.416,
-  "prob": 0.427,
-  "fair": "+134",
+  "projection": 3.8,
+  "proj_min": 27.9,
+  "model_prob": 0.657,
+  "market_proj": 3.33,
+  "market_prob": 0.575,
+  "prob": 0.616,
+  "fair": "-160",
   "book": "BetRivers",
-  "price": "+138",
-  "price_int": 138,
-  "edge": 0.0159,
+  "price": "-159",
+  "price_int": -159,
+  "edge": 0.0036,
   "all_books": [
    {
     "book": "BetRivers",
-    "price": "+138",
-    "edge": 0.0159
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+126",
-    "edge": -0.0353
-   },
-   {
-    "book": "BetMGM",
-    "price": "+120",
-    "edge": -0.0609
-   }
-  ],
-  "hit": {
-   "l5": 0.2,
-   "l10": 0.4,
-   "l20": 0.3,
-   "season": 0.32
-  },
-  "h2h": [
-   1.0
-  ],
-  "last10": [
-   1.0,
-   5.0,
-   2.0,
-   4.0,
-   5.0,
-   2.0,
-   2.0,
-   2.0,
-   3.0,
-   1.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Neemias Queta",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 9.5,
-  "side": "Over",
-  "projection": 11.04,
-  "proj_min": 24.8,
-  "model_prob": 0.54,
-  "market_proj": 9.99,
-  "market_prob": 0.465,
-  "prob": 0.503,
-  "fair": "-101",
-  "book": "FanDuel",
-  "price": "+102",
-  "price_int": 102,
-  "edge": 0.0151,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "+102",
-    "edge": 0.0151
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+102",
-    "edge": 0.0151
+    "price": "-159",
+    "edge": 0.0036
    },
    {
     "book": "DraftKings",
-    "price": "+100",
-    "edge": 0.0051
+    "price": "-160",
+    "edge": 0.0012
    },
    {
     "book": "Bovada",
-    "price": "+100",
-    "edge": 0.0051
+    "price": "-160",
+    "edge": 0.0012
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-161",
+    "edge": -0.0012
    },
    {
     "book": "BetMGM",
-    "price": "+100",
-    "edge": 0.0051
+    "price": "-185",
+    "edge": -0.0508
    }
   ],
   "hit": {
-   "l5": 1.0,
-   "l10": 0.8,
-   "l20": 0.6,
-   "season": 0.57
+   "l5": 0.8,
+   "l10": 0.7,
+   "l20": 0.61,
+   "season": 0.61
   },
   "h2h": [
-   3.0
+   2.0
   ],
   "last10": [
-   11.0,
-   8.0,
-   17.0,
-   15.0,
    6.0,
-   21.0,
-   11.0,
-   12.0,
-   12.0,
-   12.0
-  ],
-  "games": 21,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Kevin Huerter",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_threes",
-  "stat": "fg3m",
-  "stat_label": "3PM",
-  "line": 1.5,
-  "side": "Over",
-  "projection": 1.43,
-  "proj_min": 29.3,
-  "model_prob": 0.399,
-  "market_proj": 1.36,
-  "market_prob": 0.379,
-  "prob": 0.389,
-  "fair": "+157",
-  "book": "BetRivers",
-  "price": "+160",
-  "price_int": 160,
-  "edge": 0.0114,
-  "all_books": [
-   {
-    "book": "BetRivers",
-    "price": "+160",
-    "edge": 0.0114
-   },
-   {
-    "book": "FanDuel",
-    "price": "+154",
-    "edge": -0.0119
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+149",
-    "edge": -0.0314
-   },
-   {
-    "book": "DraftKings",
-    "price": "+146",
-    "edge": -0.043
-   },
-   {
-    "book": "Bovada",
-    "price": "+145",
-    "edge": -0.0469
-   },
-   {
-    "book": "BetMGM",
-    "price": "+135",
-    "edge": -0.0858
-   }
-  ],
-  "hit": {
-   "l5": 0.2,
-   "l10": 0.3,
-   "l20": 0.35,
-   "season": 0.35
-  },
-  "h2h": [
-   1.0
-  ],
-  "last10": [
-   1.0,
    2.0,
-   0.0,
-   1.0,
+   2.0,
    4.0,
-   0.0,
+   4.0,
+   5.0,
    1.0,
-   0.0,
-   2.0,
-   0.0
+   3.0,
+   4.0,
+   4.0
   ],
-  "games": 20,
+  "games": 18,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -6981,34 +7744,29 @@
   "projection": 1.01,
   "proj_min": 30.2,
   "model_prob": 0.411,
-  "market_proj": 1.14,
-  "market_prob": 0.367,
-  "prob": 0.389,
-  "fair": "+157",
+  "market_proj": 1.11,
+  "market_prob": 0.375,
+  "prob": 0.393,
+  "fair": "+154",
   "book": "BetMGM",
-  "price": "+160",
-  "price_int": 160,
-  "edge": 0.0113,
+  "price": "+155",
+  "price_int": 155,
+  "edge": 0.0026,
   "all_books": [
    {
     "book": "BetMGM",
-    "price": "+160",
-    "edge": 0.0113
+    "price": "+155",
+    "edge": 0.0026
    },
    {
     "book": "DraftKings",
-    "price": "+156",
-    "edge": -0.0043
+    "price": "+150",
+    "edge": -0.0171
    },
    {
     "book": "Bovada",
-    "price": "+155",
-    "edge": -0.0082
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+152",
-    "edge": -0.0198
+    "price": "+150",
+    "edge": -0.0171
    }
   ],
   "hit": {
@@ -7034,83 +7792,9 @@
   ],
   "games": 22,
   "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Sam Hauser",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 2.5,
-  "side": "Over",
-  "projection": 3.44,
-  "proj_min": 21.3,
-  "model_prob": 0.594,
-  "market_proj": 3.11,
-  "market_prob": 0.533,
-  "prob": 0.564,
-  "fair": "-129",
-  "book": "BetOnline.ag",
-  "price": "-127",
-  "price_int": -127,
-  "edge": 0.0077,
-  "all_books": [
-   {
-    "book": "BetOnline.ag",
-    "price": "-127",
-    "edge": 0.0077
-   },
-   {
-    "book": "Bovada",
-    "price": "-130",
-    "edge": -0.0026
-   },
-   {
-    "book": "DraftKings",
-    "price": "-132",
-    "edge": -0.0092
-   },
-   {
-    "book": "BetMGM",
-    "price": "-140",
-    "edge": -0.0336
-   },
-   {
-    "book": "BetRivers",
-    "price": "-150",
-    "edge": -0.0604
-   }
+  "teammates_out": [
+   "Jrue Holiday"
   ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.4,
-   "l20": 0.55,
-   "season": 0.55
-  },
-  "h2h": [
-   4.0
-  ],
-  "last10": [
-   1.0,
-   1.0,
-   2.0,
-   6.0,
-   1.0,
-   3.0,
-   2.0,
-   5.0,
-   3.0,
-   1.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
   "flags": [],
   "grade": "D"
  },
@@ -7129,33 +7813,28 @@
   "proj_min": 29.3,
   "model_prob": 0.67,
   "market_proj": 3.42,
-  "market_prob": 0.59,
-  "prob": 0.63,
-  "fair": "-170",
-  "book": "BetOnline.ag",
-  "price": "-167",
-  "price_int": -167,
-  "edge": 0.0076,
+  "market_prob": 0.592,
+  "prob": 0.631,
+  "fair": "-171",
+  "book": "FanDuel",
+  "price": "-170",
+  "price_int": -170,
+  "edge": 0.0018,
   "all_books": [
    {
-    "book": "BetOnline.ag",
-    "price": "-167",
-    "edge": 0.0076
+    "book": "FanDuel",
+    "price": "-170",
+    "edge": 0.0018
    },
    {
     "book": "Bovada",
     "price": "-170",
-    "edge": 0.0009
-   },
-   {
-    "book": "FanDuel",
-    "price": "-172",
-    "edge": -0.0034
+    "edge": 0.0018
    },
    {
     "book": "DraftKings",
-    "price": "-172",
-    "edge": -0.0034
+    "price": "-175",
+    "edge": -0.0088
    }
   ],
   "hit": {
@@ -7186,400 +7865,129 @@
   "grade": "D"
  },
  {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Paul Reed",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 9.5,
-  "side": "Over",
-  "projection": 10.92,
-  "proj_min": 25.3,
-  "model_prob": 0.531,
-  "market_proj": 10.67,
-  "market_prob": 0.513,
-  "prob": 0.522,
-  "fair": "-109",
-  "book": "FanDuel",
-  "price": "-108",
-  "price_int": -108,
-  "edge": 0.0054,
-  "all_books": [
-   {
-    "book": "FanDuel",
-    "price": "-108",
-    "edge": 0.0054
-   },
-   {
-    "book": "BetRivers",
-    "price": "-115",
-    "edge": -0.024
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-116",
-    "edge": -0.028
-   },
-   {
-    "book": "BetMGM",
-    "price": "-120",
-    "edge": -0.043
-   },
-   {
-    "book": "DraftKings",
-    "price": "-122",
-    "edge": -0.0501
-   },
-   {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": -0.0604
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.6,
-   "l20": 0.55,
-   "season": 0.55
-  },
-  "h2h": [
-   6.0
-  ],
-  "last10": [
-   13.0,
-   9.0,
-   10.0,
-   17.0,
-   8.0,
-   16.0,
-   9.0,
-   14.0,
-   16.0,
-   9.0
-  ],
-  "games": 20,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "John Collins",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_points",
-  "stat": "pts",
-  "stat_label": "Points",
-  "line": 10.5,
-  "side": "Over",
-  "projection": 11.46,
-  "proj_min": 25.2,
-  "model_prob": 0.5,
-  "market_proj": 11.17,
-  "market_prob": 0.48,
-  "prob": 0.49,
-  "fair": "+104",
-  "book": "BetMGM",
-  "price": "+105",
-  "price_int": 105,
-  "edge": 0.0049,
-  "all_books": [
-   {
-    "book": "BetMGM",
-    "price": "+105",
-    "edge": 0.0049
-   },
-   {
-    "book": "FanDuel",
-    "price": "+100",
-    "edge": -0.0196
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "+100",
-    "edge": -0.0196
-   },
-   {
-    "book": "Bovada",
-    "price": "-105",
-    "edge": -0.0429
-   },
-   {
-    "book": "DraftKings",
-    "price": "-106",
-    "edge": -0.0473
-   },
-   {
-    "book": "BetRivers",
-    "price": "-112",
-    "edge": -0.0721
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.6,
-   "l20": 0.5,
-   "season": 0.48
-  },
-  "h2h": [
-   6.0
-  ],
-  "last10": [
-   8.0,
-   11.0,
-   20.0,
-   3.0,
-   18.0,
-   12.0,
-   12.0,
-   5.0,
-   33.0,
-   8.0
-  ],
-  "games": 21,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "BOS @ DET",
-  "start": "2026-12-06T00:30Z",
-  "player": "Payton Pritchard",
-  "team": "BOS",
-  "opp": "DET",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 2.5,
-  "side": "Over",
-  "projection": 3.7,
-  "proj_min": 28.3,
-  "model_prob": 0.641,
-  "market_proj": 3.28,
-  "market_prob": 0.565,
-  "prob": 0.603,
-  "fair": "-152",
-  "book": "Bovada",
-  "price": "-150",
-  "price_int": -150,
-  "edge": 0.0045,
-  "all_books": [
-   {
-    "book": "Bovada",
-    "price": "-150",
-    "edge": 0.0045
-   },
-   {
-    "book": "BetRivers",
-    "price": "-150",
-    "edge": 0.0045
-   },
-   {
-    "book": "DraftKings",
-    "price": "-152",
-    "edge": -0.0008
-   },
-   {
-    "book": "BetMGM",
-    "price": "-155",
-    "edge": -0.0085
-   },
-   {
-    "book": "FanDuel",
-    "price": "-158",
-    "edge": -0.0159
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-161",
-    "edge": -0.023
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.5,
-   "l20": 0.55,
-   "season": 0.55
-  },
-  "h2h": [
-   4.0
-  ],
-  "last10": [
-   1.0,
-   4.0,
-   1.0,
-   6.0,
-   1.0,
-   4.0,
-   3.0,
-   2.0,
-   1.0,
-   3.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
-  "game": "MEM @ POR",
-  "start": "2026-12-06T03:00Z",
-  "player": "Scoot Henderson",
-  "team": "POR",
-  "opp": "MEM",
-  "market": "player_assists",
-  "stat": "ast",
-  "stat_label": "Assists",
-  "line": 2.5,
-  "side": "Under",
-  "projection": 2.44,
-  "proj_min": 28.3,
-  "model_prob": 0.576,
-  "market_proj": 2.61,
-  "market_prob": 0.539,
-  "prob": 0.558,
-  "fair": "-126",
-  "book": "Bovada",
-  "price": "-125",
-  "price_int": -125,
-  "edge": 0.0037,
-  "all_books": [
-   {
-    "book": "Bovada",
-    "price": "-125",
-    "edge": 0.0037
-   },
-   {
-    "book": "DraftKings",
-    "price": "-127",
-    "edge": -0.0034
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-135",
-    "edge": -0.0294
-   },
-   {
-    "book": "FanDuel",
-    "price": "-136",
-    "edge": -0.0324
-   },
-   {
-    "book": "BetMGM",
-    "price": "-140",
-    "edge": -0.0441
-   },
-   {
-    "book": "BetRivers",
-    "price": "-157",
-    "edge": -0.0873
-   }
-  ],
-  "hit": {
-   "l5": 0.6,
-   "l10": 0.6,
-   "l20": 0.7,
-   "season": 0.73
-  },
-  "h2h": [
-   0.0
-  ],
-  "last10": [
-   0.0,
-   1.0,
-   3.0,
-   1.0,
-   3.0,
-   1.0,
-   7.0,
-   4.0,
-   2.0,
-   2.0
-  ],
-  "games": 22,
-  "injury": "",
-  "teammates_out": [],
-  "flags": [],
-  "grade": "D"
- },
- {
   "game": "MEM @ POR",
   "start": "2026-12-06T03:00Z",
   "player": "Sidy Cissoko",
   "team": "POR",
   "opp": "MEM",
-  "market": "player_rebounds",
-  "stat": "reb",
-  "stat_label": "Rebounds",
-  "line": 3.5,
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 13.5,
   "side": "Over",
-  "projection": 4.2,
+  "projection": 15.97,
   "proj_min": 28.4,
-  "model_prob": 0.555,
-  "market_proj": 3.82,
-  "market_prob": 0.49,
-  "prob": 0.522,
-  "fair": "-109",
+  "model_prob": 0.578,
+  "market_proj": 15.05,
+  "market_prob": 0.526,
+  "prob": 0.552,
+  "fair": "-123",
   "book": "BetOnline.ag",
-  "price": "-109",
-  "price_int": -109,
-  "edge": 0.0014,
+  "price": "-123",
+  "price_int": -123,
+  "edge": 0.001,
   "all_books": [
    {
     "book": "BetOnline.ag",
-    "price": "-109",
-    "edge": 0.0014
+    "price": "-123",
+    "edge": 0.001
    },
    {
     "book": "DraftKings",
-    "price": "-110",
-    "edge": -0.003
+    "price": "-129",
+    "edge": -0.0199
    },
    {
     "book": "Bovada",
-    "price": "-110",
-    "edge": -0.003
+    "price": "-130",
+    "edge": -0.0232
    },
    {
     "book": "BetMGM",
-    "price": "-110",
-    "edge": -0.003
-   },
+    "price": "-130",
+    "edge": -0.0232
+   }
+  ],
+  "hit": {
+   "l5": 0.4,
+   "l10": 0.4,
+   "l20": 0.35,
+   "season": 0.36
+  },
+  "h2h": [
+   12.0
+  ],
+  "last10": [
+   12.0,
+   12.0,
+   21.0,
+   14.0,
+   9.0,
+   22.0,
+   9.0,
+   24.0,
+   8.0,
+   8.0
+  ],
+  "games": 22,
+  "injury": "",
+  "teammates_out": [
+   "Jrue Holiday"
+  ],
+  "flags": [],
+  "grade": "D"
+ },
+ {
+  "game": "BOS @ DET",
+  "start": "2026-12-06T00:30Z",
+  "player": "Kevin Huerter",
+  "team": "DET",
+  "opp": "BOS",
+  "market": "player_points_rebounds_assists",
+  "stat": "pra",
+  "stat_label": "Pts+Reb+Ast",
+  "line": 15.5,
+  "side": "Over",
+  "projection": 18.09,
+  "proj_min": 29.3,
+  "model_prob": 0.585,
+  "market_proj": 15.27,
+  "market_prob": 0.431,
+  "prob": 0.508,
+  "fair": "-103",
+  "book": "BetRivers",
+  "price": "-103",
+  "price_int": -103,
+  "edge": 0.0007,
+  "all_books": [
    {
     "book": "BetRivers",
-    "price": "-113",
-    "edge": -0.0156
+    "price": "-103",
+    "edge": 0.0007
    }
   ],
   "hit": {
    "l5": 0.6,
    "l10": 0.7,
-   "l20": 0.5,
-   "season": 0.55
+   "l20": 0.45,
+   "season": 0.45
   },
   "h2h": [
-   6.0
+   8.0
   ],
   "last10": [
-   4.0,
-   5.0,
-   5.0,
-   2.0,
-   4.0,
-   4.0,
-   3.0,
+   12.0,
+   31.0,
+   17.0,
+   19.0,
+   26.0,
    6.0,
-   3.0,
-   4.0
+   24.0,
+   13.0,
+   17.0,
+   19.0
   ],
-  "games": 22,
+  "games": 20,
   "injury": "",
   "teammates_out": [],
   "flags": [],
@@ -7588,69 +7996,74 @@
  {
   "game": "BOS @ DET",
   "start": "2026-12-06T00:30Z",
-  "player": "Paul Reed",
-  "team": "DET",
-  "opp": "BOS",
-  "market": "player_points_rebounds_assists",
-  "stat": "pra",
-  "stat_label": "Pts+Reb+Ast",
-  "line": 17.5,
+  "player": "Mitchell Robinson",
+  "team": "BOS",
+  "opp": "DET",
+  "market": "player_points",
+  "stat": "pts",
+  "stat_label": "Points",
+  "line": 4.5,
   "side": "Over",
-  "projection": 19.19,
-  "proj_min": 25.3,
-  "model_prob": 0.538,
-  "market_proj": 18.86,
-  "market_prob": 0.52,
-  "prob": 0.529,
-  "fair": "-112",
-  "book": "FanDuel",
-  "price": "-112",
-  "price_int": -112,
-  "edge": 0.0012,
+  "projection": 5.73,
+  "proj_min": 17.3,
+  "model_prob": 0.511,
+  "market_proj": 5.26,
+  "market_prob": 0.465,
+  "prob": 0.488,
+  "fair": "+105",
+  "book": "Bovada",
+  "price": "+105",
+  "price_int": 105,
+  "edge": 0.0,
   "all_books": [
    {
-    "book": "FanDuel",
-    "price": "-112",
-    "edge": 0.0012
-   },
-   {
-    "book": "BetOnline.ag",
-    "price": "-116",
-    "edge": -0.0151
-   },
-   {
     "book": "Bovada",
-    "price": "-125",
-    "edge": -0.0479
+    "price": "+105",
+    "edge": 0.0
    },
    {
     "book": "DraftKings",
-    "price": "-127",
-    "edge": -0.0546
+    "price": "+103",
+    "edge": -0.0097
+   },
+   {
+    "book": "BetRivers",
+    "price": "-103",
+    "edge": -0.0386
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": "-103",
+    "edge": -0.0386
+   },
+   {
+    "book": "BetMGM",
+    "price": "-105",
+    "edge": -0.0476
    }
   ],
   "hit": {
-   "l5": 0.6,
-   "l10": 0.8,
-   "l20": 0.75,
-   "season": 0.75
+   "l5": 0.4,
+   "l10": 0.4,
+   "l20": 0.44,
+   "season": 0.44
   },
   "h2h": [
-   14.0
+   4.0
   ],
   "last10": [
-   27.0,
-   19.0,
-   21.0,
-   25.0,
-   18.0,
-   23.0,
-   16.0,
-   22.0,
-   23.0,
-   17.0
+   3.0,
+   6.0,
+   12.0,
+   2.0,
+   2.0,
+   0.0,
+   4.0,
+   6.0,
+   5.0,
+   2.0
   ],
-  "games": 20,
+  "games": 16,
   "injury": "",
   "teammates_out": [],
   "flags": [],
