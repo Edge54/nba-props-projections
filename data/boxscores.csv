@@ -7196,3 +7196,52 @@ game_id,date,team,opp,home,player_id,player,key,starter,min,pts,reb,ast,fg3m,stl
 401909451,2026-12-04,DAL,SA,1,4873153,Morez Johnson Jr.,morez johnson,0,14.0,4.0,2.0,1.0,0.0,0.0,0.0,0.0
 401909451,2026-12-04,DAL,SA,1,4432582,Max Christie,max christie,0,17.0,3.0,2.0,0.0,1.0,0.0,0.0,0.0
 401909451,2026-12-04,DAL,SA,1,4896372,Walter Clayton Jr.,walter clayton,0,5.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+401909452,2026-12-05,BOS,DET,0,4251,Paul George,paul george,1,34.0,16.0,10.0,3.0,0.0,0.0,0.0,3.0
+401909452,2026-12-05,BOS,DET,0,4065648,Jayson Tatum,jayson tatum,1,37.0,27.0,6.0,6.0,4.0,0.0,3.0,3.0
+401909452,2026-12-05,BOS,DET,0,4397424,Neemias Queta,neemias queta,1,19.0,10.0,6.0,2.0,1.0,1.0,0.0,3.0
+401909452,2026-12-05,BOS,DET,0,3078576,Derrick White,derrick white,1,34.0,12.0,6.0,8.0,2.0,2.0,1.0,0.0
+401909452,2026-12-05,BOS,DET,0,4683689,Jordan Walsh,jordan walsh,1,19.0,17.0,5.0,0.0,3.0,1.0,2.0,0.0
+401909452,2026-12-05,BOS,DET,0,4065804,Sam Hauser,sam hauser,0,15.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0
+401909452,2026-12-05,BOS,DET,0,4277951,Luka Garza,luka garza,0,4.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+401909452,2026-12-05,BOS,DET,0,4351852,Mitchell Robinson,mitchell robinson,0,22.0,4.0,5.0,0.0,0.0,0.0,0.0,1.0
+401909452,2026-12-05,BOS,DET,0,4066354,Payton Pritchard,payton pritchard,0,33.0,23.0,1.0,5.0,1.0,1.0,0.0,2.0
+401909452,2026-12-05,BOS,DET,0,4397251,Ron Harper Jr.,ron harper,0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401909452,2026-12-05,BOS,DET,0,4593841,Baylor Scheierman,baylor scheierman,0,16.0,4.0,5.0,3.0,0.0,0.0,0.0,1.0
+401909452,2026-12-05,BOS,DET,0,5175647,Hugo Gonzalez,hugo gonzalez,0,7.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+401909452,2026-12-05,DET,BOS,1,3157465,Duncan Robinson,duncan robinson,1,30.0,10.0,1.0,3.0,1.0,2.0,0.0,1.0
+401909452,2026-12-05,DET,BOS,1,3908845,John Collins,john collins,1,28.0,14.0,3.0,0.0,2.0,0.0,1.0,1.0
+401909452,2026-12-05,DET,BOS,1,4395702,Isaiah Joe,isaiah joe,1,32.0,21.0,1.0,0.0,5.0,3.0,0.0,1.0
+401909452,2026-12-05,DET,BOS,1,4684742,Ausar Thompson,ausar thompson,1,35.0,18.0,13.0,10.0,0.0,1.0,2.0,2.0
+401909452,2026-12-05,DET,BOS,1,5107199,Daniss Jenkins,daniss jenkins,1,37.0,22.0,2.0,3.0,4.0,2.0,1.0,1.0
+401909452,2026-12-05,DET,BOS,1,4278562,Paul Reed,paul reed,0,12.0,2.0,1.0,2.0,0.0,1.0,0.0,0.0
+401909452,2026-12-05,DET,BOS,1,4397882,Tolu Smith,tolu smith,0,4.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0
+401909452,2026-12-05,DET,BOS,1,4683771,Ronald Holland II,ronald holland,0,14.0,6.0,3.0,1.0,0.0,0.0,0.0,0.0
+401909452,2026-12-05,DET,BOS,1,2596112,Javonte Green,javonte green,0,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909452,2026-12-05,DET,BOS,1,4066372,Kevin Huerter,kevin huerter,0,31.0,9.0,4.0,3.0,1.0,1.0,0.0,0.0
+401909452,2026-12-05,DET,BOS,1,4397449,Elijah Harkless,elijah harkless,0,13.0,0.0,1.0,2.0,0.0,2.0,1.0,2.0
+401909452,2026-12-05,DET,BOS,1,4700852,Chaz Lanier,chaz lanier,0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401909453,2026-12-05,MEM,POR,0,4594326,Kris Murray,kris murray,1,27.0,9.0,7.0,4.0,1.0,1.0,1.0,1.0
+401909453,2026-12-05,MEM,POR,0,4903027,Cedric Coward,cedric coward,1,28.0,9.0,8.0,2.0,1.0,1.0,0.0,4.0
+401909453,2026-12-05,MEM,POR,0,5112087,Jaylen Wells,jaylen wells,1,26.0,9.0,6.0,1.0,2.0,0.0,0.0,0.0
+401909453,2026-12-05,MEM,POR,0,4600663,Zach Edey,zach edey,1,22.0,9.0,7.0,1.0,0.0,0.0,0.0,0.0
+401909453,2026-12-05,MEM,POR,0,4065733,Ty Jerome,ty jerome,1,27.0,15.0,3.0,3.0,1.0,0.0,0.0,0.0
+401909453,2026-12-05,MEM,POR,0,4595400,Olivier-Maxence Prosper,olivier maxence prosper,0,6.0,0.0,2.0,0.0,0.0,0.0,0.0,1.0
+401909453,2026-12-05,MEM,POR,0,4684806,Taylor Hendricks,taylor hendricks,0,18.0,8.0,5.0,0.0,1.0,2.0,0.0,1.0
+401909453,2026-12-05,MEM,POR,0,4432810,Isaiah Stewart,isaiah stewart,0,21.0,13.0,7.0,2.0,0.0,0.0,3.0,0.0
+401909453,2026-12-05,MEM,POR,0,4593016,Quinten Post,quinten post,0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909453,2026-12-05,MEM,POR,0,4596528,Lawson Lovering,lawson lovering,0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909453,2026-12-05,MEM,POR,0,4433083,Cam Spencer,cam spencer,0,32.0,24.0,5.0,7.0,5.0,0.0,0.0,2.0
+401909453,2026-12-05,MEM,POR,0,4683934,Jahmai Mashack,jahmai mashack,0,23.0,0.0,4.0,0.0,0.0,1.0,1.0,0.0
+401909453,2026-12-05,MEM,POR,0,4781746,Javon Small,javon small,0,8.0,6.0,3.0,1.0,0.0,0.0,0.0,0.0
+401909453,2026-12-05,POR,MEM,1,4431736,Toumani Camara,toumani camara,1,37.0,5.0,6.0,3.0,1.0,0.0,0.0,2.0
+401909453,2026-12-05,POR,MEM,1,4683021,Deni Avdija,deni avdija,1,39.0,23.0,9.0,5.0,4.0,1.0,0.0,2.0
+401909453,2026-12-05,POR,MEM,1,5105565,Donovan Clingan,donovan clingan,1,28.0,12.0,6.0,2.0,2.0,1.0,1.0,0.0
+401909453,2026-12-05,POR,MEM,1,4279888,Ja Morant,ja morant,1,33.0,26.0,3.0,1.0,4.0,1.0,0.0,0.0
+401909453,2026-12-05,POR,MEM,1,5081727,Sidy Cissoko,sidy cissoko,1,21.0,2.0,4.0,3.0,0.0,0.0,0.0,2.0
+401909453,2026-12-05,POR,MEM,1,4593043,John Tonje,john tonje,0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401909453,2026-12-05,POR,MEM,1,4066211,Robert Williams III,robert williams,0,17.0,0.0,10.0,1.0,0.0,0.0,1.0,0.0
+401909453,2026-12-05,POR,MEM,1,4066399,Micah Potter,micah potter,0,10.0,0.0,2.0,1.0,0.0,1.0,0.0,0.0
+401909453,2026-12-05,POR,MEM,1,4592435,Branden Carlson,branden carlson,0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909453,2026-12-05,POR,MEM,1,4683678,Scoot Henderson,scoot henderson,0,34.0,15.0,3.0,3.0,3.0,0.0,0.0,3.0
+401909453,2026-12-05,POR,MEM,1,4703889,Jayson Kent,jayson kent,0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401909453,2026-12-05,POR,MEM,1,4706557,Chris Youngblood,chris youngblood,0,8.0,5.0,0.0,0.0,1.0,0.0,0.0,0.0
