@@ -8384,3 +8384,45 @@ game_id,date,team,opp,home,player_id,player,key,starter,min,pts,reb,ast,fg3m,stl
 401910114,2026-12-14,LAL,NO,1,4433137,Ziaire Williams,ziaire williams,0,17.0,4.0,3.0,3.0,0.0,2.0,0.0,1.0
 401910114,2026-12-14,LAL,NO,1,5060631,Adou Thiero,adou thiero,0,11.0,3.0,1.0,1.0,0.0,1.0,1.0,0.0
 401910114,2026-12-14,LAL,NO,1,4277811,Collin Sexton,collin sexton,0,18.0,9.0,1.0,4.0,3.0,1.0,0.0,5.0
+401910115,2026-12-15,SA,CLE,0,4592479,Julian Champagnie,julian champagnie,1,32.0,6.0,4.0,2.0,1.0,0.0,0.0,0.0
+401910115,2026-12-15,SA,CLE,0,5061568,Carter Bryant,carter bryant,1,26.0,5.0,3.0,3.0,1.0,0.0,0.0,0.0
+401910115,2026-12-15,SA,CLE,0,5104157,Victor Wembanyama,victor wembanyama,1,31.0,39.0,12.0,1.0,2.0,2.0,0.0,1.0
+401910115,2026-12-15,SA,CLE,0,4395630,Devin Vassell,devin vassell,1,36.0,16.0,2.0,0.0,2.0,0.0,1.0,0.0
+401910115,2026-12-15,SA,CLE,0,4845367,Stephon Castle,stephon castle,1,36.0,23.0,6.0,14.0,3.0,2.0,0.0,5.0
+401910115,2026-12-15,SA,CLE,0,6440,Tobias Harris,tobias harris,0,22.0,11.0,6.0,2.0,1.0,2.0,0.0,1.0
+401910115,2026-12-15,SA,CLE,0,6578,Harrison Barnes,harrison barnes,0,13.0,4.0,2.0,1.0,1.0,0.0,0.0,0.0
+401910115,2026-12-15,SA,CLE,0,5105809,Tarris Reed Jr.,tarris reed,0,18.0,8.0,4.0,0.0,0.0,1.0,1.0,0.0
+401910115,2026-12-15,SA,CLE,0,3134916,Jordan McLaughlin,jordan mclaughlin,0,15.0,5.0,1.0,4.0,1.0,3.0,0.0,1.0
+401910115,2026-12-15,SA,CLE,0,5107968,Ja'Kobi Gillespie,jakobi gillespie,0,11.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0
+401910115,2026-12-15,CLE,SA,1,4066328,Jarrett Allen,jarrett allen,1,32.0,15.0,12.0,2.0,0.0,0.0,1.0,2.0
+401910115,2026-12-15,CLE,SA,1,4432158,Evan Mobley,evan mobley,1,35.0,12.0,8.0,4.0,2.0,0.0,1.0,3.0
+401910115,2026-12-15,CLE,SA,1,3992,James Harden,james harden,1,36.0,24.0,5.0,9.0,3.0,0.0,0.0,2.0
+401910115,2026-12-15,CLE,SA,1,3908809,Donovan Mitchell,donovan mitchell,1,36.0,23.0,6.0,7.0,2.0,4.0,0.0,4.0
+401910115,2026-12-15,CLE,SA,1,4066757,Sam Merrill,sam merrill,1,30.0,12.0,2.0,2.0,4.0,0.0,0.0,0.0
+401910115,2026-12-15,CLE,SA,1,4702134,Norchad Omier,norchad omier,0,15.0,4.0,5.0,0.0,0.0,0.0,0.0,1.0
+401910115,2026-12-15,CLE,SA,1,4576087,Peyton Watson,peyton watson,0,21.0,10.0,2.0,0.0,0.0,0.0,1.0,3.0
+401910115,2026-12-15,CLE,SA,1,4683747,Jaylon Tyson,jaylon tyson,0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401910115,2026-12-15,CLE,SA,1,5023693,Tyrese Proctor,tyrese proctor,0,5.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+401910115,2026-12-15,CLE,SA,1,5041951,Meleek Thomas,meleek thomas,0,17.0,13.0,2.0,1.0,2.0,0.0,0.0,0.0
+401910116,2026-12-15,DEN,POR,0,3064290,Aaron Gordon,aaron gordon,1,27.0,8.0,8.0,2.0,0.0,2.0,0.0,0.0
+401910116,2026-12-15,DEN,POR,0,3138196,Cameron Johnson,cameron johnson,1,26.0,9.0,3.0,2.0,1.0,2.0,0.0,0.0
+401910116,2026-12-15,DEN,POR,0,3112335,Nikola Jokic,nikola jokic,1,34.0,30.0,5.0,6.0,1.0,1.0,0.0,2.0
+401910116,2026-12-15,DEN,POR,0,3936299,Jamal Murray,jamal murray,1,33.0,20.0,2.0,2.0,2.0,1.0,1.0,3.0
+401910116,2026-12-15,DEN,POR,0,4431767,Christian Braun,christian braun,1,32.0,9.0,7.0,1.0,1.0,2.0,0.0,3.0
+401910116,2026-12-15,DEN,POR,0,4277848,Marvin Bagley III,marvin bagley,0,14.0,10.0,1.0,2.0,2.0,1.0,1.0,0.0
+401910116,2026-12-15,DEN,POR,0,4698719,Trevon Brazile,trevon brazile,0,21.0,2.0,5.0,0.0,0.0,1.0,0.0,1.0
+401910116,2026-12-15,DEN,POR,0,3978,DeMar DeRozan,demar derozan,0,22.0,17.0,4.0,1.0,1.0,1.0,0.0,3.0
+401910116,2026-12-15,DEN,POR,0,4432181,Julian Strawther,julian strawther,0,16.0,10.0,1.0,4.0,0.0,2.0,0.0,3.0
+401910116,2026-12-15,DEN,POR,0,4433629,Ryan Nembhard,ryan nembhard,0,15.0,5.0,2.0,3.0,1.0,1.0,0.0,1.0
+401910116,2026-12-15,POR,DEN,1,4431736,Toumani Camara,toumani camara,1,35.0,13.0,4.0,2.0,3.0,0.0,0.0,2.0
+401910116,2026-12-15,POR,DEN,1,4683021,Deni Avdija,deni avdija,1,37.0,25.0,3.0,6.0,1.0,1.0,2.0,5.0
+401910116,2026-12-15,POR,DEN,1,5105565,Donovan Clingan,donovan clingan,1,27.0,13.0,8.0,3.0,0.0,0.0,0.0,0.0
+401910116,2026-12-15,POR,DEN,1,4279888,Ja Morant,ja morant,1,34.0,21.0,7.0,4.0,1.0,2.0,0.0,4.0
+401910116,2026-12-15,POR,DEN,1,4703889,Jayson Kent,jayson kent,1,26.0,10.0,5.0,1.0,2.0,1.0,0.0,1.0
+401910116,2026-12-15,POR,DEN,1,4593043,John Tonje,john tonje,0,1.0,3.0,1.0,0.0,1.0,0.0,0.0,0.0
+401910116,2026-12-15,POR,DEN,1,4066211,Robert Williams III,robert williams,0,15.0,0.0,7.0,0.0,0.0,0.0,0.0,2.0
+401910116,2026-12-15,POR,DEN,1,4066399,Micah Potter,micah potter,0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401910116,2026-12-15,POR,DEN,1,4592435,Branden Carlson,branden carlson,0,8.0,3.0,1.0,1.0,1.0,0.0,0.0,0.0
+401910116,2026-12-15,POR,DEN,1,4683678,Scoot Henderson,scoot henderson,0,29.0,11.0,4.0,2.0,2.0,2.0,0.0,3.0
+401910116,2026-12-15,POR,DEN,1,4706557,Chris Youngblood,chris youngblood,0,1.0,3.0,0.0,1.0,1.0,0.0,0.0,0.0
+401910116,2026-12-15,POR,DEN,1,5081727,Sidy Cissoko,sidy cissoko,0,24.0,9.0,5.0,0.0,1.0,2.0,0.0,1.0
