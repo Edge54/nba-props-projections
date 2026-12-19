@@ -4,6 +4,7 @@ on:
   schedule:
     # Times are UTC. 19:40 UTC = 1:40 PM Central, 21:40 UTC = 3:40 PM Central,
     # 23:10 UTC = 5:10 PM Central (fresh lines and injury news before most tip-offs).
+    - cron: "40 15 * * *"   # 9:40 AM CT: projections for the day before the afternoon runs (Dustin, Dec 19)
     - cron: "40 19 * * *"
     - cron: "40 21 * * *"
     - cron: "10 23 * * *"
