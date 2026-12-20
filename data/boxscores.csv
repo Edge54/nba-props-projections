@@ -9036,3 +9036,82 @@ game_id,date,team,opp,home,player_id,player,key,starter,min,pts,reb,ast,fg3m,stl
 401910144,2026-12-18,SA,CHI,1,5105809,Tarris Reed Jr.,tarris reed,0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 401910144,2026-12-18,SA,CHI,1,3134916,Jordan McLaughlin,jordan mclaughlin,0,12.0,0.0,2.0,0.0,0.0,0.0,0.0,1.0
 401910144,2026-12-18,SA,CHI,1,5107968,Ja'Kobi Gillespie,jakobi gillespie,0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+401910145,2026-12-19,POR,CHA,0,4431736,Toumani Camara,toumani camara,1,39.0,23.0,3.0,2.0,7.0,2.0,0.0,3.0
+401910145,2026-12-19,POR,CHA,0,4683021,Deni Avdija,deni avdija,1,40.0,16.0,12.0,9.0,2.0,0.0,0.0,4.0
+401910145,2026-12-19,POR,CHA,0,5105565,Donovan Clingan,donovan clingan,1,31.0,4.0,10.0,1.0,0.0,1.0,0.0,2.0
+401910145,2026-12-19,POR,CHA,0,4279888,Ja Morant,ja morant,1,39.0,31.0,3.0,7.0,4.0,1.0,0.0,4.0
+401910145,2026-12-19,POR,CHA,0,4703889,Jayson Kent,jayson kent,1,18.0,6.0,4.0,0.0,2.0,1.0,0.0,1.0
+401910145,2026-12-19,POR,CHA,0,4066211,Robert Williams III,robert williams,0,21.0,10.0,10.0,2.0,0.0,1.0,2.0,1.0
+401910145,2026-12-19,POR,CHA,0,3995,Jrue Holiday,jrue holiday,0,34.0,9.0,9.0,6.0,1.0,1.0,0.0,3.0
+401910145,2026-12-19,POR,CHA,0,4683678,Scoot Henderson,scoot henderson,0,29.0,18.0,3.0,3.0,2.0,0.0,0.0,2.0
+401910145,2026-12-19,POR,CHA,0,5081727,Sidy Cissoko,sidy cissoko,0,14.0,2.0,2.0,1.0,0.0,0.0,0.0,0.0
+401910145,2026-12-19,CHA,POR,1,4433249,Moussa Diabate,moussa diabate,1,36.0,5.0,9.0,4.0,0.0,0.0,3.0,1.0
+401910145,2026-12-19,CHA,POR,1,4433287,Brandon Miller,brandon miller,1,38.0,18.0,2.0,4.0,2.0,1.0,0.0,1.0
+401910145,2026-12-19,CHA,POR,1,4396971,Naz Reid,naz reid,1,43.0,28.0,8.0,3.0,2.0,3.0,2.0,5.0
+401910145,2026-12-19,CHA,POR,1,3135045,Grayson Allen,grayson allen,1,39.0,8.0,4.0,2.0,0.0,6.0,0.0,0.0
+401910145,2026-12-19,CHA,POR,1,4395651,Coby White,coby white,1,36.0,30.0,1.0,4.0,6.0,1.0,0.0,0.0
+401910145,2026-12-19,CHA,POR,1,4066218,Grant Williams,grant williams,0,13.0,5.0,1.0,0.0,1.0,0.0,0.0,0.0
+401910145,2026-12-19,CHA,POR,1,5211176,Tidjane Salaun,tidjane salaun,0,12.0,6.0,2.0,1.0,2.0,0.0,0.0,0.0
+401910145,2026-12-19,CHA,POR,1,4576060,Ryan Kalkbrenner,ryan kalkbrenner,0,17.0,4.0,6.0,0.0,0.0,1.0,5.0,2.0
+401910145,2026-12-19,CHA,POR,1,3032979,Dennis Schroder,dennis schroder,0,16.0,2.0,0.0,4.0,0.0,2.0,0.0,1.0
+401910145,2026-12-19,CHA,POR,1,5060701,Christian Anderson,christian anderson,0,14.0,2.0,3.0,1.0,0.0,0.0,0.0,1.0
+401910146,2026-12-19,ORL,ATL,0,4702382,Tristan da Silva,tristan da silva,1,36.0,17.0,4.0,2.0,3.0,0.0,0.0,1.0
+401910146,2026-12-19,ORL,ATL,0,4277847,Wendell Carter Jr.,wendell carter,1,35.0,7.0,10.0,2.0,1.0,1.0,0.0,2.0
+401910146,2026-12-19,ORL,ATL,0,4348700,Goga Bitadze,goga bitadze,1,23.0,4.0,12.0,1.0,0.0,0.0,0.0,2.0
+401910146,2026-12-19,ORL,ATL,0,4066320,Desmond Bane,desmond bane,1,35.0,22.0,2.0,4.0,5.0,0.0,1.0,1.0
+401910146,2026-12-19,ORL,ATL,0,4432165,Jalen Suggs,jalen suggs,1,32.0,21.0,9.0,3.0,2.0,0.0,0.0,5.0
+401910146,2026-12-19,ORL,ATL,0,6478,Nikola Vucevic,nikola vucevic,0,31.0,3.0,9.0,6.0,1.0,1.0,0.0,1.0
+401910146,2026-12-19,ORL,ATL,0,4397140,Kevin Porter Jr.,kevin porter,0,23.0,13.0,4.0,1.0,0.0,2.0,0.0,3.0
+401910146,2026-12-19,ORL,ATL,0,4712849,Anthony Black,anthony black,0,26.0,4.0,5.0,4.0,0.0,0.0,1.0,0.0
+401910146,2026-12-19,ATL,ORL,1,4431680,Onyeka Okongwu,onyeka okongwu,1,26.0,9.0,8.0,3.0,1.0,0.0,0.0,0.0
+401910146,2026-12-19,ATL,ORL,1,4278039,Nickeil Alexander-Walker,nickeil alexander walker,1,32.0,24.0,7.0,6.0,3.0,1.0,1.0,3.0
+401910146,2026-12-19,ATL,ORL,1,4397020,Luguentz Dort,luguentz dort,1,30.0,6.0,4.0,0.0,2.0,2.0,0.0,0.0
+401910146,2026-12-19,ATL,ORL,1,4869342,Dyson Daniels,dyson daniels,1,33.0,8.0,9.0,7.0,0.0,4.0,1.0,1.0
+401910146,2026-12-19,ATL,ORL,1,5149077,Kingston Flemings,kingston flemings,1,33.0,12.0,2.0,6.0,2.0,0.0,0.0,1.0
+401910146,2026-12-19,ATL,ORL,1,4280151,Corey Kispert,corey kispert,0,31.0,15.0,3.0,5.0,2.0,0.0,0.0,1.0
+401910146,2026-12-19,ATL,ORL,1,4431714,Jalen Wilson,jalen wilson,0,6.0,3.0,1.0,0.0,1.0,0.0,0.0,0.0
+401910146,2026-12-19,ATL,ORL,1,5106262,Zuby Ejiofor,zuby ejiofor,0,18.0,8.0,3.0,1.0,1.0,0.0,0.0,0.0
+401910146,2026-12-19,ATL,ORL,1,3146557,Jock Landale,jock landale,0,22.0,9.0,5.0,4.0,0.0,0.0,1.0,0.0
+401910146,2026-12-19,ATL,ORL,1,4431941,RayJ Dennis,rayj dennis,0,9.0,5.0,0.0,1.0,1.0,0.0,0.0,1.0
+401910147,2026-12-19,CHI,DAL,0,4432822,Isaac Okoro,isaac okoro,1,24.0,2.0,4.0,0.0,0.0,0.0,0.0,1.0
+401910147,2026-12-19,CHI,DAL,0,4711294,Matas Buzelis,matas buzelis,1,25.0,19.0,3.0,0.0,3.0,2.0,1.0,1.0
+401910147,2026-12-19,CHI,DAL,0,4278067,Nic Claxton,nic claxton,1,22.0,6.0,4.0,1.0,0.0,0.0,0.0,1.0
+401910147,2026-12-19,CHI,DAL,0,2595516,Norman Powell,norman powell,1,26.0,16.0,4.0,0.0,2.0,2.0,0.0,2.0
+401910147,2026-12-19,CHI,DAL,0,4871145,Josh Giddey,josh giddey,1,24.0,2.0,4.0,6.0,0.0,0.0,0.0,3.0
+401910147,2026-12-19,CHI,DAL,0,4066650,Zach Collins,zach collins,0,16.0,6.0,1.0,0.0,2.0,0.0,0.0,2.0
+401910147,2026-12-19,CHI,DAL,0,4431687,Patrick Williams,patrick williams,0,27.0,8.0,6.0,5.0,2.0,1.0,3.0,0.0
+401910147,2026-12-19,CHI,DAL,0,5044385,Leonard Miller,leonard miller,0,21.0,15.0,4.0,2.0,1.0,2.0,1.0,1.0
+401910147,2026-12-19,CHI,DAL,0,2990984,Buddy Hield,buddy hield,0,18.0,3.0,4.0,3.0,1.0,1.0,2.0,1.0
+401910147,2026-12-19,CHI,DAL,0,4395626,Tre Jones,tre jones,0,21.0,23.0,1.0,5.0,1.0,0.0,0.0,1.0
+401910147,2026-12-19,CHI,DAL,0,4683750,Jordan Hawkins,jordan hawkins,0,10.0,4.0,0.0,1.0,0.0,1.0,0.0,1.0
+401910147,2026-12-19,CHI,DAL,0,4848625,Dailyn Swain,dailyn swain,0,8.0,3.0,0.0,1.0,0.0,1.0,0.0,0.0
+401910147,2026-12-19,DAL,CHI,1,3138160,Caleb Martin,caleb martin,1,28.0,7.0,3.0,5.0,1.0,1.0,2.0,0.0
+401910147,2026-12-19,DAL,CHI,1,4278049,Daniel Gafford,daniel gafford,1,20.0,7.0,5.0,0.0,1.0,1.0,0.0,2.0
+401910147,2026-12-19,DAL,CHI,1,4873153,Morez Johnson Jr.,morez johnson,1,35.0,14.0,9.0,5.0,0.0,1.0,3.0,0.0
+401910147,2026-12-19,DAL,CHI,1,5041939,Cooper Flagg,cooper flagg,1,33.0,48.0,7.0,8.0,2.0,3.0,2.0,4.0
+401910147,2026-12-19,DAL,CHI,1,5211175,Zaccharie Risacher,zaccharie risacher,1,33.0,15.0,5.0,2.0,1.0,1.0,0.0,0.0
+401910147,2026-12-19,DAL,CHI,1,4278594,Naji Marshall,naji marshall,0,23.0,10.0,5.0,2.0,0.0,2.0,0.0,1.0
+401910147,2026-12-19,DAL,CHI,1,4593125,Santi Aldama,santi aldama,0,25.0,7.0,8.0,4.0,1.0,1.0,0.0,2.0
+401910147,2026-12-19,DAL,CHI,1,4701208,Moussa Cisse,moussa cisse,0,10.0,3.0,6.0,1.0,0.0,0.0,0.0,0.0
+401910147,2026-12-19,DAL,CHI,1,4432107,Marcus Sasser,marcus sasser,0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+401910147,2026-12-19,DAL,CHI,1,4432582,Max Christie,max christie,0,12.0,3.0,2.0,0.0,0.0,0.0,0.0,1.0
+401910147,2026-12-19,DAL,CHI,1,4896372,Walter Clayton Jr.,walter clayton,0,19.0,14.0,0.0,2.0,2.0,0.0,1.0,2.0
+401910148,2026-12-19,LAL,DEN,0,4433137,Ziaire Williams,ziaire williams,1,32.0,14.0,6.0,3.0,3.0,2.0,1.0,1.0
+401910148,2026-12-19,LAL,DEN,0,4592691,Jake LaRavia,jake laravia,1,37.0,13.0,2.0,1.0,2.0,3.0,0.0,1.0
+401910148,2026-12-19,LAL,DEN,0,4433136,Walker Kessler,walker kessler,1,35.0,12.0,13.0,0.0,0.0,1.0,3.0,2.0
+401910148,2026-12-19,LAL,DEN,0,4066457,Austin Reaves,austin reaves,1,36.0,27.0,4.0,8.0,4.0,2.0,1.0,6.0
+401910148,2026-12-19,LAL,DEN,0,4397014,Quentin Grimes,quentin grimes,1,37.0,25.0,3.0,7.0,2.0,0.0,1.0,1.0
+401910148,2026-12-19,LAL,DEN,0,4278077,Jarred Vanderbilt,jarred vanderbilt,0,11.0,0.0,5.0,1.0,0.0,4.0,0.0,0.0
+401910148,2026-12-19,LAL,DEN,0,4278580,Sandro Mamukelashvili,sandro mamukelashvili,0,19.0,6.0,6.0,2.0,0.0,0.0,0.0,1.0
+401910148,2026-12-19,LAL,DEN,0,4277811,Collin Sexton,collin sexton,0,23.0,14.0,2.0,4.0,0.0,1.0,0.0,2.0
+401910148,2026-12-19,LAL,DEN,0,5113969,Cameron Carr,cameron carr,0,8.0,3.0,2.0,0.0,1.0,0.0,0.0,1.0
+401910148,2026-12-19,DEN,LAL,1,3138196,Cameron Johnson,cameron johnson,1,29.0,14.0,5.0,0.0,2.0,1.0,0.0,0.0
+401910148,2026-12-19,DEN,LAL,1,4066648,Rui Hachimura,rui hachimura,1,33.0,9.0,6.0,0.0,1.0,0.0,0.0,0.0
+401910148,2026-12-19,DEN,LAL,1,3112335,Nikola Jokic,nikola jokic,1,37.0,18.0,4.0,7.0,1.0,1.0,0.0,4.0
+401910148,2026-12-19,DEN,LAL,1,3936299,Jamal Murray,jamal murray,1,39.0,29.0,7.0,10.0,3.0,3.0,0.0,5.0
+401910148,2026-12-19,DEN,LAL,1,4431767,Christian Braun,christian braun,1,33.0,9.0,5.0,4.0,2.0,1.0,0.0,2.0
+401910148,2026-12-19,DEN,LAL,1,3936099,Derrick Jones Jr.,derrick jones,0,21.0,12.0,3.0,1.0,2.0,1.0,0.0,1.0
+401910148,2026-12-19,DEN,LAL,1,4277848,Marvin Bagley III,marvin bagley,0,11.0,6.0,2.0,0.0,0.0,1.0,1.0,0.0
+401910148,2026-12-19,DEN,LAL,1,3978,DeMar DeRozan,demar derozan,0,13.0,4.0,4.0,1.0,0.0,2.0,0.0,0.0
+401910148,2026-12-19,DEN,LAL,1,2991139,Kris Dunn,kris dunn,0,16.0,5.0,1.0,2.0,1.0,1.0,0.0,1.0
+401910148,2026-12-19,DEN,LAL,1,4432181,Julian Strawther,julian strawther,0,9.0,0.0,2.0,1.0,0.0,0.0,0.0,2.0
