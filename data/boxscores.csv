@@ -9942,3 +9942,116 @@ game_id,date,team,opp,home,player_id,player,key,starter,min,pts,reb,ast,fg3m,stl
 401910186,2026-12-23,LAC,GS,1,4702352,Kobe Sanders,kobe sanders,0,26.0,16.0,4.0,0.0,4.0,1.0,0.0,1.0
 401910186,2026-12-23,LAC,GS,1,4845363,Cam Christie,cam christie,0,6.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
 401910186,2026-12-23,LAC,GS,1,5106258,Gradey Dick,gradey dick,0,13.0,5.0,3.0,3.0,1.0,2.0,0.0,0.0
+401909097,2026-12-25,SA,NY,0,4592479,Julian Champagnie,julian champagnie,1,35.0,7.0,5.0,2.0,2.0,1.0,1.0,2.0
+401909097,2026-12-25,SA,NY,0,5104157,Victor Wembanyama,victor wembanyama,1,35.0,41.0,13.0,0.0,2.0,2.0,2.0,4.0
+401909097,2026-12-25,SA,NY,0,4395630,Devin Vassell,devin vassell,1,37.0,15.0,7.0,1.0,3.0,1.0,0.0,0.0
+401909097,2026-12-25,SA,NY,0,4845367,Stephon Castle,stephon castle,1,35.0,4.0,3.0,7.0,1.0,2.0,1.0,5.0
+401909097,2026-12-25,SA,NY,0,5037871,Dylan Harper,dylan harper,1,35.0,4.0,3.0,9.0,0.0,0.0,0.0,3.0
+401909097,2026-12-25,SA,NY,0,6440,Tobias Harris,tobias harris,0,22.0,8.0,8.0,1.0,1.0,1.0,2.0,0.0
+401909097,2026-12-25,SA,NY,0,5061568,Carter Bryant,carter bryant,0,16.0,5.0,4.0,0.0,1.0,0.0,0.0,0.0
+401909097,2026-12-25,SA,NY,0,3064560,Luke Kornet,luke kornet,0,13.0,4.0,3.0,0.0,0.0,1.0,0.0,0.0
+401909097,2026-12-25,SA,NY,0,5107968,Ja'Kobi Gillespie,jakobi gillespie,0,11.0,5.0,0.0,0.0,1.0,0.0,0.0,0.0
+401909097,2026-12-25,NY,SA,1,3934719,OG Anunoby,og anunoby,1,36.0,8.0,6.0,3.0,0.0,1.0,1.0,2.0
+401909097,2026-12-25,NY,SA,1,3136195,Karl-Anthony Towns,karl anthony towns,1,35.0,15.0,11.0,2.0,1.0,2.0,0.0,1.0
+401909097,2026-12-25,NY,SA,1,3062679,Josh Hart,josh hart,1,33.0,17.0,10.0,3.0,3.0,1.0,0.0,3.0
+401909097,2026-12-25,NY,SA,1,3147657,Mikal Bridges,mikal bridges,1,38.0,0.0,6.0,5.0,0.0,1.0,2.0,3.0
+401909097,2026-12-25,NY,SA,1,3934672,Jalen Brunson,jalen brunson,1,38.0,32.0,7.0,5.0,1.0,0.0,0.0,3.0
+401909097,2026-12-25,NY,SA,1,5211983,Pacome Dadiet,pacome dadiet,0,10.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909097,2026-12-25,NY,SA,1,4432808,James Wiseman,james wiseman,0,10.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0
+401909097,2026-12-25,NY,SA,1,2528426,Jordan Clarkson,jordan clarkson,0,15.0,4.0,2.0,0.0,0.0,0.0,0.0,1.0
+401909097,2026-12-25,NY,SA,1,4277869,Jose Alvarado,jose alvarado,0,24.0,9.0,3.0,1.0,1.0,3.0,0.0,0.0
+401909097,2026-12-25,NY,SA,1,4433225,Tyler Kolek,tyler kolek,0,2.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0
+401909098,2026-12-25,MIA,BOS,0,3032977,Giannis Antetokounmpo,giannis antetokounmpo,1,28.0,21.0,7.0,1.0,2.0,0.0,1.0,1.0
+401909098,2026-12-25,MIA,BOS,0,4066261,Bam Adebayo,bam adebayo,1,22.0,10.0,7.0,2.0,0.0,1.0,0.0,4.0
+401909098,2026-12-25,MIA,BOS,0,6475,Klay Thompson,klay thompson,1,19.0,2.0,2.0,2.0,0.0,1.0,0.0,3.0
+401909098,2026-12-25,MIA,BOS,0,4278053,Davion Mitchell,davion mitchell,1,20.0,4.0,3.0,2.0,1.0,0.0,0.0,1.0
+401909098,2026-12-25,MIA,BOS,0,4601025,Pelle Larsson,pelle larsson,1,18.0,4.0,1.0,0.0,0.0,1.0,1.0,0.0
+401909098,2026-12-25,MIA,BOS,0,3059319,Andrew Wiggins,andrew wiggins,0,27.0,9.0,3.0,0.0,1.0,1.0,0.0,1.0
+401909098,2026-12-25,MIA,BOS,0,3064482,Bobby Portis,bobby portis,0,20.0,8.0,2.0,2.0,2.0,1.0,0.0,0.0
+401909098,2026-12-25,MIA,BOS,0,3899664,Simone Fontecchio,simone fontecchio,0,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+401909098,2026-12-25,MIA,BOS,0,4431772,Myron Gardner,myron gardner,0,8.0,6.0,1.0,0.0,2.0,0.0,0.0,2.0
+401909098,2026-12-25,MIA,BOS,0,4997528,Nikola Jovic,nikola jovic,0,18.0,5.0,0.0,2.0,1.0,0.0,0.0,1.0
+401909098,2026-12-25,MIA,BOS,0,4278076,Nick Richards,nick richards,0,4.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+401909098,2026-12-25,MIA,BOS,0,2528210,Tim Hardaway Jr.,tim hardaway,0,10.0,6.0,0.0,0.0,2.0,0.0,0.0,0.0
+401909098,2026-12-25,MIA,BOS,0,4066993,Dru Smith,dru smith,0,24.0,7.0,4.0,4.0,1.0,2.0,1.0,3.0
+401909098,2026-12-25,MIA,BOS,0,5107157,Ryan Conwell,ryan conwell,0,18.0,3.0,2.0,4.0,1.0,1.0,0.0,2.0
+401909098,2026-12-25,BOS,MIA,1,4251,Paul George,paul george,1,25.0,6.0,3.0,2.0,2.0,1.0,0.0,2.0
+401909098,2026-12-25,BOS,MIA,1,4065648,Jayson Tatum,jayson tatum,1,30.0,30.0,4.0,9.0,5.0,4.0,2.0,3.0
+401909098,2026-12-25,BOS,MIA,1,4397424,Neemias Queta,neemias queta,1,28.0,15.0,9.0,3.0,1.0,0.0,3.0,3.0
+401909098,2026-12-25,BOS,MIA,1,3078576,Derrick White,derrick white,1,23.0,20.0,6.0,2.0,2.0,0.0,1.0,0.0
+401909098,2026-12-25,BOS,MIA,1,4683689,Jordan Walsh,jordan walsh,1,19.0,10.0,7.0,1.0,2.0,1.0,1.0,0.0
+401909098,2026-12-25,BOS,MIA,1,4065804,Sam Hauser,sam hauser,0,15.0,3.0,1.0,0.0,1.0,0.0,0.0,1.0
+401909098,2026-12-25,BOS,MIA,1,5106283,Dillon Mitchell,dillon mitchell,0,7.0,0.0,3.0,0.0,0.0,2.0,0.0,0.0
+401909098,2026-12-25,BOS,MIA,1,5142621,Chris Cenac Jr.,chris cenac,0,5.0,2.0,2.0,0.0,0.0,0.0,0.0,0.0
+401909098,2026-12-25,BOS,MIA,1,4277951,Luka Garza,luka garza,0,7.0,10.0,5.0,1.0,1.0,0.0,0.0,0.0
+401909098,2026-12-25,BOS,MIA,1,4351852,Mitchell Robinson,mitchell robinson,0,14.0,0.0,6.0,1.0,0.0,1.0,0.0,0.0
+401909098,2026-12-25,BOS,MIA,1,3195,Mike Conley,mike conley,0,7.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0
+401909098,2026-12-25,BOS,MIA,1,4066354,Payton Pritchard,payton pritchard,0,27.0,19.0,2.0,6.0,3.0,0.0,0.0,3.0
+401909098,2026-12-25,BOS,MIA,1,4397251,Ron Harper Jr.,ron harper,0,7.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0
+401909098,2026-12-25,BOS,MIA,1,4593841,Baylor Scheierman,baylor scheierman,0,16.0,13.0,4.0,1.0,3.0,0.0,0.0,0.0
+401909098,2026-12-25,BOS,MIA,1,5175647,Hugo Gonzalez,hugo gonzalez,0,12.0,3.0,0.0,0.0,1.0,0.0,1.0,0.0
+401909099,2026-12-25,PHI,LAL,0,1966,LeBron James,lebron james,1,32.0,24.0,12.0,6.0,2.0,1.0,0.0,3.0
+401909099,2026-12-25,PHI,LAL,0,5105637,Adem Bona,adem bona,1,17.0,4.0,2.0,1.0,0.0,3.0,0.0,1.0
+401909099,2026-12-25,PHI,LAL,0,3917376,Jaylen Brown,jaylen brown,1,26.0,12.0,3.0,3.0,0.0,1.0,0.0,2.0
+401909099,2026-12-25,PHI,LAL,0,4431678,Tyrese Maxey,tyrese maxey,1,37.0,29.0,4.0,4.0,2.0,1.0,2.0,1.0
+401909099,2026-12-25,PHI,LAL,0,5124612,VJ Edgecombe,vj edgecombe,1,31.0,21.0,6.0,4.0,1.0,2.0,1.0,0.0
+401909099,2026-12-25,PHI,LAL,0,3912848,Dean Wade,dean wade,0,22.0,5.0,4.0,3.0,1.0,0.0,1.0,1.0
+401909099,2026-12-25,PHI,LAL,0,4432446,Jabari Walker,jabari walker,0,5.0,0.0,3.0,1.0,0.0,0.0,0.0,0.0
+401909099,2026-12-25,PHI,LAL,0,4711297,Justin Edwards,justin edwards,0,4.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0
+401909099,2026-12-25,PHI,LAL,0,4870562,Dominick Barlow,dominick barlow,0,23.0,10.0,4.0,0.0,0.0,1.0,1.0,1.0
+401909099,2026-12-25,PHI,LAL,0,3904625,Tacko Fall,tacko fall,0,4.0,6.0,3.0,0.0,0.0,0.0,0.0,0.0
+401909099,2026-12-25,PHI,LAL,0,2581018,Kentavious Caldwell-Pope,kentavious caldwell pope,0,17.0,6.0,3.0,0.0,2.0,1.0,0.0,1.0
+401909099,2026-12-25,PHI,LAL,0,4351851,Anfernee Simons,anfernee simons,0,18.0,9.0,1.0,4.0,3.0,0.0,0.0,0.0
+401909099,2026-12-25,PHI,LAL,0,4873090,Labaron Philon Jr.,labaron philon,0,4.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+401909099,2026-12-25,LAL,PHI,1,4592691,Jake LaRavia,jake laravia,1,28.0,5.0,5.0,1.0,1.0,2.0,0.0,2.0
+401909099,2026-12-25,LAL,PHI,1,4433136,Walker Kessler,walker kessler,1,28.0,7.0,15.0,1.0,0.0,0.0,4.0,2.0
+401909099,2026-12-25,LAL,PHI,1,3907498,Matisse Thybulle,matisse thybulle,1,27.0,13.0,2.0,0.0,3.0,2.0,1.0,1.0
+401909099,2026-12-25,LAL,PHI,1,4066457,Austin Reaves,austin reaves,1,34.0,25.0,7.0,6.0,1.0,0.0,0.0,6.0
+401909099,2026-12-25,LAL,PHI,1,4397014,Quentin Grimes,quentin grimes,1,32.0,18.0,2.0,5.0,3.0,0.0,0.0,3.0
+401909099,2026-12-25,LAL,PHI,1,4278077,Jarred Vanderbilt,jarred vanderbilt,0,14.0,2.0,6.0,0.0,0.0,1.0,0.0,0.0
+401909099,2026-12-25,LAL,PHI,1,4278580,Sandro Mamukelashvili,sandro mamukelashvili,0,13.0,7.0,1.0,0.0,1.0,0.0,0.0,1.0
+401909099,2026-12-25,LAL,PHI,1,4433137,Ziaire Williams,ziaire williams,0,19.0,4.0,2.0,0.0,0.0,0.0,0.0,0.0
+401909099,2026-12-25,LAL,PHI,1,5060631,Adou Thiero,adou thiero,0,9.0,0.0,1.0,0.0,0.0,1.0,2.0,1.0
+401909099,2026-12-25,LAL,PHI,1,4277811,Collin Sexton,collin sexton,0,20.0,14.0,4.0,5.0,2.0,1.0,0.0,2.0
+401909099,2026-12-25,LAL,PHI,1,4683774,Bronny James,bronny james,0,6.0,7.0,1.0,0.0,1.0,0.0,0.0,0.0
+401909099,2026-12-25,LAL,PHI,1,4868423,Jaden Hardy,jaden hardy,0,6.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+401909099,2026-12-25,LAL,PHI,1,5113969,Cameron Carr,cameron carr,0,5.0,2.0,1.0,1.0,0.0,0.0,0.0,0.0
+401909100,2026-12-25,OKC,MIN,0,4222252,Isaiah Hartenstein,isaiah hartenstein,1,32.0,8.0,9.0,2.0,2.0,3.0,1.0,1.0
+401909100,2026-12-25,OKC,MIN,0,2991350,Alex Caruso,alex caruso,1,30.0,7.0,2.0,5.0,0.0,0.0,0.0,3.0
+401909100,2026-12-25,OKC,MIN,0,3133626,Kenrich Williams,kenrich williams,1,28.0,2.0,6.0,3.0,0.0,1.0,0.0,1.0
+401909100,2026-12-25,OKC,MIN,0,4278073,Shai Gilgeous-Alexander,shai gilgeous alexander,1,38.0,38.0,4.0,7.0,2.0,3.0,3.0,5.0
+401909100,2026-12-25,OKC,MIN,0,4683778,Jared McCain,jared mccain,1,34.0,31.0,5.0,1.0,5.0,1.0,0.0,1.0
+401909100,2026-12-25,OKC,MIN,0,5174983,Aday Mara,aday mara,0,25.0,13.0,10.0,0.0,0.0,1.0,1.0,1.0
+401909100,2026-12-25,OKC,MIN,0,4432185,Micah Peavy,micah peavy,0,16.0,7.0,2.0,1.0,2.0,1.0,0.0,0.0
+401909100,2026-12-25,OKC,MIN,0,4702384,Nique Clifford,nique clifford,0,7.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0
+401909100,2026-12-25,OKC,MIN,0,5159925,Nikola Topic,nikola topic,0,12.0,6.0,2.0,4.0,0.0,2.0,0.0,1.0
+401909100,2026-12-25,OKC,MIN,0,5241364,Bennett Stirtz,bennett stirtz,0,18.0,2.0,1.0,2.0,0.0,0.0,0.0,1.0
+401909100,2026-12-25,MIN,OKC,1,4431671,Jaden McDaniels,jaden mcdaniels,1,36.0,22.0,5.0,3.0,2.0,1.0,0.0,1.0
+401909100,2026-12-25,MIN,OKC,1,3032976,Rudy Gobert,rudy gobert,1,33.0,10.0,13.0,5.0,0.0,0.0,0.0,6.0
+401909100,2026-12-25,MIN,OKC,1,4397002,Ayo Dosunmu,ayo dosunmu,1,35.0,18.0,7.0,4.0,3.0,0.0,2.0,4.0
+401909100,2026-12-25,MIN,OKC,1,4432247,Jaylen Clark,jaylen clark,1,16.0,3.0,2.0,2.0,1.0,1.0,0.0,0.0
+401909100,2026-12-25,MIN,OKC,1,4432816,LaMelo Ball,lamelo ball,1,35.0,21.0,6.0,4.0,3.0,2.0,0.0,3.0
+401909100,2026-12-25,MIN,OKC,1,3136196,Trey Lyles,trey lyles,0,27.0,9.0,6.0,3.0,1.0,0.0,1.0,1.0
+401909100,2026-12-25,MIN,OKC,1,4433569,Johni Broome,johni broome,0,10.0,2.0,4.0,2.0,0.0,0.0,2.0,1.0
+401909100,2026-12-25,MIN,OKC,1,3934673,Donte DiVincenzo,donte divincenzo,0,24.0,13.0,0.0,3.0,4.0,1.0,1.0,1.0
+401909100,2026-12-25,MIN,OKC,1,4592979,Zyon Pullin,zyon pullin,0,24.0,9.0,1.0,1.0,1.0,0.0,0.0,1.0
+401909101,2026-12-25,DEN,GS,0,3138196,Cameron Johnson,cameron johnson,1,32.0,15.0,5.0,2.0,1.0,2.0,1.0,1.0
+401909101,2026-12-25,DEN,GS,0,3936099,Derrick Jones Jr.,derrick jones,1,33.0,10.0,8.0,0.0,1.0,3.0,2.0,1.0
+401909101,2026-12-25,DEN,GS,0,3112335,Nikola Jokic,nikola jokic,1,36.0,22.0,14.0,14.0,0.0,3.0,1.0,5.0
+401909101,2026-12-25,DEN,GS,0,3936299,Jamal Murray,jamal murray,1,37.0,27.0,3.0,7.0,5.0,2.0,1.0,1.0
+401909101,2026-12-25,DEN,GS,0,4431767,Christian Braun,christian braun,1,30.0,13.0,3.0,0.0,1.0,1.0,0.0,2.0
+401909101,2026-12-25,DEN,GS,0,4277848,Marvin Bagley III,marvin bagley,0,12.0,6.0,3.0,1.0,0.0,0.0,1.0,0.0
+401909101,2026-12-25,DEN,GS,0,4565698,Bryce Hopkins,bryce hopkins,0,9.0,4.0,5.0,0.0,0.0,0.0,0.0,1.0
+401909101,2026-12-25,DEN,GS,0,2991139,Kris Dunn,kris dunn,0,26.0,0.0,1.0,3.0,0.0,4.0,0.0,1.0
+401909101,2026-12-25,DEN,GS,0,4432181,Julian Strawther,julian strawther,0,25.0,19.0,3.0,2.0,2.0,1.0,0.0,2.0
+401909101,2026-12-25,GS,DEN,1,6589,Draymond Green,draymond green,1,20.0,3.0,2.0,2.0,0.0,0.0,1.0,4.0
+401909101,2026-12-25,GS,DEN,1,4997536,Gui Santos,gui santos,1,30.0,17.0,6.0,3.0,1.0,0.0,0.0,0.0
+401909101,2026-12-25,GS,DEN,1,5175737,Yaxel Lendeborg,yaxel lendeborg,1,36.0,15.0,7.0,8.0,1.0,1.0,0.0,2.0
+401909101,2026-12-25,GS,DEN,1,3975,Stephen Curry,stephen curry,1,30.0,23.0,3.0,2.0,4.0,0.0,1.0,6.0
+401909101,2026-12-25,GS,DEN,1,4709138,Brandin Podziemski,brandin podziemski,1,34.0,16.0,5.0,3.0,3.0,2.0,0.0,0.0
+401909101,2026-12-25,GS,DEN,1,2990969,Georges Niang,georges niang,0,12.0,7.0,0.0,2.0,1.0,0.0,0.0,2.0
+401909101,2026-12-25,GS,DEN,1,3213,Al Horford,al horford,0,24.0,12.0,7.0,2.0,2.0,1.0,0.0,1.0
+401909101,2026-12-25,GS,DEN,1,4397886,Charles Bassey,charles bassey,0,5.0,2.0,2.0,0.0,0.0,0.0,0.0,1.0
+401909101,2026-12-25,GS,DEN,1,3134903,Gary Payton II,gary payton,0,14.0,4.0,5.0,1.0,0.0,2.0,0.0,2.0
+401909101,2026-12-25,GS,DEN,1,4397040,Brandon Williams,brandon williams,0,20.0,9.0,4.0,3.0,0.0,1.0,0.0,0.0
+401909101,2026-12-25,GS,DEN,1,4897262,Will Richard,will richard,0,14.0,0.0,2.0,2.0,0.0,1.0,1.0,0.0
